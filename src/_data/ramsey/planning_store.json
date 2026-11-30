@@ -10,13 +10,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT6XXIK0PS00",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT6XXIK0PS00",
-    "sourceHash": "0f4e344ab1d8bf8b",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOT6XXIK0PS00&activeTab=summary",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOT6XXIK0PS00&activeTab=summary",
+    "sourceHash": "0f1de7a66ceb3ecb",
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
-    "lastSeen": "2026-11-30T05:06:38.324Z",
+    "lastSeen": "2026-11-30T14:28:17.391Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -30,13 +30,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP038EIK0PX00",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP038EIK0PX00",
-    "sourceHash": "30076870e1b438a2",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP038EIK0PX00&activeTab=summary",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP038EIK0PX00&activeTab=summary",
+    "sourceHash": "11e11c540ae3cf34",
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
-    "lastSeen": "2026-11-30T05:06:38.324Z",
+    "lastSeen": "2026-11-30T14:28:17.391Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -76,7 +76,7 @@
     "expiresAt": "2026-12-17T00:00:00.000Z",
     "registeredDate": "2026-11-17T00:00:00.000Z",
     "lastUpdated": "2026-11-19T12:09:55.350Z",
-    "lastSeen": "2026-11-30T05:06:38.324Z",
+    "lastSeen": "2026-11-30T14:28:17.391Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -96,7 +96,7 @@
     "expiresAt": "2026-12-17T00:00:00.000Z",
     "registeredDate": "2026-11-17T00:00:00.000Z",
     "lastUpdated": "2026-11-19T12:09:55.350Z",
-    "lastSeen": "2026-11-28T12:22:37.748Z",
+    "lastSeen": "2026-11-30T14:28:17.391Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
