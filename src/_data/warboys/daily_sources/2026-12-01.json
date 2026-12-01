@@ -14,7 +14,7 @@
       "id": "hunts-post",
       "name": "The Hunts Post News",
       "type": "rss",
-      "itemCount": 1,
+      "itemCount": 0,
       "status": "ok",
       "url": "https://www.huntspost.co.uk/news/rss"
     },
@@ -68,26 +68,8 @@
     }
   ],
   "processedItemCount": 6,
-  "rawItemCount": 8,
+  "rawItemCount": 7,
   "rawItems": [
-    {
-      "id": "rss-aHR0cHM6Ly93d3cu",
-      "title": "Plans for three new homes among latest planning applications in Huntingdonshire",
-      "content": "Find, save and share Public Notices that affect you in the  area. The Public Notice Portal carries statutory public notices published in local newspapers and is the fastest and most effective way of finding out what is happening in YOUR neighbourhood. Plans for three new homes are among the latest planning applications across Huntingdonshire. Huntingdonshire District Council's notice covers planning applications as well as proposals affecting conservation areas and listed buildings. Representations should be made in writing within 14 days of the publication of the notice, which was published on November 18. To view the full public notice, go to https://publicnoticeportal.uk/notice/planning/6b0031b3918f0bd203637781. One application is listed under the notice's planning permission section. Application 26/02064/FUL seeks permission for three homes with detached garages, a shared private access drive, parking and landscaping on land to the rear of Meadow View, Warboys Road, Pidley. The following five applications are listed as affecting the setting of a conservation area. Application 26/02046/S73 seeks to vary conditions relating to approved plans, landscaping, contamination, biodivers",
-      "summary": "Find, save and share Public Notices that affect you in the  area. The Public Notice Portal carries statutory public notices published in local newspapers and is the fastest and most effective way of finding out what is happening in YOUR neighbourhood. Plans for three new homes are among the latest p",
-      "url": "https://www.huntspost.co.uk/news/26755733.latest-planning-applications-across-huntingdonshire/?ref=rss",
-      "sourceUrl": "https://www.huntspost.co.uk/news/26755733.latest-planning-applications-across-huntingdonshire/?ref=rss",
-      "date": "2026-11-27T04:00:00.000Z",
-      "timestamp": "2026-11-27T04:00:00.000Z",
-      "category": "Village News",
-      "sourceId": "hunts-post",
-      "sourceName": "The Hunts Post News",
-      "sourceHash": "0c06042e026c3abd",
-      "expiresAt": "2026-12-18T04:00:00.000Z",
-      "isSchoolSource": false,
-      "isWholeVillage": true,
-      "relevance": "place"
-    },
     {
       "id": "fowl-regular-rhymetime-2026-12-01",
       "title": "Warboys Library Baby & Toddler Rhymetime",
