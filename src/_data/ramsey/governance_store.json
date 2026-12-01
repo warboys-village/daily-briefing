@@ -20,6 +20,31 @@
     "id": "abbey-parents-forum",
     "title": "Abbey College Parent's Forum",
     "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-01",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "4b3432020f05abab",
+    "expiresAt": "2027-01-30T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-01",
+    "lastSeen": "2026-12-01T05:02:20.136Z"
+  },
+  {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
     "meetingDate": "2026-11-30",
     "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
     "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
@@ -134,7 +159,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -154,7 +179,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -174,7 +199,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -219,7 +244,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -239,7 +264,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -259,7 +284,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -571,7 +596,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -591,7 +616,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -611,7 +636,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -665,7 +690,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-10-22",
@@ -685,7 +710,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-10-22",
@@ -705,7 +730,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "governance-45fc1253fa71",
@@ -844,7 +869,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-10-08",
@@ -864,7 +889,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-10-08",
@@ -884,7 +909,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-0-2026-10-08",
@@ -904,7 +929,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-1-2026-10-08",
@@ -924,7 +949,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   },
   {
     "id": "rtc-doc-2-2026-10-08",
@@ -944,66 +969,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-30T05:06:47.503Z"
-  },
-  {
-    "id": "rtc-doc-0-2026-10-02",
-    "title": "CIL Report 2024/25: Ramsey Town Council Community Infrastructure Levy Statement 2024/25 DetailsNote No*£ CIL Receipts fo",
-    "meetingTitle": "CIL Report 2024/25",
-    "meetingDate": "2026-10-02",
-    "content": "Ramsey Town Council Community Infrastructure Levy Statement 2024/25 DetailsNote No*£ CIL Receipts for reported year Cash 1 120,748.75 Total CIL receipts for reported year1 120,748.75 Details of any notices received in accordance with regulation 59E, including – The total value of CIL receipts subject to the aforementioned notices during the reported year 20.00 The total value of CIL receipts subject to the aforementioned notices in any year that has not been paid to the relevant charging authority by the end of the reported year 20.00 Total value of CIL receipts subject to aforementioned notices for reported year 0.00 Total CIL receipts for reported year retained at end of year3 120,748.75 CIL receipts from previous years retained3 279,967.87 Total Amount of CIL receipts retained for reported year Expenditure on infrastructure494,979.70 Total CIL expenditure for reported year494,979.70 Summary of CIL expenditure during the reported year including: The amount of CIL to which an infrastructure payment relates (Please list each payment individually) 5 The item of infrastructure to which the above payment relates and criteria *(a) or (b) a) The provision, improvement, replacement, operation or maintenance of infrastructure: or b) Anything else that is concerned with addressing the demands that development places on an area. 5INSERT DETAILS IN BOX BELOW Criteria a Community Centre upgrade: £30,000.00 Tree Maintenance - £13,748.00 Cemetery Boundary - £5,560.00 Cemetery Path upgrade - £5,321.00 Electric to the War Memorial - £6,130.00 Zip Wire Replacement - £4220.00 (£10k provided by RTC) Criteria b Skate Park final funds £30,000 400,716.62",
-    "summary": "Ramsey Town Council Community Infrastructure Levy Statement 2024/25 DetailsNote No*£ CIL Receipts for reported year Cash 1 120,748.75 Total CIL receipts for reported year1 120,748.75 Details of any notices received in accordance with regula...",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceHash": "7f47706d649096af",
-    "expiresAt": "2026-12-01T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-02",
-    "lastSeen": "2026-11-26T05:00:52.473Z"
-  },
-  {
-    "id": "rtc-doc-1-2026-10-02",
-    "title": "CIL Report 2024/25: *See Notes over Notes 1Regulation 62A 2(a) of the Community Infrastructure Levy Regulations 2010 (as",
-    "meetingTitle": "CIL Report 2024/25",
-    "meetingDate": "2026-10-02",
-    "content": "*See Notes over Notes 1Regulation 62A 2(a) of the Community Infrastructure Levy Regulations 2010 (as amended) requires a local council to report the total CIL receipts for the reported year 2Regulation 62A 2(d) of the Community Infrastructure Levy Regulations 2010 (as amended) requires a local council to report details of any notices received in accordance with regulation 59E 1 , including (i)The total value of CIL receipts subject to notices served in accordance  with regulation 59E during the reported year (ii)The total value of CIL receipts subject to a notice served in accordance with regulation 59E in any year that has not been paid to the relevant charging authority by the end of the reported year. 3Regulation 62A 2(e) of the Community Infrastructure Levy Regulations 2010 (as amended) requires a local council to report details of the total amount of: (i)CIL receipts for the reported year retained at the end of the reported year; and (ii)CIL receipts from previous years retained at the end of the reported year. 4Regulation 62A 2(b) of the Community Infrastructure Levy Regulations 2010 (as amended) requires a local council to report the total CIL expenditure for the reported year 5Regulation 62A 2(c) of the Community Infrastructure Regulations 2010 (as amended) requires a local council to provide a summary of CIL expenditure during the reported year including (i)The items to which CIL has been applied; and (ii)The amount of CIL expenditure on each item. Please state under which criteria the funds have been spent (a) or (b). (a) the provision, improvement, replacement, operation or maintenance of infrastructure: or (b)   anything else that is concerned with addressing the demands that development places on an area.",
-    "summary": "*See Notes over Notes 1Regulation 62A 2(a) of the Community Infrastructure Levy Regulations 2010 (as amended) requires a local council to report the total CIL receipts for the reported year 2Regulation 62A 2(d) of the Community Infrastructu...",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceHash": "bbd4cdacc9fd147b",
-    "expiresAt": "2026-12-01T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-02",
-    "lastSeen": "2026-11-26T05:00:52.473Z"
-  },
-  {
-    "id": "rtc-doc-2-2026-10-02",
-    "title": "CIL Report 2024/25: 1 Regulation 59E covers notices served by Huntingdonshire District Council (HDC) on the Town or Pari",
-    "meetingTitle": "CIL Report 2024/25",
-    "meetingDate": "2026-10-02",
-    "content": "1 Regulation 59E covers notices served by Huntingdonshire District Council (HDC) on the Town or Parish Council requiring it repay some or all of the CIL receipts where HDC believes some or all of the CIL received by the Town or Parish Council has not been spent in accordance with the regulations to support the development of its area within 5 years of receipt or has been applied not in accordance with the regulations as stated at Regulation 59C.",
-    "summary": "1 Regulation 59E covers notices served by Huntingdonshire District Council (HDC) on the Town or Parish Council requiring it repay some or all of the CIL receipts where HDC believes some or all of the CIL received by the Town or Parish Counc...",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/ramsey-cil-report-2024-25.pdf?v=1790951943",
-    "sourceHash": "4deacc342f882163",
-    "expiresAt": "2026-12-01T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-02",
-    "lastSeen": "2026-11-26T05:00:52.473Z"
+    "lastSeen": "2026-12-01T05:01:52.341Z"
   }
 ]
