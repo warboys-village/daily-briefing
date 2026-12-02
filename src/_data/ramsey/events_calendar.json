@@ -1,25 +1,5 @@
 [
   {
-    "title": "Rotary Santa Float Hosting",
-    "eventDate": "2026-12-01",
-    "eventTime": "Tuesday 1 December",
-    "venue": "The Lavender Room, Ramsey Town Council, Great Whyte, Ramsey",
-    "content": "Hosting of the Rotary Santa float at the Lavender Room.",
-    "isRegular": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "sourceName": "Ramsey Town Council",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "id": "events-318b3f1ad9d1",
-    "sourceHash": "636ddebc184a5888",
-    "timestamp": "2026-12-01T00:00:00.000Z",
-    "expiresAt": "2026-12-01T23:59:59.999Z",
-    "isSchoolSource": false,
-    "relevance": "place",
-    "category": "Community Events"
-  },
-  {
     "title": "Ramsey Festive Extravaganza",
     "eventDate": "2026-12-12",
     "eventTime": "Saturday 12 December",

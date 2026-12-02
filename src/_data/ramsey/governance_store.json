@@ -1,5 +1,30 @@
 [
   {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-02",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "5f802870521b4a9c",
+    "expiresAt": "2027-01-31T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-02",
+    "lastSeen": "2026-12-02T05:02:07.383Z"
+  },
+  {
     "id": "governance-2d5c819d57eb",
     "title": "Ramsey Communities Neighbourhood Plan Referendum Scheduled",
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
@@ -40,6 +65,26 @@
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-01",
     "lastSeen": "2026-12-01T21:58:34.245Z"
+  },
+  {
+    "id": "governance-13fb6e86f860",
+    "title": "Ramsey Communities Neighbourhood Plan Referendum Planned",
+    "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
+    "meetingDate": "2026-12-01",
+    "content": "",
+    "summary": "The Ramsey Communities Neighbourhood Plan has passed independent assessment and is scheduled for a community referendum in December 2026.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "7528193815926619",
+    "expiresAt": "2027-01-30T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-newsletter",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Council Newsletter",
+    "date": "2026-12-01",
+    "lastSeen": "2026-12-02T05:01:55.948Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -159,7 +204,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -179,7 +224,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -199,7 +244,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -244,7 +289,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -264,7 +309,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -284,7 +329,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -596,7 +641,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -616,7 +661,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -636,7 +681,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -690,7 +735,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-1-2026-10-22",
@@ -710,7 +755,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-2-2026-10-22",
@@ -730,7 +775,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "governance-45fc1253fa71",
@@ -738,16 +783,39 @@
     "meetingTitle": "Ramsey Town Council",
     "meetingDate": "2026-10-20",
     "content": "",
-    "summary": "Ramsey Town Council released its autumn newsletter detailing ongoing updates regarding the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, and local town improvements.",
+    "summary": "The release of the Autumn 2026 newsletter highlights ongoing council projects, including updates on the Ramsey Communities Neighbourhood Plan and Community Infrastructure Levy (CIL) funded projects across Ramsey.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "b4d989f3e8838b92",
-    "expiresAt": "2026-12-19T01:00:00.000Z",
+    "sourceHash": "23d64239502262c8",
+    "expiresAt": "2026-12-19T00:00:00.000Z",
     "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-newsletter",
     "priority": "STANDARD",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-10-20",
-    "lastSeen": "2026-11-15T09:58:45.791Z"
+    "lastSeen": "2026-12-02T05:01:55.948Z"
+  },
+  {
+    "id": "governance-24e6c3786922",
+    "title": "Autumn 2026 Town Council Newsletter and Project Updates",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-10-20",
+    "content": "",
+    "summary": "Publication of the Autumn 2026 residents communication detailing updates on the Ramsey Communities Neighbourhood Plan, CIL-funded projects, local improvements, and council initiatives.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "7e0e379280b6b9bc",
+    "expiresAt": "2026-12-19T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-newsletter",
+    "priority": "STANDARD",
+    "sourceName": "Ramsey Council Newsletter",
+    "date": "2026-10-20",
+    "lastSeen": "2026-12-02T05:01:55.948Z"
   },
   {
     "id": "governance-2e39f655f511",
@@ -772,16 +840,19 @@
     "meetingTitle": "Ramsey Town Council",
     "meetingDate": "2026-10-08",
     "content": "",
-    "summary": "The Council voted unanimously to recommend approval for the erection of an owner/site manager's dwelling, retention of 14 touring caravan pitches, toilet/shower block, 3 holiday lodges, plus the addition of two new timber holiday lodges and four holiday pods.",
+    "summary": "Council voted unanimously to recommend approval for the erection of an owner/site manager's dwelling, retention of 14 touring caravan pitches, toilet/shower block, 3 holiday lodges, and the addition of two timber holiday lodges and four holiday pods.",
     "url": "https://www.ramseytowncouncil.gov.uk/documents",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "314e7423b15d750e",
-    "expiresAt": "2026-12-07T01:00:00.000Z",
+    "sourceHash": "0a7592d2025f5dae",
+    "expiresAt": "2026-12-07T00:00:00.000Z",
     "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-14T20:24:03.020Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "governance-7c093ef083ca",
@@ -789,16 +860,19 @@
     "meetingTitle": "Ramsey Town Council",
     "meetingDate": "2026-10-08",
     "content": "",
-    "summary": "The Council voted by majority (6 for, 8 against, 1 abstention) to recommend refusal for the erection of 3 detached dwellings, 3 detached double garages, and associated works, echoing concerns raised by neighbouring residents.",
+    "summary": "Council voted 8 against to 6 for (with 1 abstention) to recommend refusal for the erection of 3 detached dwellings, 3 detached double garages, and associated works, sharing concerns raised by neighbouring residents.",
     "url": "https://www.ramseytowncouncil.gov.uk/documents",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "469865de7d3c200c",
-    "expiresAt": "2026-12-07T01:00:00.000Z",
+    "sourceHash": "12b0df168abd80c1",
+    "expiresAt": "2026-12-07T00:00:00.000Z",
     "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-14T20:24:03.020Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "governance-757411c9ba1f",
@@ -806,16 +880,19 @@
     "meetingTitle": "Ramsey Town Council",
     "meetingDate": "2026-10-08",
     "content": "",
-    "summary": "The Council voted unanimously to recommend approval for the proposed conversion and extension of an existing curtilage-listed outbuilding into a separate dwellinghouse.",
+    "summary": "Council voted unanimously to recommend approval for the proposed conversion and extension of an existing curtilage listed outbuilding into a separate, independently owned dwellinghouse.",
     "url": "https://www.ramseytowncouncil.gov.uk/documents",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "74772ca797456233",
-    "expiresAt": "2026-12-07T01:00:00.000Z",
+    "sourceHash": "3f3f976d7c9baa0f",
+    "expiresAt": "2026-12-07T00:00:00.000Z",
     "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-11-14T20:24:03.020Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "governance-ab062aac2e31",
@@ -869,7 +946,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-1-2026-10-08",
@@ -889,7 +966,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-2-2026-10-08",
@@ -909,7 +986,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-01T21:58:13.764Z"
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   },
   {
     "id": "rtc-doc-0-2026-10-08",
@@ -970,5 +1047,25 @@
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
     "lastSeen": "2026-12-01T21:58:13.764Z"
+  },
+  {
+    "id": "governance-8afffe66f49f",
+    "title": "Planning Application 3226/01526/FUL - Great Whyte Retail/Community Units",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-10-08",
+    "content": "",
+    "summary": "Considered temporary permission for 15 years for the erection of 3 units for retail or community space and associated public realm/highway improvements at Pedestrian Island, Great Whyte. Council passed an amendment stating there was insufficient information to support the application.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "6029056db155c256",
+    "expiresAt": "2026-12-07T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "STANDARD",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-10-08",
+    "lastSeen": "2026-12-02T05:01:50.482Z"
   }
 ]
