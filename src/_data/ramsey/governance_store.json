@@ -3,6 +3,31 @@
     "id": "abbey-parents-forum",
     "title": "Abbey College Parent's Forum",
     "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-03",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "4d18356ac53bbf50",
+    "expiresAt": "2027-02-01T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-03",
+    "lastSeen": "2026-12-03T03:08:49.893Z"
+  },
+  {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
     "meetingDate": "2026-12-02",
     "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
     "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
@@ -72,10 +97,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "The Ramsey Communities Neighbourhood Plan has passed independent assessment and is scheduled for a community referendum in December 2026.",
+    "summary": "Huntingdonshire District Council is planning a community referendum for December 2026 regarding the adoption of the Ramsey Communities Neighbourhood Plan, which will increase local CIL developer contributions to 25%.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "7528193815926619",
+    "sourceHash": "67bcf4658385952a",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -84,7 +109,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-02T05:01:55.948Z"
+    "lastSeen": "2026-12-03T03:08:39.278Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -204,7 +229,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -224,7 +249,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -244,7 +269,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -289,7 +314,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -309,7 +334,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -329,7 +354,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -641,7 +666,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -661,7 +686,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -681,7 +706,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -735,7 +760,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-1-2026-10-22",
@@ -755,7 +780,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-2-2026-10-22",
@@ -775,7 +800,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "governance-45fc1253fa71",
@@ -852,7 +877,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "governance-7c093ef083ca",
@@ -872,7 +897,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "governance-757411c9ba1f",
@@ -892,7 +917,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   },
   {
     "id": "governance-ab062aac2e31",
@@ -946,7 +971,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-1-2026-10-08",
@@ -966,7 +991,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-2-2026-10-08",
@@ -986,7 +1011,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.545Z"
   },
   {
     "id": "rtc-doc-0-2026-10-08",
@@ -1066,6 +1091,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-02T05:01:50.482Z"
+    "lastSeen": "2026-12-03T03:08:34.544Z"
   }
 ]
