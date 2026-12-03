@@ -1,4 +1,40 @@
 {
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3?oc=5": {
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzE5TG1nYXE3ZFJBTThINGxSZjBjdm41UVRNZUcxMGhWZTBjN3k2cjI1am5xaGJoMXc3d3VTS2Ffc083bm9mTWJLS2t0b21WN2tfQVdFSUVoX2ViTFdGMzZSYnhVb203bFhOVlBpeHVWTFJoVkswYzRDQTJHeGpuRC0tRG05OVR6V19neXJycC1Qa3RkSlVRb1p3?oc=5",
+    "sourceHash": null,
+    "timestamp": "2026-11-16T08:00:00.000Z",
+    "processedAt": "2026-12-03T05:00:54.767Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Motorcyclist seriously injured after crash with Audi in Hunts town - The Hunts Post",
+      "contentSnippet": "Motorcyclist seriously injured after crash with Audi in Hunts town  The Hunts Post",
+      "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "isoDate": "2026-11-16T08:00:00.000Z"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0N2dUdaZWJCSjRjMnBOZGZaNjctSjhTaGxHN3FsT3RFdzlOaEl0MklrRVpSd20yR3RPS3A2VkQtemZYQVlIOXNUQW5LRERBczcwOU9rVWJDeDBoU2VvR09KNDdTSzJvUnBtSzJrSFZ6dGgxc3dmUnM4OWZyOU9HMno0SUJmUGxVbGludjJzR05CODVqaUZYVg?oc=5": {
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0N2dUdaZWJCSjRjMnBOZGZaNjctSjhTaGxHN3FsT3RFdzlOaEl0MklrRVpSd20yR3RPS3A2VkQtemZYQVlIOXNUQW5LRERBczcwOU9rVWJDeDBoU2VvR09KNDdTSzJvUnBtSzJrSFZ6dGgxc3dmUnM4OWZyOU9HMno0SUJmUGxVbGludjJzR05CODVqaUZYVg?oc=5",
+    "sourceHash": null,
+    "timestamp": "2026-12-02T10:51:10.000Z",
+    "processedAt": "2026-12-03T05:00:54.561Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Cambridgeshire bus changes bring more frequent services and later journeys - The Hunts Post",
+      "contentSnippet": "Cambridgeshire bus changes bring more frequent services and later journeys  The Hunts Post",
+      "pubDate": "Wed, 02 Dec 2026 10:51:10 GMT",
+      "isoDate": "2026-12-02T10:51:10.000Z"
+    }
+  },
   "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
     "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
     "sourceHash": null,
@@ -18542,148 +18578,6 @@
       "start_date": "2026-11-10",
       "uid": "26/02089/TRCA",
       "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOAL86IKIT600&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOCA9NIKITY00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOCA9NIKITY00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-11T00:00:00.000Z",
-    "processedAt": "2026-11-23T13:40:36.997Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "46 Dartmoor Drive Huntingdon PE29 6XT",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-03",
-      "decided_date": null,
-      "description": "Reduce T1 Plane tree height by approx. 3m, side laterals by approx 2.5m, raise lower crown to approx. 3.5m and thin crown by approx. 20%",
-      "last_changed": "2026-11-23T08:21:05.465838",
-      "last_different": "2026-11-21T14:26:56.176345",
-      "last_scraped": "2026-11-21T14:26:56.176345",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02096/TREE/",
-      "location": {
-        "coordinates": [
-          -0.206292,
-          52.329646
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.206292,
-      "location_y": 52.329646,
-      "name": "Huntingdonshire/26/02096/TREE",
-      "other_fields": {
-        "agent_address": "Unit 10, Lower Rectory Farm Mill Lane Great Brickhill Milton Keynes MK17 9FX",
-        "agent_company": "Browns Trees Ltd",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Protected Tree",
-        "case_officer": "See source",
-        "comment_date": "2026-12-03",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOCA9NIKITY00",
-        "consultation_end_date": "2026-12-03",
-        "consultation_start_date": "2026-11-12",
-        "date_received": "2026-11-11",
-        "date_validated": "2026-11-11",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02096%2FTREE",
-        "easting": 522328,
-        "lat": 52.32964637688332,
-        "lng": -0.20629230463014522,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOCA9NIKITY00",
-        "n_documents": 5,
-        "n_statutory_days": 56,
-        "northing": 271687,
-        "parish": "Huntingdon",
-        "planning_portal_id": "PP-15363812",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "Brampton"
-      },
-      "postcode": "PE29 6XT",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-11",
-      "uid": "26/02096/TREE",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOCA9NIKITY00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOBQUBIKITK00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOBQUBIKITK00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-11T00:00:00.000Z",
-    "processedAt": "2026-11-23T13:40:36.953Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "45A Wood End Bluntisham Huntingdon PE28 3LE",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Full",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-03",
-      "decided_date": null,
-      "description": "Erection of 1 dwelling",
-      "last_changed": "2026-11-23T08:21:05.454528",
-      "last_different": "2026-11-21T14:26:56.176462",
-      "last_scraped": "2026-11-21T14:26:56.176462",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02093/FUL/",
-      "location": {
-        "coordinates": [
-          0.001917,
-          52.357565
-        ],
-        "type": "Point"
-      },
-      "location_x": 0.001917,
-      "location_y": 52.357565,
-      "name": "Huntingdonshire/26/02093/FUL",
-      "other_fields": {
-        "agent_address": "45A Wood End Bluntisham Huntingdon PE28 3LE GB",
-        "agent_company": "Digio Design and Construction",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Full Planning Application",
-        "case_officer": "See source",
-        "comment_date": "2026-12-03",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOBQUBIKITK00",
-        "consultation_end_date": "2026-12-03",
-        "consultation_start_date": "2026-11-12",
-        "date_received": "2026-11-11",
-        "date_validated": "2026-11-11",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02093%2FFUL",
-        "easting": 536429,
-        "lat": 52.35756480638213,
-        "lng": 0.0019170862339631877,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOBQUBIKITK00",
-        "n_documents": 18,
-        "n_statutory_days": 56,
-        "neighbour_consultation_end_date": "2026-12-03",
-        "neighbour_consultation_start_date": "2026-11-12",
-        "northing": 275164,
-        "parish": "Bluntisham",
-        "planning_portal_id": "PP-15362270",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "Holywell-cum-Needingworth"
-      },
-      "postcode": "PE28 3LE",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-11",
-      "uid": "26/02093/FUL",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOBQUBIKITK00&activeTab=summary"
     }
   }
 }
