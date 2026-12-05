@@ -37,6 +37,9 @@
     "expiresAt": "2026-12-12T23:59:59.999Z",
     "isSchoolSource": false,
     "relevance": "place",
-    "category": "Community Events"
+    "category": "Community Events",
+    "mergedSources": [
+      "https://www.ramseytowncouncil.gov.uk/documents"
+    ]
   }
 ]

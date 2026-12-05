@@ -17,7 +17,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +42,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-05",
-    "lastSeen": "2026-12-05T05:02:30.181Z"
+    "lastSeen": "2026-12-05T12:38:23.804Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -222,6 +222,26 @@
     "lastSeen": "2026-12-05T05:02:18.590Z"
   },
   {
+    "id": "governance-fc8d709cf03d",
+    "title": "Neighbourhood Plan Referendum Planned for December 2026",
+    "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
+    "meetingDate": "2026-12-01",
+    "content": "",
+    "summary": "Huntingdonshire District Council is organizing a community referendum in December 2026 for residents to vote on the Ramsey Communities Neighbourhood Plan.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "bffe11fa090d66d8",
+    "expiresAt": "2027-01-30T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-newsletter",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Council Newsletter",
+    "date": "2026-12-01",
+    "lastSeen": "2026-12-05T12:38:21.120Z"
+  },
+  {
     "id": "abbey-parents-forum",
     "title": "Abbey College Parent's Forum",
     "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
@@ -339,7 +359,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -359,7 +379,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -379,7 +399,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -424,7 +444,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-1-2026-11-26",
@@ -444,7 +464,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-2-2026-11-26",
@@ -464,7 +484,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-26",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -776,7 +796,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -796,7 +816,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -816,7 +836,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -853,7 +873,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -933,7 +953,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "governance-45fc1253fa71",
@@ -1030,7 +1050,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "governance-7c093ef083ca",
@@ -1050,7 +1070,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "governance-757411c9ba1f",
@@ -1070,7 +1090,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "governance-ab062aac2e31",
@@ -1124,7 +1144,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-1-2026-10-08",
@@ -1144,7 +1164,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-2-2026-10-08",
@@ -1164,7 +1184,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   },
   {
     "id": "rtc-doc-0-2026-10-08",
@@ -1244,6 +1264,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-08",
-    "lastSeen": "2026-12-05T05:02:08.087Z"
+    "lastSeen": "2026-12-05T12:38:13.734Z"
   }
 ]
