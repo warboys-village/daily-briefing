@@ -716,23 +716,23 @@
     "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link"
   },
   {
-    "id": "wpa-evt-2026-12-07-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 7th December 2026",
+    "id": "wpa-evt-FOYXcIYCLMsdFEkT-diarypage1-9",
+    "dateDisplay": "December 7th",
     "eventDate": "2026-12-07",
     "title": "Flu Vaccinations - 2nd Session",
-    "time": "Daytime",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Second session for nasal flu vaccinations (catch-up / follow-up).",
-    "term": "Autumn Term 2026",
+    "notes": "Flu vaccinations for all year groups",
+    "term": "Diary Page 1",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link"
   },
   {
     "id": "wpa-evt-FOYXcIYCLMsdFEkT-diarypage1-10",
@@ -798,23 +798,23 @@
     "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link"
   },
   {
-    "id": "wpa-evt-2026-12-11-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Friday 11th December 2026",
+    "id": "wpa-evt-FOYXcIYCLMsdFEkT-diarypage1-14",
+    "dateDisplay": "December 11th",
     "eventDate": "2026-12-11",
     "title": "Christmas Jumper Day & Christmas Lunch",
-    "time": "All Day",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Pupils and staff wear festive Christmas jumpers; traditional school Christmas lunch served.",
-    "term": "Autumn Term 2026",
+    "notes": "Festive event for all year groups",
+    "term": "Diary Page 1",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link"
   },
   {
     "id": "wpa-evt-FOYXcIYCLMsdFEkT-diarypage1-15",
@@ -956,80 +956,82 @@
     "cancelled": false
   },
   {
-    "id": "wpa-evt-2026-12-18-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Friday 18th December 2026",
+    "id": "wpa-evt-FOYXcIYCLMsdFEkT-diarypage1-22",
+    "dateDisplay": "December 18th",
     "eventDate": "2026-12-18",
     "title": "Last Day of Autumn Term",
-    "time": "Normal finish",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Final day of the autumn term before the Christmas holiday break.",
-    "term": "Autumn Term 2026",
+    "notes": "End of term for all year groups",
+    "term": "Diary Page 1",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-01-04-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 4th & Tuesday 5th January 2027",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-1",
+    "dateDisplay": "January 4th & 5th",
     "eventDate": "2027-01-04",
     "title": "Training Days - School Closed",
-    "time": "School Closed",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Staff professional development training days. School closed to all pupils.",
-    "term": "Spring Term 2027",
+    "notes": "Training Days - School Closed for all years",
+    "term": "Diary Page 2",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-01-06-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Wednesday 6th January 2027",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-2",
+    "dateDisplay": "January 6th",
     "eventDate": "2027-01-06",
     "title": "Spring Term Begins",
-    "time": "08:45",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Pupils return to school for the start of the spring term.",
-    "term": "Spring Term 2027",
+    "notes": "Spring Term Begins for all years",
+    "term": "Diary Page 2",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-k9B5riIaFE7344Tv-diarypage2-3",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-3",
     "dateDisplay": "January 15th",
     "eventDate": "2027-01-15",
     "title": "Young Voices",
     "time": "",
     "yearGroups": [
-      "Y3"
+      "Y3",
+      "Y4"
     ],
-    "notes": "Young Voices event for Year 3",
+    "notes": "Young Voices event for Year 3 and Year 4",
     "term": "Diary Page 2",
     "targetYears": [
-      "Y3"
+      "Y3",
+      "Y4"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
     "id": "wpa-evt-2027-01-15-KrpY9qDKwz4OUSqB",
@@ -1053,7 +1055,7 @@
     "cancelled": false
   },
   {
-    "id": "wpa-evt-k9B5riIaFE7344Tv-diarypage2-4",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-4",
     "dateDisplay": "February 3rd",
     "eventDate": "2027-02-03",
     "title": "EYFS & Year 6 Heights and Weights",
@@ -1062,7 +1064,7 @@
       "R",
       "Y6"
     ],
-    "notes": "Heights and weights measurements for EYFS (Reception) and Year 6",
+    "notes": "Heights and weights check for EYFS (Reception) and Year 6",
     "term": "Diary Page 2",
     "targetYears": [
       "R",
@@ -1070,37 +1072,54 @@
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-k9B5riIaFE7344Tv-diarypage2-5",
-    "dateDisplay": "February 15th to 20th",
-    "eventDate": "2027-02-15",
-    "title": "Half Term",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-5",
+    "dateDisplay": "February 9th",
+    "eventDate": "2027-02-09",
+    "title": "Achievement Assembly",
     "time": "",
     "yearGroups": [
       "Y1",
       "Y2",
       "Y3",
       "Y4",
-      "Y5",
-      "Y6"
+      "Y5"
     ],
-    "notes": "School holiday for half term break",
+    "notes": "Achievement Assembly highlighted as new for Years 1 to 5",
     "term": "Diary Page 2",
+    "isNew": true,
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
     "targetYears": [
       "Y1",
       "Y2",
       "Y3",
       "Y4",
-      "Y5",
-      "Y6"
+      "Y5"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-6",
+    "dateDisplay": "February 15th to 20th",
+    "eventDate": "2027-02-15",
+    "title": "Half Term",
+    "time": "",
+    "yearGroups": [
+      "All Years"
+    ],
+    "notes": "Half Term holiday for all years",
+    "term": "Diary Page 2",
+    "targetYears": [
+      "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
     "id": "wpa-evt-2027-02-15-KrpY9qDKwz4OUSqB",
@@ -1122,28 +1141,45 @@
     "cancelled": false
   },
   {
-    "id": "wpa-evt-2027-03-01-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 1st March 2027",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-7",
+    "dateDisplay": "March 1st",
     "eventDate": "2027-03-01",
     "title": "National Space Centre Visit",
-    "time": "School Trip",
+    "time": "",
     "yearGroups": [
-      "Y5",
-      "Y6"
+      "Y5"
     ],
-    "notes": "Years 5 & 6 educational curriculum visit to the National Space Centre, Leicester.",
-    "term": "Spring Term 2027",
+    "notes": "National Space Centre visit for Year 5",
+    "term": "Diary Page 2",
     "targetYears": [
-      "Y5",
-      "Y6"
+      "Y5"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-k9B5riIaFE7344Tv-diarypage2-7",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-8",
+    "dateDisplay": "March 4th",
+    "eventDate": "2027-03-04",
+    "title": "World Book Day",
+    "time": "",
+    "yearGroups": [
+      "All Years"
+    ],
+    "notes": "World Book Day for all years, highlighted as new",
+    "term": "Diary Page 2",
+    "isNew": true,
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-9",
     "dateDisplay": "March 19th",
     "eventDate": "2027-03-19",
     "title": "Comic Relief",
@@ -1151,93 +1187,112 @@
     "yearGroups": [
       "All Years"
     ],
-    "notes": "School-wide Comic Relief event",
+    "notes": "Comic Relief fundraising event for all years",
     "term": "Diary Page 2",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/k9B5riIaFE7344Tv?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-03-22-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 22nd March 2027",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-10",
+    "dateDisplay": "March 22nd",
     "eventDate": "2027-03-22",
     "title": "Life in Ancient Egypt Day",
-    "time": "All Day",
+    "time": "",
     "yearGroups": [
       "Y3",
       "Y4"
     ],
-    "notes": "Immersive curriculum history workshop day on Ancient Egypt for Years 3 & 4.",
-    "term": "Spring Term 2027",
+    "notes": "Ancient Egypt themed day for Year 3 and Year 4",
+    "term": "Diary Page 2",
     "targetYears": [
       "Y3",
       "Y4"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-03-25-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Thursday 25th March 2027",
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-11",
+    "dateDisplay": "March 23rd",
+    "eventDate": "2027-03-23",
+    "title": "Achievement Assembly",
+    "time": "",
+    "yearGroups": [
+      "All Years"
+    ],
+    "notes": "Achievement Assembly highlighted as new for all years",
+    "term": "Diary Page 2",
+    "isNew": true,
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false
+  },
+  {
+    "id": "wpa-evt-EXBJtQrDWAcwkgrd-diarypage2-12",
+    "dateDisplay": "March 25th",
     "eventDate": "2027-03-25",
     "title": "Spring Term Ends",
-    "time": "Normal finish",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Final day of the spring term before the Easter holiday break.",
-    "term": "Spring Term 2027",
+    "notes": "Spring Term ends for all years",
+    "term": "Diary Page 2",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-04-12-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 12th April 2027",
+    "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-1",
+    "dateDisplay": "April 12th",
     "eventDate": "2027-04-12",
     "title": "Training Day - School Closed",
-    "time": "School Closed",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Staff professional development training day. School closed to all pupils.",
-    "term": "Summer Term 2027",
+    "notes": "School closed for staff training.",
+    "term": "Diary Page 3",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-04-13-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Tuesday 13th April 2027",
+    "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-2",
+    "dateDisplay": "April 13th",
     "eventDate": "2027-04-13",
     "title": "Summer Term Begins",
-    "time": "08:45",
+    "time": "",
     "yearGroups": [
       "All Years"
     ],
-    "notes": "Pupils return to school for the start of the summer term.",
-    "term": "Summer Term 2027",
+    "notes": "Start of the summer academic term.",
+    "term": "Diary Page 3",
     "targetYears": [
       "All Years"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link"
   },
   {
     "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-3",
@@ -1278,44 +1333,50 @@
     "cancelled": false
   },
   {
-    "id": "wpa-evt-2027-05-06-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Thursday 6th May 2027",
+    "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-4",
+    "dateDisplay": "May 6th",
     "eventDate": "2027-05-06",
     "title": "Bikeability Cycle Training",
-    "time": "Daytime",
+    "time": "",
     "yearGroups": [
-      "Y5",
       "Y6"
     ],
-    "notes": "Years 5 & 6 cycle safety and road skills practical training course.",
-    "term": "Summer Term 2027",
+    "notes": "Cycle training for Year 6 students.",
+    "term": "Diary Page 3",
     "targetYears": [
-      "Y5",
       "Y6"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link"
   },
   {
-    "id": "wpa-evt-2027-05-26-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Wednesday 26th May 2027",
+    "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-5",
+    "dateDisplay": "May 26th",
     "eventDate": "2027-05-26",
     "title": "Class Photographs",
-    "time": "Daytime",
+    "time": "",
     "yearGroups": [
-      "All Years"
+      "R",
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y5"
     ],
-    "notes": "Official whole-class group photographs for all year groups. Full uniform required.",
-    "term": "Summer Term 2027",
+    "notes": "School photographs for Reception, Year 1, 2, 3, and 5.",
+    "term": "Diary Page 3",
     "targetYears": [
-      "All Years"
+      "R",
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y5"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link"
   },
   {
     "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-6",
@@ -1394,23 +1455,23 @@
     "cancelled": false
   },
   {
-    "id": "wpa-evt-2027-06-28-KrpY9qDKwz4OUSqB",
-    "dateDisplay": "Monday 28th June 2027",
+    "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-8",
+    "dateDisplay": "June 28th",
     "eventDate": "2027-06-28",
     "title": "Grafham Water Residential Trip",
-    "time": "Multi-day",
+    "time": "",
     "yearGroups": [
       "Y4"
     ],
-    "notes": "Year 4 outdoor water sports and team-building residential trip to Grafham Water.",
-    "term": "Summer Term 2027",
+    "notes": "Residential trip to Grafham Water for Year 4.",
+    "term": "Diary Page 3",
     "targetYears": [
       "Y4"
     ],
     "cancelled": false,
     "isNew": false,
-    "url": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link",
-    "sourceUrl": "https://sway.cloud.microsoft/KrpY9qDKwz4OUSqB?ref=Link"
+    "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
+    "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link"
   },
   {
     "id": "wpa-evt-HaCELBji7Mwm2mG1-diarypage3-9",

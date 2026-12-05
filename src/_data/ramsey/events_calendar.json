@@ -18,5 +18,25 @@
     "isSchoolSource": false,
     "relevance": "place",
     "category": "Community Events"
+  },
+  {
+    "title": "Ramsey Christmas Extravaganza",
+    "eventDate": "2026-12-12",
+    "eventTime": "12 December 2026",
+    "venue": "Ramsey",
+    "content": "Ramsey Christmas Extravaganza event mentioned in town mayor and clerk's correspondence.",
+    "isRegular": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "sourceName": "Ramsey Town Council",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "id": "events-74bb0dc349c1",
+    "sourceHash": "a28bf5214ee82283",
+    "timestamp": "2026-12-12T00:00:00.000Z",
+    "expiresAt": "2026-12-12T23:59:59.999Z",
+    "isSchoolSource": false,
+    "relevance": "place",
+    "category": "Community Events"
   }
 ]
