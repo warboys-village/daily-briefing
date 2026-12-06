@@ -1,5 +1,25 @@
 [
   {
+    "id": "hdc-planning-26-02208-HHFUL",
+    "reference": "26/02208/HHFUL",
+    "title": "46 Ramsey Road Warboys Huntingdon PE28 2RW – Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
+    "address": "46 Ramsey Road Warboys Huntingdon PE28 2RW",
+    "proposal": "Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
+    "status": "Permitted / Approved",
+    "statusLabel": "Permitted / Approved",
+    "statusCategory": "DECIDED",
+    "badgeClass": "badge-approved",
+    "decisionOutcome": null,
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
+    "sourceHash": "1722a86f1126360f",
+    "expiresAt": "2026-12-25T00:00:00.000Z",
+    "registeredDate": "2026-11-25T00:00:00.000Z",
+    "lastUpdated": "2026-12-06T05:00:50.380Z",
+    "lastSeen": "2026-12-06T05:00:50.380Z",
+    "sourceName": "Huntingdonshire District Council Planning"
+  },
+  {
     "id": "hdc-planning-26-02241-5DAY",
     "reference": "26/02241/5DAY",
     "title": "Ramsey Rural Museum Wood Lane Ramsey Huntingdon PE26 2XD – Fell T4 Elm",
@@ -16,7 +36,7 @@
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-12-03T03:08:27.506Z",
-    "lastSeen": "2026-12-05T12:37:58.325Z",
+    "lastSeen": "2026-12-06T05:00:50.380Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -36,7 +56,7 @@
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-12-01T21:58:00.612Z",
-    "lastSeen": "2026-12-05T12:37:58.325Z",
+    "lastSeen": "2026-12-06T05:00:50.380Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -56,7 +76,7 @@
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
-    "lastSeen": "2026-12-05T12:37:58.325Z",
+    "lastSeen": "2026-12-06T05:00:50.380Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -76,7 +96,7 @@
     "expiresAt": "2026-12-20T00:00:00.000Z",
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
-    "lastSeen": "2026-12-05T12:37:58.325Z",
+    "lastSeen": "2026-12-06T05:00:50.380Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -137,26 +157,6 @@
     "registeredDate": "2026-11-17T00:00:00.000Z",
     "lastUpdated": "2026-11-19T12:09:55.350Z",
     "lastSeen": "2026-12-01T05:01:33.983Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-80276-COND",
-    "reference": "26/80276/COND",
-    "title": "Land North East Of 11A To 15 Star Lane Ramsey – Discharge of conditions 2 (details of the proposed materials) and 3 (hard and soft landscapi",
-    "address": "Land North East Of 11A To 15 Star Lane Ramsey",
-    "proposal": "Discharge of conditions 2 (details of the proposed materials) and 3 (hard and soft landscaping works) of 24/00199/REM",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TO2XJ1IK0PS00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TO2XJ1IK0PS00&activeTab=summary",
-    "sourceHash": "f99a7404e9151011",
-    "expiresAt": "2026-12-06T00:00:00.000Z",
-    "registeredDate": "2026-11-06T00:00:00.000Z",
-    "lastUpdated": "2026-11-19T12:09:55.350Z",
-    "lastSeen": "2026-11-20T05:01:25.186Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
