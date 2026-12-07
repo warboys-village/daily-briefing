@@ -1,5 +1,25 @@
 [
   {
+    "id": "hdc-planning-26-02260-TRCA",
+    "reference": "26/02260/TRCA",
+    "title": "45 High Street Warboys Huntingdon PE28 2TA – T1 Mimosa - Reduce branches by 2-3m to reshape crown T2 Amelanchier - Reduce crown by 0.5m G1 2",
+    "address": "45 High Street Warboys Huntingdon PE28 2TA",
+    "proposal": "T1 Mimosa - Reduce branches by 2-3m to reshape crown T2 Amelanchier - Reduce crown by 0.5m G1 2 x Silver Birch - Reduce heigh by 3m",
+    "status": "Permitted / Approved",
+    "statusLabel": "Permitted / Approved",
+    "statusCategory": "DECIDED",
+    "badgeClass": "badge-approved",
+    "decisionOutcome": null,
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
+    "sourceHash": "33068ece68a80524",
+    "expiresAt": "2027-01-02T00:00:00.000Z",
+    "registeredDate": "2026-12-03T00:00:00.000Z",
+    "lastUpdated": "2026-12-07T14:13:39.725Z",
+    "lastSeen": "2026-12-07T14:13:39.725Z",
+    "sourceName": "Huntingdonshire District Council Planning"
+  },
+  {
     "id": "hdc-planning-26-02208-HHFUL",
     "reference": "26/02208/HHFUL",
     "title": "46 Ramsey Road Warboys Huntingdon PE28 2RW – Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
@@ -10,13 +30,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
-    "sourceHash": "1722a86f1126360f",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
+    "sourceHash": "1699e0276fc91ffd",
     "expiresAt": "2026-12-25T00:00:00.000Z",
     "registeredDate": "2026-11-25T00:00:00.000Z",
     "lastUpdated": "2026-12-06T05:00:21.594Z",
-    "lastSeen": "2026-12-07T05:00:22.656Z",
+    "lastSeen": "2026-12-07T14:13:39.725Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
