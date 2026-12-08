@@ -17,7 +17,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-08T14:54:55.820Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +42,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-08",
-    "lastSeen": "2026-12-08T05:01:52.119Z"
+    "lastSeen": "2026-12-08T14:55:18.019Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -317,7 +317,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-08T05:01:32.555Z"
+    "lastSeen": "2026-12-08T14:55:14.541Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -917,6 +917,26 @@
     "lastSeen": "2026-12-08T05:01:03.735Z"
   },
   {
+    "id": "governance-679dbe001383",
+    "title": "Ramsey Town Council Meeting",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-11-12",
+    "content": "",
+    "summary": "Town council meeting covering agenda items including co-option of two new town councillors, a presentation from Ramsey Cricket Club regarding a CIL application, planning applications, finance items (including grant awards and release of CIL funds for Ramsey Football Club), amenities recommendations (CCTV, Newtown Road Playpark CIL spend, double yellow line consultation), and a code of conduct matter.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "46f7f57cc524fbf2",
+    "expiresAt": "2027-01-11T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-11-12",
+    "lastSeen": "2026-12-08T14:54:55.820Z"
+  },
+  {
     "id": "governance-0e0ce200ad68",
     "title": "Town Council Vacancies Due to Councillor Resignations",
     "meetingTitle": "Ramsey Town Council",
@@ -951,7 +971,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-08T14:54:55.820Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1031,7 +1051,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-08T14:54:55.820Z"
   },
   {
     "id": "governance-45fc1253fa71",

@@ -20,6 +20,26 @@
     "category": "Community Events"
   },
   {
+    "title": "Festive Extravaganza",
+    "eventDate": "2026-12-12",
+    "eventTime": "Saturday 12 December",
+    "venue": "Great Whyte, Ramsey",
+    "content": "Festive Extravaganza community event along Great Whyte.",
+    "isRegular": true,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "sourceName": "Ramsey Town Council",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "id": "events-419a873bddac",
+    "sourceHash": "896ae8b2f236eb4d",
+    "timestamp": "2026-12-12T00:00:00.000Z",
+    "expiresAt": "2026-12-12T23:59:59.999Z",
+    "isSchoolSource": false,
+    "relevance": "place",
+    "category": "Community Events"
+  },
+  {
     "title": "Ramsey Christmas Extravaganza",
     "eventDate": "2026-12-12",
     "eventTime": "12 December 2026",
