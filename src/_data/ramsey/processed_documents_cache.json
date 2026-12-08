@@ -1,6 +1,745 @@
 {
+  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:59.734Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
+          "title": "The Ashbeach Primary School: October Newsletter 2026",
+          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T05:01:59.722Z",
+          "expiresAt": "2026-12-29T05:01:59.722Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://www.ashbeachprimary.co.uk/": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:58.901Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-story-aHR0cHM6Ly93d3",
+          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
+          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T05:01:58.888Z",
+          "expiresAt": "2026-12-29T05:01:58.888Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [
+        {
+          "id": "ashbeach-evt-2026-12-09-forest-school-sessions",
+          "title": "Forest School Sessions",
+          "eventDate": "2026-12-09",
+          "dateDisplay": "09 Dec",
+          "time": "All Day",
+          "eventTime": "09 Dec (All Day)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Forest School Sessions at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=207",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=207",
+          "timestamp": "2026-12-09T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2026-12-10-flu-vaccinations-catchup-sessi",
+          "title": "Flu Vaccinations - Catchup Session",
+          "eventDate": "2026-12-10",
+          "dateDisplay": "10 Dec",
+          "time": "All Day",
+          "eventTime": "10 Dec (All Day)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Flu Vaccinations - Catchup Session at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=219",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=219",
+          "timestamp": "2026-12-10T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2026-12-10-swimming-yr-5-6",
+          "title": "Swimming Yr 5 & 6",
+          "eventDate": "2026-12-10",
+          "dateDisplay": "10 Dec",
+          "time": "1:00pm",
+          "eventTime": "10 Dec (1:00pm)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Swimming Yr 5 & 6 at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=214",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=214",
+          "timestamp": "2026-12-10T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "home"
+    }
+  },
+  "https://juniors.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:57.856Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Junior School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Junior School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T05:01:57.835Z",
+          "expiresAt": "2026-12-29T05:01:57.835Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ramsey-juniors",
+          "schoolName": "Ramsey Junior School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ramsey-juniors-school",
+          "sourceName": "Ramsey Junior School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:56.127Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://infants.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:54.904Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Spinning Infant School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T05:01:54.892Z",
+          "expiresAt": "2026-12-29T05:01:54.892Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "spinning",
+          "schoolName": "Ramsey Spinning Infant School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "spinning-school",
+          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:53.090Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://www.abbey.college/parents-forum": {
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:52.096Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [
+        {
+          "id": "abbey-parents-forum",
+          "title": "Abbey College Parent's Forum",
+          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+          "meetingDate": "2026-12-08",
+          "date": "2026-12-08",
+          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
+          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+          "url": "https://www.abbey.college/parents-forum",
+          "sourceUrl": "https://www.abbey.college/parents-forum",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "parents-forum",
+      "title": "Abbey College Parent's Forum"
+    }
+  },
+  "https://www.abbey.college/term-dates": {
+    "sourceUrl": "https://www.abbey.college/term-dates",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:50.248Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [
+        {
+          "id": "abbey-term-2026-12-21-christmas-holiday",
+          "title": "Christmas Holiday",
+          "eventDate": "2026-12-21",
+          "dateDisplay": "Mon 21 Dec",
+          "time": "School Calendar",
+          "eventTime": "Mon 21 Dec",
+          "venue": "Abbey College, Ramsey",
+          "content": "Christmas Holiday (Mon 21 Dec) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2026-12-21T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
+          "title": "INSET day (Staff only)",
+          "eventDate": "2027-01-04",
+          "dateDisplay": "Mon 4 Jan",
+          "time": "School Calendar",
+          "eventTime": "Mon 4 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-01-05-spring-term-1",
+          "title": "Spring Term 1",
+          "eventDate": "2027-01-05",
+          "dateDisplay": "Tue 5 Jan",
+          "time": "School Calendar",
+          "eventTime": "Tue 5 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-05T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
+          "title": "Half Term Monday 15th February to",
+          "eventDate": "2027-02-19",
+          "dateDisplay": "Fri 19 Feb",
+          "time": "School Calendar",
+          "eventTime": "Fri 19 Feb",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-02-19T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
+          "title": "Spring Term 2 Monday 22nd February",
+          "eventDate": "2027-03-25",
+          "dateDisplay": "Thu 25 Mar",
+          "time": "School Calendar",
+          "eventTime": "Thu 25 Mar",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-03-25T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-04-12-summer-term-1",
+          "title": "Summer Term 1",
+          "eventDate": "2027-04-12",
+          "dateDisplay": "Mon 12 Apr",
+          "time": "School Calendar",
+          "eventTime": "Mon 12 Apr",
+          "venue": "Abbey College, Ramsey",
+          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-04-12T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
+          "title": "Half Term Monday 31st May to",
+          "eventDate": "2027-06-04",
+          "dateDisplay": "Fri 4 Jun",
+          "time": "School Calendar",
+          "eventTime": "Fri 4 Jun",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-06-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "term-dates",
+      "title": "Abbey College Term Dates 2026/27"
+    }
+  },
+  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
+    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:49.939Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Students donated over 100kg of food!",
+          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
+          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
+          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Students donated over 100kg of food!"
+    }
+  },
+  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
+    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:48.626Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Abbey College Joins Meridian Trust",
+          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
+          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
+          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Abbey College Joins Meridian Trust"
+    }
+  },
+  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
+    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:47.401Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
+          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
+          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
+          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
+    }
+  },
+  "https://abbey.college/posts/g-o-l-d": {
+    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:46.054Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "G O L D",
+          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
+          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
+          "url": "https://abbey.college/posts/g-o-l-d",
+          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "G O L DClick to read more"
+    }
+  },
+  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
+    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:45.337Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Bright futures start with small sparks. ✨",
+          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
+          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
+          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Bright futures start with small sparks. ✨Click to read more"
+    }
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:38.448Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "71",
+      "committeeName": "Strategy, Resources and Performance Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:37.496Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "4",
+      "committeeName": "Children and Young People Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:36.449Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "67",
+      "committeeName": "Environment and Green Investment Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:35.383Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "20",
+      "committeeName": "County Council"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
+    "timestamp": "2026-12-08T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:34.156Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "62",
+      "committeeName": "Highways and Transport Committee"
+    },
+    "sourceHash": null
+  },
   "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf": {
-    "processedAt": "2026-12-07T14:14:16.539Z",
+    "processedAt": "2026-12-08T05:01:32.526Z",
     "extractedItems": {
       "url": "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf",
       "numPages": 8,
@@ -40,45 +779,38 @@
     },
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf",
     "sourceHash": null,
-    "timestamp": "2026-12-07T14:14:06.296Z",
+    "timestamp": "2026-12-08T05:01:04.318Z",
     "extractedCategories": {
       "events": [],
       "news": [
         {
           "title": "Ramsey Communities Neighbourhood Plan Passes Independent Assessment",
           "summary": "The Ramsey Communities Neighbourhood Plan has passed independent assessment and is heading toward a community referendum in December 2026.",
-          "content": "The Ramsey Communities Neighbourhood Plan has successfully passed Independent Assessment following local consultations held in the summer of 2025 and subsequent drafting by a resident steering group. The next major step will be a community referendum organized by Huntingdonshire District Council, likely in December 2026, where residents on the electoral register will vote on whether to accept the plan. Adoption of the plan will increase Ramsey Town Council's share of developer contributions (CIL) from 15% to 25%, allowing more money to be spent directly in the community.",
+          "content": "The Ramsey Communities Neighbourhood Plan, developed following community consultations starting in the summer of 2025, has successfully passed an Independent Assessment. The next major step will be a community referendum organized by Huntingdonshire District Council, likely to take place in December 2026, where residents on the electoral register will vote on whether to accept the plan. Adoption of the plan will increase Ramsey Town Council's share of developer contributions (CIL) from 15% to 25%, providing more funds to spend directly within the community.",
           "date": "2026-09-01",
           "isWholeVillage": true
         },
         {
           "title": "Abbey College Students Launch Road Safety Campaign for Hollow Lane",
-          "summary": "Abbey College students are fundraising to help pay for speed reduction measures, including speed cushions, on Hollow Lane.",
-          "content": "Students at Abbey College are actively fundraising toward the £10,000 needed to help pay for speed reduction measures on Hollow Lane. Following student campaigning and a submitted Local Highway Improvement (LHI) bid, speed cushions are planned for the area.",
+          "summary": "Students at Abbey College are fundraising to help pay for speed reduction measures, including planned speed cushions, on Hollow Lane.",
+          "content": "Abbey College students are actively raising funds toward the £10,000 needed to help pay for speed reduction measures on Hollow Lane. Following a student campaign and an LHI bid submission, speed cushions are planned for the area.",
           "date": "2026-09-01",
           "isWholeVillage": true
         }
       ],
       "governance": [
         {
-          "title": "Neighbourhood Plan Referendum Scheduled for December 2026",
+          "title": "Neighbourhood Plan Referendum Planned for December 2026",
           "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
           "meetingDate": "2026-12-01",
-          "summary": "Huntingdonshire District Council is organizing a community referendum for the Ramsey Communities Neighbourhood Plan, scheduled for December 2026, giving residents a direct vote on its adoption.",
+          "summary": "Huntingdonshire District Council is organizing a community referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
           "priority": "HIGH"
         },
         {
-          "title": "CIL Funding Projects and Future Infrastructure Plans",
+          "title": "Town Council Reviewing CIL Funded Projects and Future Proposals",
           "meetingTitle": "Ramsey Town Council",
           "meetingDate": "2026-09-01",
-          "summary": "Ramsey Town Council outlined current and future projects supported by Community Infrastructure Levy (CIL) funds, including improvements at The Moorings, Newtown Road Play Park, public toilets, skate park benches, CCTV installations, and consideration of additional parking behind the doctor’s surgery at Mews Close.",
-          "priority": "STANDARD"
-        },
-        {
-          "title": "Local Highway Improvement (LHI) Updates",
-          "meetingTitle": "Ramsey Town Council",
-          "meetingDate": "2026-09-01",
-          "summary": "The Town Council highlighted the completed footpath extension along Stocking Fen Road and noted an LHI application submitted to Cambridgeshire County Council for speed-reduction measures on the approach to Ramsey St Mary’s.",
+          "summary": "Ramsey Town Council outlined current CIL-funded projects—including improvements at The Moorings, Newtown Road Play Park, public toilets, skate park benches, CCTV, and double yellow lines—while considering future projects such as additional parking behind the doctor's surgery at Mews Close.",
           "priority": "STANDARD"
         }
       ],
@@ -86,21 +818,21 @@
     },
     "metadata": {
       "title": "cloud_download Download Autumn 2026 Newsletter",
-      "parsedDate": "2026-12-07T14:14:06.296Z"
+      "parsedDate": "2026-12-08T05:01:04.318Z"
     }
   },
   "https://www.ramseytowncouncil.gov.uk/town-council-newsletters": {
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceHash": null,
-    "timestamp": "2026-12-07T14:14:06.296Z",
-    "processedAt": "2026-12-07T14:14:14.022Z",
+    "timestamp": "2026-12-08T05:01:04.317Z",
+    "processedAt": "2026-12-08T05:01:20.708Z",
     "extractedCategories": {
       "events": [],
       "news": [
         {
           "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-          "summary": "Ramsey Town Council has published its Autumn 2026 residents communication newsletter, featuring updates on the Neighbourhood Plan, CIL-funded projects, and local improvements.",
-          "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, town improvements, community groups and local initiatives, upcoming events, and future council projects. The publication is available for download on the Ramsey Town Council website.",
+          "summary": "Ramsey Town Council has published its Autumn 2026 residents' communication newsletter, featuring updates on local projects and community initiatives.",
+          "content": "Ramsey Town Council has released the Autumn 2026 edition of its seasonal newsletter. Highlights in this edition include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and council news and future projects.",
           "date": "2026-10-20",
           "isWholeVillage": true
         }
@@ -110,32 +842,348 @@
     },
     "metadata": {
       "title": "Town Council Newsletters",
-      "parsedDate": "2026-12-07T14:14:06.296Z"
+      "parsedDate": "2026-12-08T05:01:04.317Z"
     }
   },
   "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content": {
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content",
-    "timestamp": "2026-12-07T14:14:06.296Z",
-    "processedAt": "2026-12-07T14:14:12.407Z",
+    "timestamp": "2026-12-08T05:01:04.317Z",
+    "processedAt": "2026-12-08T05:01:07.608Z",
     "extractedCategories": {
-      "events": [],
+      "governance": [],
       "news": [
         {
-          "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-          "summary": "Ramsey Town Council has published its Autumn 2026 residents' communication and newsletter, detailing local updates and projects.",
-          "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, local improvements around Ramsey, community groups, local initiatives, upcoming events, and future council projects.",
-          "date": "2026-10-20",
-          "isWholeVillage": true
+          "id": "ramsey-nl-html-2026-12-08",
+          "title": "Skip To Main Content",
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T05:01:04.317Z",
+          "content": "Home » About The Council » Town Council Newsletters Town Council Newsletters Keep up to date with the latest news from Ramsey Town Council. Our seasonal newsletters provide updates on council projects, community initiatives, local events, grants, improvements across the town, and opportunities to get involved. Browse the latest edition below or explore previous newsletters. Latest Newsletter Autumn 2026 Newsletter Highlights include:Ramsey Communities Neighbourhood Plan updateCommunity Infrastructure Levy (CIL) funded projectsImprovements around RamseyCommunity groups and local initiativesUpcoming events and activitiesCouncil news and future projects cloud_download Download Autumn 2026 Newsletter 2026 Newsletters Ramsey Town Council Residents Communication – Autumn 2026 (PDF, 18.9 Mb)This edition includes updates on the Ramsey Communities Neighbourhood Plan, CIL-funded projects, local improvements, community initiatives, upcoming events and what's happening across Ramsey this autumn...",
+          "summary": "Home » About The Council » Town Council Newsletters Town Council Newsletters Keep up to date with the latest news from Ramsey Town Council. Our seasonal newsletters provide updates on council projects, community initiatives, local events, g...",
+          "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content",
+          "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content",
+          "category": "Village News",
+          "sourceId": "ramsey-newsletter",
+          "sourceName": "Ramsey Council Newsletter"
         }
       ],
-      "governance": [],
+      "events": [],
       "planning": []
     },
     "metadata": {
       "title": "Skip To Main Content",
-      "parsedDate": "2026-12-07T14:14:06.296Z"
+      "parsedDate": "2026-12-08T05:01:04.317Z"
     },
     "sourceHash": null
+  },
+  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary": {
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary",
+    "sourceHash": null,
+    "timestamp": "2026-11-24T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:01.274Z",
+    "extractedCategories": {
+      "planning": []
+    },
+    "metadata": {
+      "address": "Vicarage Farm Vicarage Road Waresley Sandy SG19 3DA",
+      "altid": null,
+      "app_size": "Small",
+      "app_state": "Undecided",
+      "app_type": "Trees",
+      "area_id": 64,
+      "area_name": "Huntingdonshire",
+      "associated_id": null,
+      "consulted_date": null,
+      "decided_date": null,
+      "description": "T1 Tree of heaven, remove to ground level T2 Ash - pollard to 5m",
+      "last_changed": "2026-12-07T08:04:24.648048",
+      "last_different": "2026-12-05T14:43:52.583773",
+      "last_scraped": "2026-12-05T14:43:52.583773",
+      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02196/TRCA/",
+      "location": {
+        "coordinates": [
+          -0.171604,
+          52.174183
+        ],
+        "type": "Point"
+      },
+      "location_x": -0.171604,
+      "location_y": 52.174183,
+      "name": "Huntingdonshire/26/02196/TRCA",
+      "other_fields": {
+        "agent_address": "14 Coniston Road Kettering NN16 8UL",
+        "agent_company": "Luke Newman Tree Care",
+        "agent_name": "See source",
+        "applicant_name": "See source",
+        "application_type": "Works to Tree in Con Area",
+        "case_officer": "See source",
+        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP0O4SIKJ5B00",
+        "date_received": "2026-11-24",
+        "date_validated": "2026-11-25",
+        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02196%2FTRCA",
+        "easting": 525128,
+        "lat": 52.17418287628046,
+        "lng": -0.17160359290475888,
+        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP0O4SIKJ5B00",
+        "n_documents": 2,
+        "n_statutory_days": 42,
+        "northing": 254456,
+        "parish": "Waresley-cum-Tetworth",
+        "planning_portal_id": "PP-15394725",
+        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
+        "status": "In progress",
+        "target_decision_date": "2027-01-06",
+        "ward_name": "Great Paxton"
+      },
+      "postcode": "SG19 3DA",
+      "reference": null,
+      "scraper_name": "Huntingdonshire",
+      "start_date": "2026-11-24",
+      "uid": "26/02196/TRCA",
+      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary"
+    }
+  },
+  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary": {
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary",
+    "sourceHash": null,
+    "timestamp": "2026-11-24T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:01.219Z",
+    "extractedCategories": {
+      "planning": []
+    },
+    "metadata": {
+      "address": "The Owl House Holywell Front Holywell St Ives PE27 4TG",
+      "altid": null,
+      "app_size": "Small",
+      "app_state": "Undecided",
+      "app_type": "Trees",
+      "area_id": 64,
+      "area_name": "Huntingdonshire",
+      "associated_id": null,
+      "consulted_date": null,
+      "decided_date": null,
+      "description": "Reduce Laurel (red on photos) by approx 8ft all round, fell Elder (green on photos) , remove Conifer (blue on photos), remove Conifer (yellow on photos) 3 limbs approx 15ft in length and trim Conifer (orange on photos) by approx 2ft all round",
+      "last_changed": "2026-12-07T08:04:24.65683",
+      "last_different": "2026-12-05T14:43:52.583988",
+      "last_scraped": "2026-12-05T14:43:52.583988",
+      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02188/TRCA/",
+      "location": {
+        "coordinates": [
+          -0.039027,
+          52.318743
+        ],
+        "type": "Point"
+      },
+      "location_x": -0.039027,
+      "location_y": 52.318743,
+      "name": "Huntingdonshire/26/02188/TRCA",
+      "other_fields": {
+        "agent_address": "21 Harris Crescent NEEDINGWORTH PE27 4TE",
+        "agent_company": "Bryan Mutter Tree Surgery",
+        "agent_name": "See source",
+        "applicant_name": "See source",
+        "application_type": "Works to Tree in Con Area",
+        "case_officer": "See source",
+        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP04NJIKJ4Q00",
+        "date_received": "2026-11-24",
+        "date_validated": "2026-11-24",
+        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02188%2FTRCA",
+        "easting": 533758,
+        "lat": 52.31874278320548,
+        "lng": -0.03902651818181505,
+        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP04NJIKJ4Q00",
+        "n_documents": 6,
+        "n_statutory_days": 42,
+        "northing": 270770,
+        "parish": "Holywell-cum-Needingworth",
+        "planning_portal_id": "PP-15392678",
+        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
+        "status": "In progress",
+        "target_decision_date": "2027-01-05",
+        "ward_name": "Holywell-cum-Needingworth"
+      },
+      "postcode": "PE27 4TG",
+      "reference": null,
+      "scraper_name": "Huntingdonshire",
+      "start_date": "2026-11-24",
+      "uid": "26/02188/TRCA",
+      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary"
+    }
+  },
+  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP1O81IKJ5F00&activeTab=summary": {
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP1O81IKJ5F00&activeTab=summary",
+    "sourceHash": null,
+    "timestamp": "2026-11-25T00:00:00.000Z",
+    "processedAt": "2026-12-08T05:01:01.112Z",
+    "extractedCategories": {
+      "planning": []
+    },
+    "metadata": {
+      "address": "57 Avenue Road St Neots PE19 1LH",
+      "altid": null,
+      "app_size": "Small",
+      "app_state": "Undecided",
+      "app_type": "Trees",
+      "area_id": 64,
+      "area_name": "Huntingdonshire",
+      "associated_id": null,
+      "consulted_date": null,
+      "decided_date": null,
+      "description": "Fell Robinium",
+      "last_changed": "2026-12-07T08:04:24.643511",
+      "last_different": "2026-12-05T14:43:52.583648",
+      "last_scraped": "2026-12-05T14:43:52.583648",
+      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02197/TRCA/",
+      "location": {
+        "coordinates": [
+          -0.26154,
+          52.230183
+        ],
+        "type": "Point"
+      },
+      "location_x": -0.26154,
+      "location_y": 52.230183,
+      "name": "Huntingdonshire/26/02197/TRCA",
+      "other_fields": {
+        "applicant_address": "57 Avenue Road St Neots PE19 1LH",
+        "applicant_name": "See source",
+        "application_type": "Works to Tree in Con Area",
+        "case_officer": "See source",
+        "comment_date": "2026-12-18",
+        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP1O81IKJ5F00",
+        "date_received": "2026-11-25",
+        "date_validated": "2026-11-25",
+        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02197%2FTRCA",
+        "easting": 518829,
+        "lat": 52.23018337804113,
+        "lng": -0.26154024184479024,
+        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP1O81IKJ5F00",
+        "n_documents": 3,
+        "n_statutory_days": 42,
+        "northing": 260533,
+        "parish": "St Neots",
+        "planning_portal_id": "PP-15394943",
+        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
+        "status": "In progress",
+        "target_decision_date": "2027-01-06",
+        "ward_name": "St Neots Priory Park And Little Paxton"
+      },
+      "postcode": "PE19 1LH",
+      "reference": null,
+      "scraper_name": "Huntingdonshire",
+      "start_date": "2026-11-25",
+      "uid": "26/02197/TRCA",
+      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP1O81IKJ5F00&activeTab=summary"
+    }
+  },
+  "https://www.huntspost.co.uk/news/26796168.expert-warns-four-car-cleaning-methods-can-damage-tyres/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26796168.expert-warns-four-car-cleaning-methods-can-damage-tyres/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-07T16:03:05.000Z",
+    "processedAt": "2026-12-08T05:00:59.254Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Car expert warns of 4 cleaning products that could damage your car tyres",
+      "contentSnippet": "If you are washing your car at home, you should avoid using these four cleaning products on your tyres.",
+      "pubDate": "Mon, 07 Dec 2026 16:03:05 +0000",
+      "isoDate": "2026-12-07T16:03:05.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26796168.expert-warns-four-car-cleaning-methods-can-damage-tyres/?ref=rss": {
+    "processedAt": "2026-12-08T05:00:59.223Z",
+    "cleanTitle": "Car expert warns of 4 cleaning products that could damage your car tyres",
+    "cleanSummary": "If you are trying to save money, you might opt for cleaning your car at home rather than taking it through a car wash. Many people will use cleaning products found in their kitchen cupboards to save some extra money. However, some of the products that are commonly used to clean your car could be damaging it. A car expert has revealed the four kitchen cupboard items that are ruining your car’s tyres. These products could ruin your tyres. (Image: Getty) Reece Bolton, Divisional Manager at Just Tyres, has revealed the kitchen cupboard items that will damage your tyres. Washing up liquid can be useful in cleaning a range of things but it can damage your tyres and leave residue on alloy wheels. Reece said: “Most washing-up liquids contain degreasing agents. \"Over time, they strip the protective oils out of the rubber, and that means drying and cracking far sooner than it should happen.\" Some tyre manufacturers will refuse warranty claims if they know tyre shine has been used on a car. If any silicone-based products get onto the tread or brake discs, it can reduce friction and affect your braking. Reece also added: “I understand the appeal, but tyre shine can hide the early signs of ageing and cracking in the sidewall.” Bleach is too aggressive to be used on car tyres. Reece said: “These are caustic chemicals. “Their job is to burn and corrode, and that's exactly what they do to your wheels and tyres. \"On alloys they damage the protective lacquer, and they attack the rubber where the tyre meets the wheel.\" Using a jet washer can be handy when cleaning a car but it is best to avoid aiming it at your tyre valve. Recommended reading AA warns drivers of busiest Christmas getaway day as 25 million cars expected Rare Cadbury chocolate returns to UK supermarkets after months away Motorists warned of £2,500 fine for breaking Highway Code rule on condensation Reece added: “Jet washing can force water and grit into the valve. \"You'll find yourself topping up the same tyre again and again, with no idea why.\" Will you be avoiding these cleaning products in the future when washing your car? Let us know in the comments."
+  },
+  "https://www.huntspost.co.uk/news/26796717.todays-december-7-krillion-prompts-answers/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26796717.todays-december-7-krillion-prompts-answers/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-07T17:36:52.000Z",
+    "processedAt": "2026-12-08T05:00:59.107Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "What are today's, December 7, Krillion prompts and best answers?",
+      "contentSnippet": "Here are all of the Krillion prompts and the best answers that would get you 100 points for today's (Monday, December 7) dive.",
+      "pubDate": "Mon, 07 Dec 2026 17:36:52 +0000",
+      "isoDate": "2026-12-07T17:36:52.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26796717.todays-december-7-krillion-prompts-answers/?ref=rss": {
+    "processedAt": "2026-12-08T05:00:59.074Z",
+    "cleanTitle": "What are today's, December 7, Krillion prompts and best answers?",
+    "cleanSummary": "If you are obsessed with Krillion, you will already know the aim of the browser game is to find the most uncommon answer to a set of prompts. To help you out, you can find all seven of today’s (Monday, December 7) prompts below to prepare yourself for Krillion. If you have already completed today’s Krillion, you can find the best answers that would have got you 100 points in the game. If you want to try Krillion with no help or spoilers, stop scrolling now. Here are the seven prompts for today’s Krillion: Here are the best answers that would get you 100 points on Krillion: Krillion, a new browser-based quiz, serves up seven prompts each day and rewards users not just for correct answers, but for the most uncommon ones. A common answer like “camera” to the prompt “name an object that has a lens” earns just 10 points, while a more obscure response like “endoscope” is worth 60 points. The game’s creators explain: \"Some prompts can be scored entirely mechanically against a familiarity database of how often a word or name actually turns up in what people read and write.\" \"Others can't be reduced to a number like that, and those get a combination of LLM assistance and a manual pass.\" The game uses AI to help determine the rarity of responses and awards points accordingly. Each point allows the player’s in-game avatar—a piece of krill—to dive deeper into the ocean, with 10 points translating to 100 metres. A “one in a krillion” answer is worth 100 points and pushes the krill down 1,000 metres. With seven prompts, the maximum possible descent is 7,000 metres. Players have just 25 seconds to answer each prompt. What was your best answer for Krillion today? Let us know in the comments."
+  },
+  "https://www.huntspost.co.uk/news/26795558.live-updates-amid-chemical-spillage-a14/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26795558.live-updates-amid-chemical-spillage-a14/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-07T14:38:10.000Z",
+    "processedAt": "2026-12-08T05:00:58.868Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "LIVE: Residual delays after chemical spillage on A14",
+      "contentSnippet": "Good afternoon, we are hearing reports that a lane is closed on the A14 after an \"incident\".",
+      "pubDate": "Mon, 07 Dec 2026 14:38:10 +0000",
+      "isoDate": "2026-12-07T14:38:10.000Z"
+    }
+  },
+  "https://www.huntspost.co.uk/news/26795646.council-challenges-proposed-10-week-chatteris-road-closure/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26795646.council-challenges-proposed-10-week-chatteris-road-closure/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-07T15:03:00.000Z",
+    "processedAt": "2026-12-08T05:00:58.744Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Chatteris road closure faces county council challenge over ten-week disruption",
+      "contentSnippet": "A proposed ten-week closure of a major Chatteris road is facing a Cambridgeshire County Council challenge over its impact on businesses and residents.",
+      "pubDate": "Mon, 07 Dec 2026 15:03:00 +0000",
+      "isoDate": "2026-12-07T15:03:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26795646.council-challenges-proposed-10-week-chatteris-road-closure/?ref=rss": {
+    "processedAt": "2026-12-08T05:00:58.712Z",
+    "cleanTitle": "Chatteris road closure faces county council challenge over ten-week disruption",
+    "cleanSummary": "Find, save and share Public Notices that affect you in the  area. The Public Notice Portal carries statutory public notices published in local newspapers and is the fastest and most effective way of finding out what is happening in YOUR neighbourhood. A proposed ten-week closure of a major Chatteris road is facing a council challenge over its impact on businesses and residents. Cambridgeshire County Council has not fully approved plans to close London Road from January 11 to March 26, 2027. The closure would allow a new roundabout and other highway improvements to be built as part of a housing development. Barratt Homes and David Wilson Homes are linked to the development, while MJ Evans Construction is carrying out the work. Chatteris councillor Jo Fuller-Grey (left) is among those concerned about the road closure, she is pictured with fellow councillor Pete Murphy (right), Sophie Walker (second from right), and nurse Rayleen Burbridge and Alan Pealling. (Image: Steve Barclay) Council officers will question whether the work can be completed more quickly, or carried out with temporary traffic lights and phased construction. A Cambridgeshire County Council spokesperson said: “While health and safety remains key, we are aware of residents’ concerns and we will be challenging the developer on the necessity and duration of the proposed ten-week closure.” “There may be opportunities to undertake a significant proportion of the works using temporary traffic signals and phased construction.” “We will also encourage the developer to explore how construction could otherwise be safely accelerated to minimise disruption.” Businesses fear financial losses, while residents could face long diversions and higher travel costs. Concerns have also been raised about routes through Sutton Gault, which can be affected by winter flooding. The council will review the proposed diversions and contingency plans. Developers will also be asked how they will keep businesses and residents informed and supported during the work. Sophie Walker, who runs FitPilates Ltd at Kestrel Farm, fears clients will not make longer journeys to attend her classes. Sophie Walker said: “This closure will ruin me. It is very unfair, with no compensation and no warning.” Local councillor and business owner Jo Fuller-Gray fears the closure will disrupt daily freight deliveries and drive up transport costs. North East Cambridgeshire MP Steve Barclay has called for an urgent rethink, warning motorists could face detours lasting up to 45 minutes. Mr Barclay criticised what he called a “shocking lack of information” for those directly affected. Mr Barclay said: “A 10-week road closure in Chatteris will cause chaos for local businesses and extra costs for residents. It needs an urgent rethink.” Local businesses are urging residents to back their campaign against the closure."
+  },
+  "https://www.huntspost.co.uk/news/26795818.cambridgeshire-police-launch-six-month-drone-system-trial/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26795818.cambridgeshire-police-launch-six-month-drone-system-trial/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-08T04:00:00.000Z",
+    "processedAt": "2026-12-08T05:00:58.584Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Cambridgeshire police launch six-month trial of rapid-response drones",
+      "contentSnippet": "Cambridgeshire Police launch a six-month drone trial on December 7, deploying rapid aerial support to incidents, find missing people and track suspects.",
+      "pubDate": "Tue, 08 Dec 2026 04:00:00 +0000",
+      "isoDate": "2026-12-08T04:00:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26795818.cambridgeshire-police-launch-six-month-drone-system-trial/?ref=rss": {
+    "processedAt": "2026-12-08T05:00:58.549Z",
+    "cleanTitle": "Cambridgeshire police launch six-month trial of rapid-response drones",
+    "cleanSummary": "Cambridgeshire police have launched a six-month trial of a drone system to help officers respond faster to incidents across the county. The Drone as First Responder project began on Monday, December 7, with a drone based at force headquarters ready for rapid deployment. The drone gives officers a live aerial view of incidents, helping them make decisions and deploy resources more efficiently. Chief Superintendent Chris Treadwell said: \"Drones improve our ability to keep the public safe, providing a fast response and invaluable ‘eyes in the sky’ for a range of incidents. One of the drones being used in the six month trial (Image: Cambridgeshire Police) \"They are a cost-effective way of enhancing operational policing as part of a blended air support model and will allow to respond to calls for service more effectively.\" Specially trained officers pilot the drones to search for missing people, track suspects, cover large areas and provide live intelligence on the ground. Chief Supt Treadwell said: \"This six-month trial will help us understand how a dedicated first responder capability could improve our efficiency and effectiveness even further. \"If we send a drone to a job, it is flying at 20 metres a second (45mph) within a 3.5km radius. \"We’d be on scene in seconds to minutes, and the moment from dispatch to being airborne is 30 seconds.\" Special Constable Adam Courtney, of the BCH Operational Support Unit (OSU), who will be one of the drone pilots for the project (Image: Cambridgeshire Police) He emphasised that the drone is not a replacement for officers but a tool to quickly assess situations and gather evidence. In the past year, the force’s drones have helped find 55 missing people, track 50 suspected criminals, locate 29 vehicles and contain 36 areas of Cambridgeshire. The National Police Chiefs’ Council is developing the DFR scheme nationally, and it has already shown benefits in other force areas. Chief Supt Treadwell said: \"We understand that people may have concerns about privacy and I want to reassure the public that the technology is not about surveillance of law-abiding residents. \"Instead, it is about helping us protect people, locate those who are vulnerable, respond more effectively to incidents and ultimately keep our communities safe. \"We're looking forward to evaluating the results of the trial and seeing how this innovative technology can help improve our service to the public.\" After six months, the force will review the trial’s results and assess the scheme’s benefits, challenges and opportunities."
   },
   "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT3TLIKJ3000": {
     "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT3TLIKJ3000",
@@ -2125,745 +3173,6 @@
     "processedAt": "2026-12-07T14:14:01.053Z",
     "cleanTitle": "Hunts charity delivering food parcels to those in need launches appeal to buy new van",
     "cleanSummary": "A St Neots charity is raising money to replace the van it uses to deliver 200 food parcels a week. Three Pillars Feeding the Homeless and Supporting the Community, St Neots Branch, supports homeless, elderly and vulnerable people across St Neots and the surrounding communities. For six years, volunteers have delivered 200 food parcels a week to people facing financial hardship, loneliness and personal difficulties. Three Pillars has been providing 200 food parcels every week in St Neots and surrounding communities. (Image: Three Pillars) The charity says its van is vital for collecting donated food and delivering it to people who rely on its help, but it needs replacing. Co-founder Mick Pescod has launched a GoFundMe appeal to raise £10,000 for a replacement vehicle. The organisation is hoping to secure match funding through a grant from St Neots Town Council, to ensure it has enough money. Mick said every donation, however small, would help keep volunteers on the road and the service running. People who cannot donate are being urged to share the appeal with friends, family, colleagues and local businesses. The appeal says the branch has supported the community for six years and now needs help to continue. The charity distributes food parcels all year round. All donations will go towards the replacement vehicle. The charity was founded by Ged Dempsey and Mick Pescod."
-  },
-  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:23.870Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
-          "title": "The Ashbeach Primary School: October Newsletter 2026",
-          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T05:01:23.862Z",
-          "expiresAt": "2026-12-28T05:01:23.862Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://www.ashbeachprimary.co.uk/": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:22.998Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-story-aHR0cHM6Ly93d3",
-          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
-          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T05:01:22.991Z",
-          "expiresAt": "2026-12-28T05:01:22.991Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [
-        {
-          "id": "ashbeach-evt-2026-12-09-forest-school-sessions",
-          "title": "Forest School Sessions",
-          "eventDate": "2026-12-09",
-          "dateDisplay": "09 Dec",
-          "time": "All Day",
-          "eventTime": "09 Dec (All Day)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Forest School Sessions at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=207",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=207",
-          "timestamp": "2026-12-09T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        },
-        {
-          "id": "ashbeach-evt-2026-12-10-flu-vaccinations-catchup-sessi",
-          "title": "Flu Vaccinations - Catchup Session",
-          "eventDate": "2026-12-10",
-          "dateDisplay": "10 Dec",
-          "time": "All Day",
-          "eventTime": "10 Dec (All Day)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Flu Vaccinations - Catchup Session at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=219",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=219",
-          "timestamp": "2026-12-10T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        },
-        {
-          "id": "ashbeach-evt-2026-12-10-swimming-yr-5-6",
-          "title": "Swimming Yr 5 & 6",
-          "eventDate": "2026-12-10",
-          "dateDisplay": "10 Dec",
-          "time": "1:00pm",
-          "eventTime": "10 Dec (1:00pm)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Swimming Yr 5 & 6 at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=214",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=214",
-          "timestamp": "2026-12-10T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "home"
-    }
-  },
-  "https://juniors.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:22.039Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Junior School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Junior School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T05:01:22.031Z",
-          "expiresAt": "2026-12-28T05:01:22.031Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ramsey-juniors",
-          "schoolName": "Ramsey Junior School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ramsey-juniors-school",
-          "sourceName": "Ramsey Junior School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:20.729Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://infants.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:19.595Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Spinning Infant School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T05:01:19.587Z",
-          "expiresAt": "2026-12-28T05:01:19.587Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "spinning",
-          "schoolName": "Ramsey Spinning Infant School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "spinning-school",
-          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:18.203Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://www.abbey.college/parents-forum": {
-    "sourceUrl": "https://www.abbey.college/parents-forum",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:17.065Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [
-        {
-          "id": "abbey-parents-forum",
-          "title": "Abbey College Parent's Forum",
-          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
-          "meetingDate": "2026-12-07",
-          "date": "2026-12-07",
-          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
-          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
-          "url": "https://www.abbey.college/parents-forum",
-          "sourceUrl": "https://www.abbey.college/parents-forum",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "parents-forum",
-      "title": "Abbey College Parent's Forum"
-    }
-  },
-  "https://www.abbey.college/term-dates": {
-    "sourceUrl": "https://www.abbey.college/term-dates",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:16.937Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [
-        {
-          "id": "abbey-term-2026-12-21-christmas-holiday",
-          "title": "Christmas Holiday",
-          "eventDate": "2026-12-21",
-          "dateDisplay": "Mon 21 Dec",
-          "time": "School Calendar",
-          "eventTime": "Mon 21 Dec",
-          "venue": "Abbey College, Ramsey",
-          "content": "Christmas Holiday (Mon 21 Dec) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
-          "title": "INSET day (Staff only)",
-          "eventDate": "2027-01-04",
-          "dateDisplay": "Mon 4 Jan",
-          "time": "School Calendar",
-          "eventTime": "Mon 4 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-01-05-spring-term-1",
-          "title": "Spring Term 1",
-          "eventDate": "2027-01-05",
-          "dateDisplay": "Tue 5 Jan",
-          "time": "School Calendar",
-          "eventTime": "Tue 5 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-05T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
-          "title": "Half Term Monday 15th February to",
-          "eventDate": "2027-02-19",
-          "dateDisplay": "Fri 19 Feb",
-          "time": "School Calendar",
-          "eventTime": "Fri 19 Feb",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-02-19T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
-          "title": "Spring Term 2 Monday 22nd February",
-          "eventDate": "2027-03-25",
-          "dateDisplay": "Thu 25 Mar",
-          "time": "School Calendar",
-          "eventTime": "Thu 25 Mar",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-03-25T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-04-12-summer-term-1",
-          "title": "Summer Term 1",
-          "eventDate": "2027-04-12",
-          "dateDisplay": "Mon 12 Apr",
-          "time": "School Calendar",
-          "eventTime": "Mon 12 Apr",
-          "venue": "Abbey College, Ramsey",
-          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-04-12T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
-          "title": "Half Term Monday 31st May to",
-          "eventDate": "2027-06-04",
-          "dateDisplay": "Fri 4 Jun",
-          "time": "School Calendar",
-          "eventTime": "Fri 4 Jun",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-06-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "term-dates",
-      "title": "Abbey College Term Dates 2026/27"
-    }
-  },
-  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
-    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:15.379Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Students donated over 100kg of food!",
-          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
-          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
-          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Students donated over 100kg of food!"
-    }
-  },
-  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
-    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:15.224Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Abbey College Joins Meridian Trust",
-          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
-          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
-          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Abbey College Joins Meridian Trust"
-    }
-  },
-  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
-    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:15.104Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
-          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
-          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
-          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
-    }
-  },
-  "https://abbey.college/posts/g-o-l-d": {
-    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:13.880Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "G O L D",
-          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
-          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
-          "url": "https://abbey.college/posts/g-o-l-d",
-          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "G O L DClick to read more"
-    }
-  },
-  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
-    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-    "sourceHash": null,
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:12.291Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Bright futures start with small sparks. ✨",
-          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
-          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
-          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "date": "2026-12-07",
-          "timestamp": "2026-12-07T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Bright futures start with small sparks. ✨Click to read more"
-    }
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:05.491Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "71",
-      "committeeName": "Strategy, Resources and Performance Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:04.459Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "4",
-      "committeeName": "Children and Young People Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:03.263Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "67",
-      "committeeName": "Environment and Green Investment Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:02.189Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "20",
-      "committeeName": "County Council"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "processedAt": "2026-12-07T05:01:00.983Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "62",
-      "committeeName": "Highways and Transport Committee"
-    },
-    "sourceHash": null
   },
   "https://www.ramseytowncouncil.gov.uk/uploads/agenda-08-october-2026.pdf?v=1790947884": {
     "processedAt": "2026-12-07T05:00:53.162Z",
@@ -17653,824 +17962,6 @@
       "start_date": "2026-11-17",
       "uid": "26/02158/OHL",
       "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOPDPSIK0QG00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOQK44IKJ1300": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOQK44IKJ1300",
-    "sourceHash": null,
-    "timestamp": "2026-11-19T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.245Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "102 Needingworth Road St Ives PE27 5JY",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Full",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-23",
-      "decided_date": null,
-      "description": "Proposed single storey side/rear extension with addtional windows to side elevation",
-      "last_changed": "2026-11-27T07:59:59.665628",
-      "last_different": "2026-11-27T00:22:17.464858",
-      "last_scraped": "2026-11-27T00:22:17.464858",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02164/HHFUL/",
-      "location": {
-        "coordinates": [
-          -0.0652,
-          52.329218
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.0652,
-      "location_y": 52.329218,
-      "name": "Huntingdonshire/26/02164/HHFUL",
-      "other_fields": {
-        "agent_address": "48 Reeve Way Godmanchester PE29 2PH",
-        "agent_company": "JPT Design Consultants Ltd.",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Householder (Full)",
-        "case_officer": "See source",
-        "comment_date": "2026-12-23",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOQK44IKJ1300",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-19",
-        "date_validated": "2026-11-23",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02164%2FHHFUL",
-        "easting": 531943,
-        "last_advertised_date": "2026-12-02",
-        "lat": 52.329217942000994,
-        "latest_advertisement_expiry_date": "2026-12-23",
-        "lng": -0.0652004134496068,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOQK44IKJ1300",
-        "n_documents": 6,
-        "n_statutory_days": 56,
-        "neighbour_consultation_end_date": "2026-12-17",
-        "neighbour_consultation_start_date": "2026-11-26",
-        "northing": 271887,
-        "parish": "St Ives",
-        "planning_portal_id": "PP-15381330",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-18",
-        "ward_name": "St Ives South"
-      },
-      "postcode": "PE27 5JY",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-19",
-      "uid": "26/02164/HHFUL",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOQK44IKJ1300"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSVDDIKJ2L00": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSVDDIKJ2L00",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.213Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Ivy Cottage Loop Road Keyston Huntingdon PE28 0RE",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Conditions",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": "23/02071/FUL",
-      "consulted_date": "2026-12-17",
-      "decided_date": null,
-      "description": "Discharge of condition 12 (run off highway) of 23/02071/FUL",
-      "last_changed": "2026-11-27T07:59:56.334169",
-      "last_different": "2026-11-27T00:22:17.464164",
-      "last_scraped": "2026-11-27T00:22:17.464164",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/80295/COND/",
-      "location": {
-        "coordinates": [
-          -0.469459,
-          52.365303
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.469459,
-      "location_y": 52.365303,
-      "name": "Huntingdonshire/26/80295/COND",
-      "other_fields": {
-        "agent_address": "Unit 1 Highfield Rd Oakley MK43 7TA GB",
-        "agent_company": "Robinson & Hall",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Condition Discharge",
-        "case_officer": "See source",
-        "comment_date": "2026-12-17",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOSVDDIKJ2L00",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F80295%2FCOND",
-        "easting": 504312,
-        "lat": 52.36530285720622,
-        "lng": -0.4694585073480622,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOSVDDIKJ2L00",
-        "n_documents": 2,
-        "n_statutory_days": 56,
-        "northing": 275241,
-        "parish": "Bythorn And Keyston",
-        "planning_portal_id": "PP-15385875",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-15",
-        "ward_name": "Kimbolton"
-      },
-      "postcode": "PE28 0RE",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/80295/COND",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSVDDIKJ2L00"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP3SYRIK0PX00": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP3SYRIK0PX00",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.182Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "AW Grafham To Cambridge Pipeline East Perry Perry",
-      "altid": null,
-      "app_size": "Medium",
-      "app_state": "Undecided",
-      "app_type": "Outline",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-10",
-      "decided_date": null,
-      "description": "Environmental Impact Assessment (EIA) Screening Opinion in relation to the proposed Grafham to Cambridge Water Pipeline Scheme",
-      "last_changed": "2026-11-27T07:59:56.342217",
-      "last_different": "2026-11-27T00:22:17.464409",
-      "last_scraped": "2026-11-27T00:22:17.464409",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/70019/SCRE/",
-      "location": {
-        "coordinates": [
-          -0.128317,
-          52.263258
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.128317,
-      "location_y": 52.263258,
-      "name": "Huntingdonshire/26/70019/SCRE",
-      "other_fields": {
-        "applicant_address": "Lancaster House, Lancaster Way, Ermine Business Park, Huntingdon, Cambridgeshire, PE29 6XU",
-        "applicant_name": "See source",
-        "application_type": "Screening",
-        "case_officer": "See source",
-        "comment_date": "2026-12-10",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP3SYRIK0PX00",
-        "consultation_end_date": "2026-12-10",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F70019%2FSCRE",
-        "easting": 527832,
-        "lat": 52.26325763013927,
-        "lng": -0.12831673526296564,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP3SYRIK0PX00",
-        "n_documents": 30,
-        "n_statutory_days": 21,
-        "northing": 264438,
-        "parish": "Perry",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2026-12-11",
-        "ward_name": "Great Staughton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/70019/SCRE",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP3SYRIK0PX00"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP07KRIK0NY00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP07KRIK0NY00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.152Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "1 Bridgefoot St Ives PE27 5EP",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T1 Ash - reduction by 3-4m in height and crown thin by 20%. T2 Ash - Crown reduce by 3-4m and crown thin by 20%",
-      "last_changed": "2026-11-27T07:59:56.27192",
-      "last_different": "2026-11-26T00:44:30.883776",
-      "last_scraped": "2026-11-26T00:44:30.883776",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02190/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.075367,
-          52.322209
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.075367,
-      "location_y": 52.322209,
-      "name": "Huntingdonshire/26/02190/TRCA",
-      "other_fields": {
-        "applicant_address": "27 Churchill Avenue Wyton On The Hill Huntingdon PE28 2EG",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP07KRIK0NY00",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02190%2FTRCA",
-        "easting": 531271,
-        "lat": 52.32220883468407,
-        "lng": -0.07536698459614123,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP07KRIK0NY00",
-        "n_documents": 2,
-        "n_statutory_days": 42,
-        "northing": 271089,
-        "parish": "St Ives",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-01",
-        "ward_name": "St Ives South"
-      },
-      "postcode": "PE27 5EP",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/02190/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP07KRIK0NY00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOT10FIKJ2V00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOT10FIKJ2V00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.119Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Land West Of Wychwood Church End Hilton",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Conditions",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": "20/00164/OUT",
-      "consulted_date": "2026-12-16",
-      "decided_date": null,
-      "description": "Discharge of condition 18 (Construction Environmental Management Plan) of 20/00164/OUT",
-      "last_changed": "2026-11-27T07:59:59.452913",
-      "last_different": "2026-11-26T00:44:30.881639",
-      "last_scraped": "2026-11-26T00:44:30.881639",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/80297/COND/",
-      "location": {
-        "coordinates": [
-          -0.111877,
-          52.275971
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.111877,
-      "location_y": 52.275971,
-      "name": "Huntingdonshire/26/80297/COND",
-      "other_fields": {
-        "applicant_address": "1310 The Crescent Birmingham Business Park Birmingham B37 7YB",
-        "applicant_name": "See source",
-        "application_type": "Condition Discharge",
-        "case_officer": "See source",
-        "comment_date": "2026-12-16",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOT10FIKJ2V00",
-        "consultation_end_date": "2026-12-16",
-        "consultation_start_date": "2026-11-25",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F80297%2FCOND",
-        "easting": 528917,
-        "lat": 52.275970573154375,
-        "lng": -0.11187682555511592,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOT10FIKJ2V00",
-        "n_documents": 3,
-        "n_statutory_days": 56,
-        "northing": 265881,
-        "parish": "Hilton",
-        "planning_portal_id": "PP-15386346",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-15",
-        "ward_name": "Fenstanton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/80297/COND",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOT10FIKJ2V00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT6NBIKJ3600": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT6NBIKJ3600",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.093Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Land West Of Wychwood Church End Hilton",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Conditions",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": "25/00781/REM",
-      "consulted_date": "2026-12-17",
-      "decided_date": null,
-      "description": "Discharge of condition 11 (ditch crossing details) of 25/00781/REM",
-      "last_changed": "2026-11-27T07:59:56.330862",
-      "last_different": "2026-11-27T00:22:17.464029",
-      "last_scraped": "2026-11-27T00:22:17.464029",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/80299/COND/",
-      "location": {
-        "coordinates": [
-          -0.111991,
-          52.276053
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.111991,
-      "location_y": 52.276053,
-      "name": "Huntingdonshire/26/80299/COND",
-      "other_fields": {
-        "applicant_address": "1310 The Crescent Birmingham Business Park Birmingham B37 7YB",
-        "applicant_name": "See source",
-        "application_type": "Condition Discharge",
-        "case_officer": "See source",
-        "comment_date": "2026-12-17",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOT6NBIKJ3600",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F80299%2FCOND",
-        "easting": 528909,
-        "lat": 52.27605331564573,
-        "lng": -0.11199057610471501,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOT6NBIKJ3600",
-        "n_documents": 10,
-        "n_statutory_days": 56,
-        "northing": 265890,
-        "parish": "Hilton",
-        "planning_portal_id": "PP-15386800",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-15",
-        "ward_name": "Fenstanton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/80299/COND",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOT6NBIKJ3600"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSY6KIKJ2O00": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSY6KIKJ2O00",
-    "sourceHash": null,
-    "timestamp": "2026-11-20T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.062Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "37 Park View Great Stukeley Huntingdon PE28 4AJ",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Full",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-17",
-      "decided_date": null,
-      "description": "Change of use of an existing domestic garage to a dog grooming salon (appointment-only), with associated alterations to the garage frontage, installation of a rear roof ventilation outlet and provision of on-site customer parking",
-      "last_changed": "2026-11-27T07:59:59.661767",
-      "last_different": "2026-11-27T00:22:17.464755",
-      "last_scraped": "2026-11-27T00:22:17.464755",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02179/FUL/",
-      "location": {
-        "coordinates": [
-          -0.210203,
-          52.353479
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.210203,
-      "location_y": 52.353479,
-      "name": "Huntingdonshire/26/02179/FUL",
-      "other_fields": {
-        "agent_address": "58 Percy Green Place 58 Huntingdon PE29 6TZ",
-        "agent_company": "Bright Architectural Solutions",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Full Planning Application",
-        "case_officer": "See source",
-        "comment_date": "2026-12-17",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOSY6KIKJ2O00",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-20",
-        "date_validated": "2026-11-20",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02179%2FFUL",
-        "easting": 521996,
-        "lat": 52.35347862526277,
-        "lng": -0.21020255413365901,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOSY6KIKJ2O00",
-        "n_documents": 5,
-        "n_statutory_days": 56,
-        "neighbour_consultation_end_date": "2026-12-17",
-        "neighbour_consultation_start_date": "2026-11-26",
-        "northing": 274331,
-        "parish": "The Stukeleys",
-        "planning_portal_id": "PP-15384903",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-15",
-        "ward_name": "The Stukeleys"
-      },
-      "postcode": "PE28 4AJ",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-20",
-      "uid": "26/02179/FUL",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOSY6KIKJ2O00"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYQM8IKJ4B00": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYQM8IKJ4B00",
-    "sourceHash": null,
-    "timestamp": "2026-11-23T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:51.023Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Land West Of Wychwood Church End Hilton",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Conditions",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": "25/00781/REM",
-      "consulted_date": "2026-12-17",
-      "decided_date": null,
-      "description": "Discharge of conditions 6 (Bat and Bird Boxes), 7 (Ecological Walk Over) and 8 (Biodiversity Statement) of 25/00781/REM",
-      "last_changed": "2026-11-27T07:59:56.326205",
-      "last_different": "2026-11-27T00:22:17.463418",
-      "last_scraped": "2026-11-27T00:22:17.463418",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/80301/COND/",
-      "location": {
-        "coordinates": [
-          -0.111976,
-          52.276053
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.111976,
-      "location_y": 52.276053,
-      "name": "Huntingdonshire/26/80301/COND",
-      "other_fields": {
-        "applicant_address": "1310 The Crescent Birmingham Business Park Birmingham B37 7YB",
-        "applicant_name": "See source",
-        "application_type": "Condition Discharge",
-        "case_officer": "See source",
-        "comment_date": "2026-12-17",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOYQM8IKJ4B00",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-23",
-        "date_validated": "2026-11-23",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F80301%2FCOND",
-        "easting": 528910,
-        "lat": 52.27605308139931,
-        "lng": -0.11197592764513212,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOYQM8IKJ4B00",
-        "n_documents": 5,
-        "n_statutory_days": 56,
-        "northing": 265890,
-        "parish": "Hilton",
-        "planning_portal_id": "PP-15391296",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-18",
-        "ward_name": "Fenstanton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-23",
-      "uid": "26/80301/COND",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYQM8IKJ4B00"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-24T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:50.991Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "The Owl House Holywell Front Holywell St Ives PE27 4TG",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "Reduce Laurel (red on photos) by approx 8ft all round, fell Elder (green on photos) , remove Conifer (blue on photos), remove Conifer (yellow on photos) 3 limbs approx 15ft in length and trim Conifer (orange on photos) by approx 2ft all round",
-      "last_changed": "2026-11-27T07:59:59.455344",
-      "last_different": "2026-11-26T00:44:30.883882",
-      "last_scraped": "2026-11-26T00:44:30.883882",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02188/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.039027,
-          52.318743
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.039027,
-      "location_y": 52.318743,
-      "name": "Huntingdonshire/26/02188/TRCA",
-      "other_fields": {
-        "agent_address": "21 Harris Crescent NEEDINGWORTH PE27 4TE",
-        "agent_company": "Bryan Mutter Tree Surgery",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP04NJIKJ4Q00",
-        "date_received": "2026-11-24",
-        "date_validated": "2026-11-24",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02188%2FTRCA",
-        "easting": 533758,
-        "lat": 52.31874278320548,
-        "lng": -0.03902651818181505,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP04NJIKJ4Q00",
-        "n_documents": 6,
-        "n_statutory_days": 42,
-        "northing": 270770,
-        "parish": "Holywell-cum-Needingworth",
-        "planning_portal_id": "PP-15392678",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-05",
-        "ward_name": "Holywell-cum-Needingworth"
-      },
-      "postcode": "PE27 4TG",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-24",
-      "uid": "26/02188/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP04NJIKJ4Q00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-24T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:50.965Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Vicarage Farm Vicarage Road Waresley Sandy SG19 3DA",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T1 Tree of heaven, remove to ground level T2 Ash - pollard to 5m",
-      "last_changed": "2026-11-27T07:59:56.266134",
-      "last_different": "2026-11-26T00:44:30.883657",
-      "last_scraped": "2026-11-26T00:44:30.883657",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02196/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.171604,
-          52.174183
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.171604,
-      "location_y": 52.174183,
-      "name": "Huntingdonshire/26/02196/TRCA",
-      "other_fields": {
-        "agent_address": "14 Coniston Road Kettering NN16 8UL",
-        "agent_company": "Luke Newman Tree Care",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP0O4SIKJ5B00",
-        "date_received": "2026-11-24",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02196%2FTRCA",
-        "easting": 525128,
-        "lat": 52.17418287628046,
-        "lng": -0.17160359290475888,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP0O4SIKJ5B00",
-        "n_documents": 2,
-        "n_statutory_days": 42,
-        "northing": 254456,
-        "parish": "Waresley-cum-Tetworth",
-        "planning_portal_id": "PP-15394725",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "Great Paxton"
-      },
-      "postcode": "SG19 3DA",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-24",
-      "uid": "26/02196/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP0O4SIKJ5B00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP221LIKJ5U00": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP221LIKJ5U00",
-    "sourceHash": null,
-    "timestamp": "2026-11-25T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:50.936Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Riverside Park Riverside Road Huntingdon",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T045 (Unidentified) and T046 (Common Lime) - are located around the site entrance gate. These trees will be pruned back to provide a clearance width of 3m for vehicular access. Trees T028 - T044 (Various Species) - are located along the proposed construction access route. These trees will be pruned to allow a 5m height clearance for vehicles. This clearance will help to create a buffer zone between the construction access track and the neighbouring football pitches. Trees T002 and T003 (White Poplar) - Will also be pruned to allow a 5m height clearance for construction plant.",
-      "last_changed": "2026-11-27T07:59:59.657952",
-      "last_different": "2026-11-27T00:22:17.464652",
-      "last_scraped": "2026-11-27T00:22:17.464652",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02199/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.172734,
-          52.331281
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.172734,
-      "location_y": 52.331281,
-      "name": "Huntingdonshire/26/02199/TRCA",
-      "other_fields": {
-        "agent_address": "Thorpe Wood House Thorpe Wood Peterborough Cambridgeshire PE3 6WT GB",
-        "agent_company": "Anglian Water Services Ltd",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP221LIKJ5U00",
-        "date_received": "2026-11-25",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02199%2FTRCA",
-        "easting": 524610,
-        "lat": 52.33128098276085,
-        "lng": -0.1727343631093435,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP221LIKJ5U00",
-        "n_statutory_days": 42,
-        "northing": 271926,
-        "parish": "Huntingdon",
-        "planning_portal_id": "PP-15393783",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "Huntingdon East"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-25",
-      "uid": "26/02199/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP221LIKJ5U00"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUKIKJ6600": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUKIKJ6600",
-    "sourceHash": null,
-    "timestamp": "2026-11-25T00:00:00.000Z",
-    "processedAt": "2026-11-27T13:07:50.908Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "82 Avenue Road St Neots PE19 1LH",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T1 Lawson cypress( Chamaecyparis lawsoniana) reduce height by 1.5 metres.",
-      "last_changed": "2026-11-27T07:59:56.344804",
-      "last_different": "2026-11-27T00:22:17.46454",
-      "last_scraped": "2026-11-27T00:22:17.46454",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02207/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.259017,
-          52.229553
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.259017,
-      "location_y": 52.229553,
-      "name": "Huntingdonshire/26/02207/TRCA",
-      "other_fields": {
-        "agent_address": "21 High Stret Little Paxton St Neots Pe19 6ha",
-        "agent_company": "thompson tree care",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP2FUKIKJ6600",
-        "date_received": "2026-11-25",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02207%2FTRCA",
-        "easting": 519003,
-        "lat": 52.229552754365635,
-        "lng": -0.2590170329620552,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP2FUKIKJ6600",
-        "n_documents": 1,
-        "n_statutory_days": 42,
-        "northing": 260467,
-        "parish": "St Neots",
-        "planning_portal_id": "PP-15392041",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "St Neots Priory Park And Little Paxton"
-      },
-      "postcode": "PE19 1LH",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-25",
-      "uid": "26/02207/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUKIKJ6600"
     }
   }
 }
