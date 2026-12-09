@@ -1,5 +1,25 @@
 [
   {
+    "id": "governance-6a6814861d9a",
+    "title": "Consultation on Proposed Double Yellow Lines at Five Locations",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-12-28",
+    "content": "",
+    "summary": "Ramsey Town Council launched a public consultation regarding proposed double yellow lines at five specific town locations to improve emergency and bus access, with responses to be reviewed and reported back to Full Council.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "3656e4f68887ede6",
+    "expiresAt": "2027-02-26T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-12-28",
+    "lastSeen": "2026-12-09T17:22:37.680Z"
+  },
+  {
     "id": "governance-58f29437da77",
     "title": "Ramsey Town Council Meeting",
     "meetingTitle": "Ramsey Town Council",
@@ -17,7 +37,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-09T05:01:45.648Z"
+    "lastSeen": "2026-12-09T17:22:37.680Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +62,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-09",
-    "lastSeen": "2026-12-09T05:02:04.192Z"
+    "lastSeen": "2026-12-09T17:22:47.042Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -310,10 +330,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is organizing a community referendum for the Ramsey Communities Neighbourhood Plan, scheduled for December 2026, giving residents a direct vote on its adoption.",
+    "summary": "Huntingdonshire District Council is organizing a community referendum in December 2026 for residents to vote on the Ramsey Communities Neighbourhood Plan.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "6e8faf24acb67a2b",
+    "sourceHash": "10fd7d8c18ecbce6",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -322,7 +342,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-07T14:14:16.559Z"
+    "lastSeen": "2026-12-09T17:22:44.015Z"
   },
   {
     "id": "governance-fc8d709cf03d",
@@ -959,7 +979,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-09T05:01:45.648Z"
+    "lastSeen": "2026-12-09T17:22:37.681Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -996,7 +1016,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-09T05:01:45.648Z"
+    "lastSeen": "2026-12-09T17:22:37.681Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1076,7 +1096,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-09T05:01:45.648Z"
+    "lastSeen": "2026-12-09T17:22:37.681Z"
   },
   {
     "id": "governance-45fc1253fa71",

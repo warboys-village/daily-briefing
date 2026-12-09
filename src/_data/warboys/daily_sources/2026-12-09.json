@@ -103,8 +103,8 @@
       "proposal": "Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
       "content": "Planning Application 26/02208/HHFUL: Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway. Location: 46 Ramsey Road Warboys Huntingdon PE28 2RW. Current Status: Permitted / Approved.",
       "summary": "Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
-      "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
+      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
+      "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
       "date": "2026-11-25T00:00:00.000Z",
       "timestamp": "2026-11-25T00:00:00.000Z",
       "status": "Permitted / Approved",
@@ -114,7 +114,7 @@
       "category": "Planning Applications",
       "sourceId": "hdc-planning",
       "sourceName": "Huntingdonshire District Council Planning",
-      "sourceHash": "1699e0276fc91ffd",
+      "sourceHash": "1722a86f1126360f",
       "expiresAt": "2026-12-25T00:00:00.000Z",
       "isSchoolSource": false,
       "isWholeVillage": true,
@@ -382,7 +382,7 @@
       "expiresAt": "2027-01-02T00:00:00.000Z",
       "registeredDate": "2026-12-03T00:00:00.000Z",
       "lastUpdated": "2026-12-07T14:13:39.725Z",
-      "lastSeen": "2026-12-09T05:01:10.521Z",
+      "lastSeen": "2026-12-09T17:22:10.961Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
@@ -396,13 +396,13 @@
       "statusCategory": "DECIDED",
       "badgeClass": "badge-approved",
       "decisionOutcome": null,
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
-      "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
-      "sourceHash": "1699e0276fc91ffd",
+      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
+      "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP2FUQIKJ6800",
+      "sourceHash": "1722a86f1126360f",
       "expiresAt": "2026-12-25T00:00:00.000Z",
       "registeredDate": "2026-11-25T00:00:00.000Z",
       "lastUpdated": "2026-12-06T05:00:21.594Z",
-      "lastSeen": "2026-12-09T05:01:10.521Z",
+      "lastSeen": "2026-12-09T17:22:10.961Z",
       "sourceName": "Huntingdonshire District Council Planning"
     }
   ]
