@@ -112,24 +112,5 @@
     "category": "Village News",
     "isSchoolSource": false,
     "isWholeVillage": true
-  },
-  {
-    "id": "rss-aHR0cHM6Ly9uZXdz",
-    "title": "Ramsey Cricket Club pays tribute to much-loved member after more than 40 years",
-    "content": "Ramsey Cricket Club pays tribute to much-loved member after more than 40 years Cambs Times",
-    "summary": "Ramsey Cricket Club pays tribute to much-loved member after more than 40 years Cambs Times",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREcycE5pWjBtTzhpUWxnMkdPdUpuWWRlMzFEN0xVdm9XMnBuX21iUFBKQlplMFJ4UWFFUVBmTXhGTENUWFlMa2xtd0tUV3VwVExMQ2E4Q1BVeWxkR1VRc0x3WG5EVHVMSi1qVE5fYzlicDZCTUx6SjluaERWOGQ4NUNrdEZHRUhTSW92UGR1RVFGNVZOMDl3",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREcycE5pWjBtTzhpUWxnMkdPdUpuWWRlMzFEN0xVdm9XMnBuX21iUFBKQlplMFJ4UWFFUVBmTXhGTENUWFlMa2xtd0tUV3VwVExMQ2E4Q1BVeWxkR1VRc0x3WG5EVHVMSi1qVE5fYzlicDZCTUx6SjluaERWOGQ4NUNrdEZHRUhTSW92UGR1RVFGNVZOMDl3?oc=5",
-    "sourceHash": "a46a2970dcff3cc0",
-    "expiresAt": "2026-12-10T08:00:00.000Z",
-    "relevance": "place",
-    "date": "2026-11-19T08:00:00.000Z",
-    "firstSeen": "2026-11-28T05:00:36.635Z",
-    "lastSeen": "2026-12-03T05:00:53.735Z",
-    "sourceName": "Google News (Ramsey)",
-    "sourceId": "google-news",
-    "category": "Village News",
-    "isSchoolSource": false,
-    "isWholeVillage": true
   }
 ]
