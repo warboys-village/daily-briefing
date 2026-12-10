@@ -382,5 +382,37 @@
     ],
     "cancelled": false,
     "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-14-christingle-service",
+    "title": "Christingle Service",
+    "eventDate": "2026-12-14",
+    "dateDisplay": "14 Dec",
+    "time": "2:30pm",
+    "eventTime": "14 Dec (2:30pm)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Christingle Service at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=221",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=221",
+    "timestamp": "2026-12-14T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "688040362e2a1b1f",
+    "expiresAt": "2026-12-14T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
   }
 ]
