@@ -414,5 +414,69 @@
     ],
     "cancelled": false,
     "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-15-ks1-christmas-production",
+    "title": "KS1 Christmas Production",
+    "eventDate": "2026-12-15",
+    "dateDisplay": "15 Dec",
+    "time": "All Day",
+    "eventTime": "15 Dec (All Day)",
+    "venue": "The Ashbeach Primary School",
+    "content": "KS1 Christmas Production at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=220",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=220",
+    "timestamp": "2026-12-15T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "40b0d65cc38d663e",
+    "expiresAt": "2026-12-15T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-15-community-library-bus-visit",
+    "title": "Community Library Bus visit",
+    "eventDate": "2026-12-15",
+    "dateDisplay": "15 Dec",
+    "time": "12:30pm",
+    "eventTime": "15 Dec (12:30pm)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Community Library Bus visit at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=142",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=142",
+    "timestamp": "2026-12-15T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "8766656de22bfe0c",
+    "expiresAt": "2026-12-15T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
   }
 ]
