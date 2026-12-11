@@ -62,13 +62,13 @@
       "id": "wpa-school",
       "name": "Warboys Primary Academy",
       "type": "wpa-school",
-      "itemCount": 4,
+      "itemCount": 2,
       "status": "ok",
       "url": "https://www.wpa.education/parents/letters-newsletters"
     }
   ],
   "processedItemCount": 7,
-  "rawItemCount": 10,
+  "rawItemCount": 8,
   "rawItems": [
     {
       "id": "hdc-planning-26-02260-TRCA",
@@ -212,14 +212,14 @@
       "relevance": "place"
     },
     {
-      "id": "wpa-newsletter-published-EXBJtQrDWAcwkgrd",
-      "title": "Warboys Primary Academy: Weekly Newsletter Published (4th December 2026)",
+      "id": "wpa-newsletter-published-dsx9RpWqJtAljtqt",
+      "title": "Warboys Primary Academy: Weekly Newsletter Published (11th September 2026)",
       "content": "Warboys Primary Academy has published its weekly newsletter for families and the community. Includes Headteacher updates, term diary dates, and community information.",
       "summary": "Warboys Primary Academy has published its weekly newsletter.",
-      "url": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
-      "sourceUrl": "https://sway.cloud.microsoft/EXBJtQrDWAcwkgrd?ref=Link",
-      "date": "2026-12-04T12:00:00.000Z",
-      "timestamp": "2026-12-04T12:00:00.000Z",
+      "url": "https://sway.cloud.microsoft/dsx9RpWqJtAljtqt?ref=Link",
+      "sourceUrl": "https://sway.cloud.microsoft/dsx9RpWqJtAljtqt?ref=Link",
+      "date": "2026-09-11T12:00:00.000Z",
+      "timestamp": "2026-09-11T12:00:00.000Z",
       "school": "wpa",
       "schoolName": "Warboys Primary Academy",
       "yearGroups": [
@@ -230,54 +230,8 @@
       "category": "Community News",
       "sourceId": "wpa-school",
       "sourceName": "Warboys Primary Academy",
-      "sourceHash": "b2224424d069c0be",
-      "expiresAt": "2026-12-25T12:00:00.000Z",
-      "isSchoolSource": true
-    },
-    {
-      "id": "wpa-newsletter-published-FOYXcIYCLMsdFEkT",
-      "title": "Warboys Primary Academy: Weekly Newsletter Published (27th November 2026)",
-      "content": "Warboys Primary Academy has published its weekly newsletter for families and the community. Includes Headteacher updates, term diary dates, and community information.",
-      "summary": "Warboys Primary Academy has published its weekly newsletter.",
-      "url": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link",
-      "sourceUrl": "https://sway.cloud.microsoft/FOYXcIYCLMsdFEkT?ref=Link",
-      "date": "2026-11-27T12:00:00.000Z",
-      "timestamp": "2026-11-27T12:00:00.000Z",
-      "school": "wpa",
-      "schoolName": "Warboys Primary Academy",
-      "yearGroups": [
-        "All Years"
-      ],
-      "relevance": "school",
-      "isWholeVillage": false,
-      "category": "Community News",
-      "sourceId": "wpa-school",
-      "sourceName": "Warboys Primary Academy",
-      "sourceHash": "86680a315727bd19",
-      "expiresAt": "2026-12-18T12:00:00.000Z",
-      "isSchoolSource": true
-    },
-    {
-      "id": "wpa-newsletter-published-HaCELBji7Mwm2mG1",
-      "title": "Warboys Primary Academy: Weekly Newsletter Published (20th November 2026)",
-      "content": "Warboys Primary Academy has published its weekly newsletter for families and the community. Includes Headteacher updates, term diary dates, and community information.",
-      "summary": "Warboys Primary Academy has published its weekly newsletter.",
-      "url": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
-      "sourceUrl": "https://sway.cloud.microsoft/HaCELBji7Mwm2mG1?ref=Link",
-      "date": "2026-11-20T12:00:00.000Z",
-      "timestamp": "2026-11-20T12:00:00.000Z",
-      "school": "wpa",
-      "schoolName": "Warboys Primary Academy",
-      "yearGroups": [
-        "All Years"
-      ],
-      "relevance": "school",
-      "isWholeVillage": false,
-      "category": "Community News",
-      "sourceId": "wpa-school",
-      "sourceName": "Warboys Primary Academy",
-      "sourceHash": "3c8135f5cbf08626",
-      "expiresAt": "2026-12-11T12:00:00.000Z",
+      "sourceHash": "efad8a39fd8aed4e",
+      "expiresAt": "2026-10-02T12:00:00.000Z",
       "isSchoolSource": true
     },
     {
@@ -407,7 +361,7 @@
       "expiresAt": "2027-01-01T00:00:00.000Z",
       "registeredDate": "2026-12-02T00:00:00.000Z",
       "lastUpdated": "2026-12-10T18:56:10.156Z",
-      "lastSeen": "2026-12-11T05:01:09.315Z",
+      "lastSeen": "2026-12-11T20:07:03.819Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
@@ -427,7 +381,7 @@
       "expiresAt": "2027-01-02T00:00:00.000Z",
       "registeredDate": "2026-12-03T00:00:00.000Z",
       "lastUpdated": "2026-12-07T14:13:39.725Z",
-      "lastSeen": "2026-12-11T05:01:09.315Z",
+      "lastSeen": "2026-12-11T20:07:03.819Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
@@ -447,7 +401,7 @@
       "expiresAt": "2026-12-25T00:00:00.000Z",
       "registeredDate": "2026-11-25T00:00:00.000Z",
       "lastUpdated": "2026-12-06T05:00:21.594Z",
-      "lastSeen": "2026-12-11T05:01:09.315Z",
+      "lastSeen": "2026-12-11T20:07:03.819Z",
       "sourceName": "Huntingdonshire District Council Planning"
     }
   ]
