@@ -17,7 +17,32 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-11T20:07:50.770Z"
+    "lastSeen": "2026-12-12T05:01:22.732Z"
+  },
+  {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-12",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "003dffadbb1f1e41",
+    "expiresAt": "2027-02-10T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-12",
+    "lastSeen": "2026-12-12T05:01:37.388Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -62,7 +87,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-11T20:07:50.770Z"
+    "lastSeen": "2026-12-12T05:01:22.732Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -400,10 +425,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is organizing a public referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
+    "summary": "Huntingdonshire District Council is planning a public referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "931d182eb28cc997",
+    "sourceHash": "9db0f4b77dc7bd6d",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -412,7 +437,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-11T20:07:57.569Z"
+    "lastSeen": "2026-12-12T05:01:27.966Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1029,7 +1054,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-11T20:07:50.770Z"
+    "lastSeen": "2026-12-12T05:01:22.732Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -1066,7 +1091,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-11T20:07:50.770Z"
+    "lastSeen": "2026-12-12T05:01:22.732Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1146,7 +1171,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-11T20:07:50.770Z"
+    "lastSeen": "2026-12-12T05:01:22.732Z"
   },
   {
     "id": "governance-45fc1253fa71",
