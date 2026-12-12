@@ -17,7 +17,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-12T05:01:22.732Z"
+    "lastSeen": "2026-12-12T18:56:53.552Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +42,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-12",
-    "lastSeen": "2026-12-12T05:01:37.388Z"
+    "lastSeen": "2026-12-12T18:57:05.113Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -87,7 +87,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-12T05:01:22.732Z"
+    "lastSeen": "2026-12-12T18:56:53.552Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -385,10 +385,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is organizing a community referendum in December 2026 for residents to vote on the adopted Ramsey Communities Neighbourhood Plan, which will increase the Town Council's CIL developer contribution share from 15% to 25%.",
+    "summary": "Huntingdonshire District Council is organizing a public referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "90eb5520f74d407c",
+    "sourceHash": "1d5d45ceb7ca4193",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -397,7 +397,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-04T04:49:59.119Z"
+    "lastSeen": "2026-12-12T18:56:59.376Z"
   },
   {
     "id": "governance-d701f345c11b",
@@ -1054,7 +1054,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-12T05:01:22.732Z"
+    "lastSeen": "2026-12-12T18:56:53.552Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -1091,7 +1091,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-12T05:01:22.732Z"
+    "lastSeen": "2026-12-12T18:56:53.552Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1171,7 +1171,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-12T05:01:22.732Z"
+    "lastSeen": "2026-12-12T18:56:53.552Z"
   },
   {
     "id": "governance-45fc1253fa71",
