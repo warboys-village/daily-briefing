@@ -17,7 +17,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-15T05:01:34.955Z"
+    "lastSeen": "2026-12-15T23:50:16.990Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +42,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-15",
-    "lastSeen": "2026-12-15T05:02:00.103Z"
+    "lastSeen": "2026-12-15T23:50:29.880Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -162,7 +162,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-15T05:01:34.955Z"
+    "lastSeen": "2026-12-15T23:50:16.990Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -492,7 +492,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-10T05:02:14.111Z"
+    "lastSeen": "2026-12-15T23:50:27.645Z"
   },
   {
     "id": "governance-fc8d709cf03d",
@@ -1129,7 +1129,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-15T05:01:34.955Z"
+    "lastSeen": "2026-12-15T23:50:16.990Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -1154,10 +1154,10 @@
     "meetingTitle": "Ramsey Town Council Planning Meeting",
     "meetingDate": "2026-10-22",
     "content": "",
-    "summary": "The council discussed planning applications including a 2-bed bungalow at 284 Herne Road (Ramsey St Mary's), a change of use to a SEN day school at Westward House (Bury Road), and temporary retail/community units on the Great Whyte Pedestrian Island. Discussions also covered feedback on online planning training, the Development Management Committee regarding David Wilson Homes, and responses to the Huntingdonshire District Council Local Plan consultation.",
+    "summary": "Council members to review planning applications including a new 2-bed bungalow at 284 Herne Road (Ramsey St Mary's), change of use for a SEN day school at Westward House (Bury Road), and complete a vote regarding temporary retail/community units on the Great Whyte pedestrian island. Discussions also scheduled on the HDC Local Plan consultation and feedback from the David Wilson Homes Development Management Committee.",
     "url": "https://www.ramseytowncouncil.gov.uk/documents",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "25fc7d20a7f70567",
+    "sourceHash": "c47728cc0a42331f",
     "expiresAt": "2026-12-21T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -1166,7 +1166,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-15T05:01:34.955Z"
+    "lastSeen": "2026-12-15T23:50:16.990Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1249,6 +1249,26 @@
     "lastSeen": "2026-12-15T05:01:34.955Z"
   },
   {
+    "id": "governance-f509807a14d2",
+    "title": "Council Vacancies Arising from Councillor Resignations",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-10-22",
+    "content": "",
+    "summary": "Notice given of two vacancies on the Town Council following the resignations of Councillor Ash Austin and Councillor Phil Rose. An election will be held if requested in writing by ten electors within 14 statutory days to the Returning Officer at Huntingdonshire District Council; otherwise, the council will fill the vacancies by co-option.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "620ab1a2c147062b",
+    "expiresAt": "2026-12-21T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-10-22",
+    "lastSeen": "2026-12-15T23:50:16.990Z"
+  },
+  {
     "id": "governance-45fc1253fa71",
     "title": "Ramsey Communities Neighbourhood Plan and CIL Projects Update",
     "meetingTitle": "Ramsey Town Council",
@@ -1274,10 +1294,10 @@
     "meetingTitle": "Ramsey Town Council",
     "meetingDate": "2026-10-20",
     "content": "",
-    "summary": "Publication of the Autumn 2026 residents communication detailing updates on the Ramsey Communities Neighbourhood Plan, CIL-funded projects, local improvements, and council initiatives.",
+    "summary": "Publication of the council's seasonal newsletter detailing ongoing progress with the Ramsey Communities Neighbourhood Plan, local infrastructure improvements, and Community Infrastructure Levy (CIL) funded projects across the town.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "7e0e379280b6b9bc",
+    "sourceHash": "0bbf12ceed91172f",
     "expiresAt": "2026-12-19T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -1286,7 +1306,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-10-20",
-    "lastSeen": "2026-12-02T05:01:55.948Z"
+    "lastSeen": "2026-12-15T23:50:27.645Z"
   },
   {
     "id": "governance-06f78c1d680e",
@@ -1347,5 +1367,25 @@
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-10-20",
     "lastSeen": "2026-12-10T18:57:23.986Z"
+  },
+  {
+    "id": "governance-c1d2acdf751b",
+    "title": "Ramsey Communities Neighbourhood Plan and CIL Updates",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-10-20",
+    "content": "",
+    "summary": "Publication of the Autumn 2026 council newsletter highlighting progress on the Ramsey Communities Neighbourhood Plan and Community Infrastructure Levy (CIL) funded projects across the town.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "14439e1af57a5f1c",
+    "expiresAt": "2026-12-19T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-newsletter",
+    "priority": "STANDARD",
+    "sourceName": "Ramsey Council Newsletter",
+    "date": "2026-10-20",
+    "lastSeen": "2026-12-15T23:50:27.645Z"
   }
 ]
