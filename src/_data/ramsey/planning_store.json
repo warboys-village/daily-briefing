@@ -16,7 +16,7 @@
     "expiresAt": "2027-01-02T00:00:00.000Z",
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-15T23:49:52.814Z",
+    "lastSeen": "2026-12-16T05:01:24.797Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -36,7 +36,7 @@
     "expiresAt": "2027-01-01T00:00:00.000Z",
     "registeredDate": "2026-12-02T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-15T23:49:52.814Z",
+    "lastSeen": "2026-12-16T05:01:24.797Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -56,7 +56,7 @@
     "expiresAt": "2026-12-25T00:00:00.000Z",
     "registeredDate": "2026-11-25T00:00:00.000Z",
     "lastUpdated": "2026-12-06T05:00:50.380Z",
-    "lastSeen": "2026-12-15T23:49:52.814Z",
+    "lastSeen": "2026-12-16T05:01:24.797Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -137,26 +137,6 @@
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
     "lastSeen": "2026-12-07T05:00:40.908Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02126-HHFUL",
-    "reference": "26/02126/HHFUL",
-    "title": "24 Ramsey Road St Ives PE27 5RD – Single story side and rear extension",
-    "address": "24 Ramsey Road St Ives PE27 5RD",
-    "proposal": "Single story side and rear extension",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOL050IKIXI00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TOL050IKIXI00&activeTab=summary",
-    "sourceHash": "50265bbb747c5c5a",
-    "expiresAt": "2026-12-16T00:00:00.000Z",
-    "registeredDate": "2026-11-16T00:00:00.000Z",
-    "lastUpdated": "2026-11-22T05:01:35.172Z",
-    "lastSeen": "2026-11-27T05:01:25.651Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {

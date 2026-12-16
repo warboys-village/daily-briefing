@@ -478,5 +478,101 @@
     ],
     "cancelled": false,
     "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-16-ks1-christmas-production",
+    "title": "KS1 Christmas Production",
+    "eventDate": "2026-12-16",
+    "dateDisplay": "16 Dec",
+    "time": "All Day",
+    "eventTime": "16 Dec (All Day)",
+    "venue": "The Ashbeach Primary School",
+    "content": "KS1 Christmas Production at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=220",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=220",
+    "timestamp": "2026-12-16T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "d08570d416b48c92",
+    "expiresAt": "2026-12-16T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-17-christmas-dinner",
+    "title": "Christmas Dinner",
+    "eventDate": "2026-12-17",
+    "dateDisplay": "17 Dec",
+    "time": "1:00pm",
+    "eventTime": "17 Dec (1:00pm)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Christmas Dinner at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=222",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=222",
+    "timestamp": "2026-12-17T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "1c6a52fc16af3204",
+    "expiresAt": "2026-12-17T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2026-12-21-christmas-holiday",
+    "title": "Christmas Holiday",
+    "eventDate": "2026-12-21",
+    "dateDisplay": "21 Dec",
+    "time": "8:30am",
+    "eventTime": "21 Dec (8:30am)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Christmas Holiday at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+    "timestamp": "2026-12-21T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "73ca58c4452f371b",
+    "expiresAt": "2026-12-21T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
   }
 ]
