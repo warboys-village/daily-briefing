@@ -16,7 +16,7 @@
     "expiresAt": "2027-01-02T00:00:00.000Z",
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-16T14:52:37.079Z",
+    "lastSeen": "2026-12-17T05:01:07.024Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -36,7 +36,7 @@
     "expiresAt": "2027-01-01T00:00:00.000Z",
     "registeredDate": "2026-12-02T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-16T14:52:37.079Z",
+    "lastSeen": "2026-12-17T05:01:07.024Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -56,7 +56,7 @@
     "expiresAt": "2026-12-25T00:00:00.000Z",
     "registeredDate": "2026-11-25T00:00:00.000Z",
     "lastUpdated": "2026-12-06T05:00:50.380Z",
-    "lastSeen": "2026-12-16T14:52:37.079Z",
+    "lastSeen": "2026-12-17T05:01:07.024Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -137,46 +137,6 @@
     "registeredDate": "2026-11-20T00:00:00.000Z",
     "lastUpdated": "2026-11-29T05:00:52.137Z",
     "lastSeen": "2026-12-07T05:00:40.908Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02139-TREE",
-    "reference": "26/02139/TREE",
-    "title": "Fairmead Park Ramsey Road Upwood – Please refer to schedule of recommendations highlighted within Appendix 1 of submitted Tree Survey",
-    "address": "Fairmead Park Ramsey Road Upwood",
-    "proposal": "Please refer to schedule of recommendations highlighted within Appendix 1 of submitted Tree Survey",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TON9L3IK0NY00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TON9L3IK0NY00&activeTab=summary",
-    "sourceHash": "cfeab9b1dc2b5e80",
-    "expiresAt": "2026-12-17T00:00:00.000Z",
-    "registeredDate": "2026-11-17T00:00:00.000Z",
-    "lastUpdated": "2026-11-19T12:09:55.350Z",
-    "lastSeen": "2026-12-01T05:01:33.983Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02147-TREE",
-    "reference": "26/02147/TREE",
-    "title": "Ramsey Road Clinic Ramsey Road St Ives PE27 5RA – Dead Walnut - Fell to ground level",
-    "address": "Ramsey Road Clinic Ramsey Road St Ives PE27 5RA",
-    "proposal": "Dead Walnut - Fell to ground level",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TONGYAIKIZM00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TONGYAIKIZM00&activeTab=summary",
-    "sourceHash": "42d1522a6b61b7c6",
-    "expiresAt": "2026-12-17T00:00:00.000Z",
-    "registeredDate": "2026-11-17T00:00:00.000Z",
-    "lastUpdated": "2026-11-19T12:09:55.350Z",
-    "lastSeen": "2026-12-01T05:01:33.983Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
