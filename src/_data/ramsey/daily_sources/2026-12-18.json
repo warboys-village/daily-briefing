@@ -1706,8 +1706,8 @@
     },
     {
       "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-      "summary": "Ramsey Town Council has published its Autumn 2026 residents communication, featuring updates on the Neighbourhood Plan and CIL-funded projects.",
-      "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights in this edition include an update on the Ramsey Communities Neighbourhood Plan, details on Community Infrastructure Levy (CIL) funded projects, local improvements, community initiatives, upcoming events, and council news and future projects across Ramsey.",
+      "summary": "Ramsey Town Council has published its Autumn 2026 residents communication newsletter, featuring updates on local projects, the Neighbourhood Plan, and community initiatives.",
+      "content": "Ramsey Town Council has released the Autumn 2026 edition of its seasonal newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and council news and future projects.",
       "date": "2026-10-20",
       "isWholeVillage": true,
       "sourceId": "ramsey-newsletter",
@@ -1715,7 +1715,7 @@
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "id": "news-ec57cbcc89cf",
-      "sourceHash": "d41af7ec4946596a",
+      "sourceHash": "2712f8ff9fb76f4a",
       "timestamp": "2026-10-20T00:00:00.000Z",
       "expiresAt": "2026-11-10T00:00:00.000Z",
       "isSchoolSource": false,
@@ -1724,8 +1724,8 @@
     },
     {
       "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-      "summary": "Ramsey Town Council has published its Autumn 2026 residents communication, featuring updates on the Neighbourhood Plan, CIL-funded projects, and local improvements.",
-      "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights of this edition include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and council news and future projects.",
+      "summary": "Ramsey Town Council has published its Autumn 2026 residents' communication newsletter featuring updates on local projects and community initiatives.",
+      "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and council news and future projects.",
       "date": "2026-10-20",
       "isWholeVillage": true,
       "sourceId": "ramsey-newsletter",
@@ -1733,7 +1733,7 @@
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "id": "news-ec57cbcc89cf",
-      "sourceHash": "881a471ce56f6811",
+      "sourceHash": "45fd8c2487a9cfc6",
       "timestamp": "2026-10-20T00:00:00.000Z",
       "expiresAt": "2026-11-10T00:00:00.000Z",
       "isSchoolSource": false,
@@ -1743,7 +1743,7 @@
     {
       "title": "Ramsey Communities Neighbourhood Plan Passes Independent Assessment",
       "summary": "The Ramsey Communities Neighbourhood Plan has passed independent assessment and is heading toward a community referendum in December 2026.",
-      "content": "The Ramsey Communities Neighbourhood Plan, shaped by resident consultations starting in the summer of 2025, has successfully passed Independent Assessment. The next major step will be a community referendum organized by Huntingdonshire District Council, likely to take place in December 2026, where registered electors will vote yes or no to adopt the plan. Adopting the plan will increase Ramsey Town Council's share of developer contributions (CIL) from 15% to 25%, bringing more funding directly into the community for local infrastructure, housing, and green spaces.",
+      "content": "The Ramsey Communities Neighbourhood Plan has passed another significant step following independent assessment. Developed with local voices via consultation over the summer of 2025 and a steering group of residents, the next major step will be a community vote through a referendum organised by Huntingdonshire District Council, likely in December 2026. Adoption of the plan will mean Ramsey receives 25% of developer contributions (CIL) rather than the current 15%, directing more money back into the community.",
       "date": "2026-09-01",
       "isWholeVillage": true,
       "sourceId": "ramsey-newsletter",
@@ -1751,7 +1751,7 @@
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "id": "news-b84cb90261e2",
-      "sourceHash": "28523f32cf979869",
+      "sourceHash": "4b0503c1962e7da1",
       "timestamp": "2026-09-01T00:00:00.000Z",
       "expiresAt": "2026-09-22T00:00:00.000Z",
       "isSchoolSource": false,
@@ -1760,8 +1760,8 @@
     },
     {
       "title": "Abbey College Students Launch Road Safety Campaign for Hollow Lane",
-      "summary": "Students at Abbey College are fundraising to help pay for planned speed cushions and safety measures on Hollow Lane.",
-      "content": "Abbey College students are raising funds toward the £10,000 required to help pay for speed reduction measures on Hollow Lane. Following a student campaign and an LHI bid submitted by the school, speed cushions are planned for the area. The school community is seeking donations from residents to support the project.",
+      "summary": "Abbey College students are fundraising to help pay for speed reduction measures on Hollow Lane.",
+      "content": "Abbey College students are raising funds towards the £10,000 needed to help pay for speed reduction measures on Hollow Lane. Students have been campaigning, the school submitted a Local Highways Improvement (LHI) bid, and speed cushions are planned.",
       "date": "2026-09-01",
       "isWholeVillage": true,
       "sourceId": "ramsey-newsletter",
@@ -1769,7 +1769,7 @@
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "id": "news-444f50cf7933",
-      "sourceHash": "836e6403dbedc200",
+      "sourceHash": "8e1caac0c1b4ec82",
       "timestamp": "2026-09-01T00:00:00.000Z",
       "expiresAt": "2026-09-22T00:00:00.000Z",
       "isSchoolSource": false,
@@ -1777,38 +1777,38 @@
       "category": "Village News"
     },
     {
-      "title": "Ramsey Communities Neighbourhood Plan Referendum Planned",
-      "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
-      "meetingDate": "2026-12-01",
-      "summary": "Huntingdonshire District Council is scheduled to hold a public referendum in December 2026 for the adoption of the Ramsey Communities Neighbourhood Plan, which will increase the Town Council's CIL developer contribution share from 15% to 25%.",
-      "priority": "HIGH",
+      "title": "Ramsey Communities Neighbourhood Plan and CIL Project Updates",
+      "meetingTitle": "Ramsey Town Council",
+      "meetingDate": "2026-10-20",
+      "summary": "Ramsey Town Council released its seasonal newsletter detailing progress on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, and local town improvements.",
+      "priority": "STANDARD",
       "sourceId": "ramsey-newsletter",
       "sourceName": "Ramsey Council Newsletter",
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-      "id": "governance-13fb6e86f860",
-      "sourceHash": "e3db6c5286272bfe",
-      "timestamp": "2026-12-01T00:00:00.000Z",
-      "expiresAt": "2027-01-30T00:00:00.000Z",
+      "id": "governance-06f78c1d680e",
+      "sourceHash": "74c968c52edac484",
+      "timestamp": "2026-10-20T00:00:00.000Z",
+      "expiresAt": "2026-12-19T00:00:00.000Z",
       "isSchoolSource": false,
       "isWholeVillage": true,
       "relevance": "place",
       "category": "Village News & Governance"
     },
     {
-      "title": "Town Council Review of CIL Funded Projects",
-      "meetingTitle": "Ramsey Town Council",
-      "meetingDate": "2026-09-01",
-      "summary": "Ramsey Town Council outlined current and future projects supported by Community Infrastructure Levy (CIL) funding, including improvements at The Moorings, Newtown Road Play Park, public toilets, skate park benches, CCTV installations, double yellow lines, and proposed additional parking behind the doctor's surgery at Mews Close.",
-      "priority": "STANDARD",
+      "title": "Ramsey Communities Neighbourhood Plan Referendum Planned for December 2026",
+      "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
+      "meetingDate": "2026-12-01",
+      "summary": "Huntingdonshire District Council is planning to organise a community referendum in December 2026 for the Ramsey Communities Neighbourhood Plan, where residents will vote on whether to accept the plan.",
+      "priority": "HIGH",
       "sourceId": "ramsey-newsletter",
       "sourceName": "Ramsey Council Newsletter",
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-      "id": "governance-f7a7cccdd2e6",
-      "sourceHash": "11cc50c881c7952b",
-      "timestamp": "2026-09-01T00:00:00.000Z",
-      "expiresAt": "2026-10-31T00:00:00.000Z",
+      "id": "governance-e4261e33ef4b",
+      "sourceHash": "6120fc3bca31a1d6",
+      "timestamp": "2026-12-01T00:00:00.000Z",
+      "expiresAt": "2027-01-30T00:00:00.000Z",
       "isSchoolSource": false,
       "isWholeVillage": true,
       "relevance": "place",
@@ -2086,7 +2086,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Town Council",
       "date": "2026-12-28",
-      "lastSeen": "2026-12-18T05:01:06.833Z"
+      "lastSeen": "2026-12-18T10:02:59.773Z"
     },
     {
       "id": "governance-58f29437da77",
@@ -2106,7 +2106,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Town Council",
       "date": "2026-12-10",
-      "lastSeen": "2026-12-18T05:01:06.833Z"
+      "lastSeen": "2026-12-18T10:02:59.773Z"
     },
     {
       "id": "governance-e823d6df0abe",
@@ -2154,10 +2154,10 @@
       "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
       "meetingDate": "2026-12-01",
       "content": "",
-      "summary": "Huntingdonshire District Council is planning a community referendum for December 2026 regarding the adoption of the Ramsey Communities Neighbourhood Plan, which will increase local CIL developer contributions to 25%.",
+      "summary": "Huntingdonshire District Council is planning to organise a community referendum in December 2026 for the Ramsey Communities Neighbourhood Plan, where residents will vote on whether to accept the plan.",
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-      "sourceHash": "c4aba921a594ee78",
+      "sourceHash": "6120fc3bca31a1d6",
       "expiresAt": "2027-01-30T00:00:00.000Z",
       "relevance": "place",
       "isSchoolSource": false,
@@ -2166,7 +2166,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Council Newsletter",
       "date": "2026-12-01",
-      "lastSeen": "2026-12-16T14:53:10.960Z"
+      "lastSeen": "2026-12-18T10:03:05.530Z"
     },
     {
       "id": "governance-d701f345c11b",
@@ -2423,7 +2423,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Town Council",
       "date": "2026-11-12",
-      "lastSeen": "2026-12-18T05:01:06.833Z"
+      "lastSeen": "2026-12-18T10:02:59.773Z"
     },
     {
       "id": "governance-0e0ce200ad68",
@@ -2460,7 +2460,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Town Council",
       "date": "2026-10-22",
-      "lastSeen": "2026-12-18T05:01:06.833Z"
+      "lastSeen": "2026-12-18T10:02:59.773Z"
     },
     {
       "id": "rtc-doc-0-2026-10-22",
@@ -2560,7 +2560,7 @@
       "priority": "HIGH",
       "sourceName": "Ramsey Town Council",
       "date": "2026-10-22",
-      "lastSeen": "2026-12-18T05:01:06.833Z"
+      "lastSeen": "2026-12-18T10:02:59.773Z"
     },
     {
       "id": "governance-45fc1253fa71",
@@ -2608,10 +2608,10 @@
       "meetingTitle": "Ramsey Town Council",
       "meetingDate": "2026-10-20",
       "content": "",
-      "summary": "Ramsey Town Council published updates regarding the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, and local improvements across the town in its Autumn 2026 newsletter.",
+      "summary": "Ramsey Town Council released its seasonal newsletter detailing progress on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, and local town improvements.",
       "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
       "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-      "sourceHash": "d35d04cae14d0dfa",
+      "sourceHash": "74c968c52edac484",
       "expiresAt": "2026-12-19T00:00:00.000Z",
       "relevance": "place",
       "isSchoolSource": false,
@@ -2620,7 +2620,7 @@
       "priority": "STANDARD",
       "sourceName": "Ramsey Council Newsletter",
       "date": "2026-10-20",
-      "lastSeen": "2026-12-15T05:01:46.349Z"
+      "lastSeen": "2026-12-18T10:03:05.530Z"
     },
     {
       "id": "governance-8582fe0be105",
@@ -2719,7 +2719,7 @@
       "expiresAt": "2027-01-02T00:00:00.000Z",
       "registeredDate": "2026-12-03T00:00:00.000Z",
       "lastUpdated": "2026-12-10T18:56:36.645Z",
-      "lastSeen": "2026-12-18T05:01:00.899Z",
+      "lastSeen": "2026-12-18T10:02:56.626Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
@@ -2739,7 +2739,7 @@
       "expiresAt": "2027-01-01T00:00:00.000Z",
       "registeredDate": "2026-12-02T00:00:00.000Z",
       "lastUpdated": "2026-12-10T18:56:36.645Z",
-      "lastSeen": "2026-12-18T05:01:00.899Z",
+      "lastSeen": "2026-12-18T10:02:56.626Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
@@ -2759,7 +2759,7 @@
       "expiresAt": "2026-12-25T00:00:00.000Z",
       "registeredDate": "2026-11-25T00:00:00.000Z",
       "lastUpdated": "2026-12-06T05:00:50.380Z",
-      "lastSeen": "2026-12-18T05:01:00.899Z",
+      "lastSeen": "2026-12-18T10:02:56.626Z",
       "sourceName": "Huntingdonshire District Council Planning"
     },
     {
