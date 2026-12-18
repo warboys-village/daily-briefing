@@ -606,5 +606,37 @@
     ],
     "cancelled": false,
     "notes": ""
+  },
+  {
+    "id": "ashbeach-evt-2027-01-05-start-of-spring-term",
+    "title": "Start of Spring Term",
+    "eventDate": "2027-01-05",
+    "dateDisplay": "05 Jan",
+    "time": "All Day",
+    "eventTime": "05 Jan (All Day)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Start of Spring Term at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+    "timestamp": "2027-01-05T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "1d1f6ef93b4589c6",
+    "expiresAt": "2027-01-05T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
   }
 ]
