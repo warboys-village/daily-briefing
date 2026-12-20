@@ -17,7 +17,32 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-18T10:02:59.773Z"
+    "lastSeen": "2026-12-20T05:01:49.079Z"
+  },
+  {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-20",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "3c31cc888fb66deb",
+    "expiresAt": "2027-02-18T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-20",
+    "lastSeen": "2026-12-20T05:02:18.411Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -290,6 +315,66 @@
     "lastSeen": "2026-12-10T18:57:32.181Z"
   },
   {
+    "id": "governance-abe3fb15c572",
+    "title": "Draft Budget 2027/28 Recommendation",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-12-10",
+    "content": "",
+    "summary": "Recommendation to approve the draft budget for 2027/28 subject to Band D final figures from HDC.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "b3b74abeca9c3db3",
+    "expiresAt": "2027-02-08T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-12-10",
+    "lastSeen": "2026-12-20T05:01:49.079Z"
+  },
+  {
+    "id": "governance-4fcbafe604af",
+    "title": "Mews Close Car Park Project Funding Support",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-12-10",
+    "content": "",
+    "summary": "Recommendation that the council fully support the application to HDC for funds from the strategic portion of CIL for the Mews Close Car Park project, and to provide 10% match funding (approx. £40-50K) from Council funds.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "bb324879d0e7ea89",
+    "expiresAt": "2027-02-08T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-12-10",
+    "lastSeen": "2026-12-20T05:01:49.079Z"
+  },
+  {
+    "id": "governance-48a4ca3bf498",
+    "title": "Future Scooters Booking",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-12-10",
+    "content": "",
+    "summary": "Recommendation to book Future Scooters for twelve sessions across Spring and Summer 2027.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "8fc4905f83221e88",
+    "expiresAt": "2027-02-08T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "STANDARD",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-12-10",
+    "lastSeen": "2026-12-20T05:01:49.079Z"
+  },
+  {
     "id": "abbey-parents-forum",
     "title": "Abbey College Parent's Forum",
     "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
@@ -495,10 +580,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "The Ramsey Communities Neighbourhood Plan is progressing to a public referendum in December 2026 following successful independent assessment.",
+    "summary": "Huntingdonshire District Council is organizing a community referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "c79b89f7360a619d",
+    "sourceHash": "a6e7a6f1efbf4383",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -507,7 +592,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-14T05:01:25.773Z"
+    "lastSeen": "2026-12-20T05:02:04.028Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1229,7 +1314,27 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-18T10:02:59.773Z"
+    "lastSeen": "2026-12-20T05:01:49.079Z"
+  },
+  {
+    "id": "governance-5b5fba509044",
+    "title": "Co-option of New Town Councillors",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-11-12",
+    "content": "",
+    "summary": "Sarah Harrington and Harvey Woodhouse were successfully co-opted as the two new Town Councillors following a vote among three candidates.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "741208ed62799750",
+    "expiresAt": "2027-01-11T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "STANDARD",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-11-12",
+    "lastSeen": "2026-12-20T05:01:49.079Z"
   },
   {
     "id": "governance-0e0ce200ad68",
@@ -1266,7 +1371,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-18T10:02:59.773Z"
+    "lastSeen": "2026-12-20T05:01:49.079Z"
   },
   {
     "id": "rtc-doc-0-2026-10-22",
@@ -1366,6 +1471,6 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-10-22",
-    "lastSeen": "2026-12-18T10:02:59.773Z"
+    "lastSeen": "2026-12-20T05:01:49.079Z"
   }
 ]
