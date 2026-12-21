@@ -17,7 +17,32 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
+  },
+  {
+    "id": "abbey-parents-forum",
+    "title": "Abbey College Parent's Forum",
+    "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+    "meetingDate": "2026-12-21",
+    "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+    "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son",
+    "url": "https://www.abbey.college/parents-forum",
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": "9ee9bda90d70d3c8",
+    "expiresAt": "2027-02-19T00:00:00.000Z",
+    "relevance": "school",
+    "yearGroups": [
+      "All Years"
+    ],
+    "isSchoolSource": true,
+    "school": "abbey",
+    "schoolName": "Abbey College, Ramsey",
+    "isWholeVillage": false,
+    "sourceId": "abbey-college",
+    "priority": "STANDARD",
+    "sourceName": "Abbey College Weekly Updates",
+    "date": "2026-12-21",
+    "lastSeen": "2026-12-21T05:01:38.855Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -332,7 +357,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   },
   {
     "id": "governance-4fcbafe604af",
@@ -352,7 +377,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   },
   {
     "id": "governance-48a4ca3bf498",
@@ -372,7 +397,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -592,7 +617,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -645,10 +670,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is planning to organise a community referendum in December 2026 for the Ramsey Communities Neighbourhood Plan, where residents will vote on whether to accept the plan.",
+    "summary": "Following successful independent assessment, a public referendum on the Ramsey Communities Neighbourhood Plan is scheduled for December 2026 to secure adoption and increase local CIL developer contributions to 25%.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "6120fc3bca31a1d6",
+    "sourceHash": "77764148f9754763",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -657,7 +682,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-18T10:03:05.530Z"
+    "lastSeen": "2026-12-21T05:01:26.040Z"
   },
   {
     "id": "governance-d701f345c11b",
@@ -1314,7 +1339,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   },
   {
     "id": "governance-5b5fba509044",
@@ -1334,143 +1359,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
-  },
-  {
-    "id": "governance-0e0ce200ad68",
-    "title": "Town Council Vacancies Due to Councillor Resignations",
-    "meetingTitle": "Ramsey Town Council",
-    "meetingDate": "2026-10-22",
-    "content": "",
-    "summary": "Notice given of two council vacancies following the resignations of Councillor Ash Austin and Councillor Phil Rose. An election will be held if requested in writing by ten electors within 14 statutory days to the Returning Officer at Huntingdonshire District Council; otherwise, the Town Council will fill the vacancies by co-option.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "ec94ac8d5efe58d3",
-    "expiresAt": "2026-12-21T01:00:00.000Z",
-    "relevance": "place",
-    "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-11-14T20:24:03.020Z"
-  },
-  {
-    "id": "governance-d1c7555bc562",
-    "title": "Planning Applications and Consultations Review",
-    "meetingTitle": "Ramsey Town Council Planning Meeting",
-    "meetingDate": "2026-10-22",
-    "content": "",
-    "summary": "Council members to review planning applications including a new 2-bed bungalow at 284 Herne Road (Ramsey St Mary's), change of use for a SEN day school at Westward House (Bury Road), and complete a vote regarding temporary retail/community units on the Great Whyte pedestrian island. Discussions also scheduled on the HDC Local Plan consultation and feedback from the David Wilson Homes Development Management Committee.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "c47728cc0a42331f",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
-  },
-  {
-    "id": "rtc-doc-0-2026-10-22",
-    "title": "Planning Meeting agenda 20261022: You are hereby summoned to attend a meeting of Ramsey Town Council to be held at 7pm on Thursday 22n",
-    "meetingTitle": "Planning Meeting agenda 20261022",
-    "meetingDate": "2026-10-22",
-    "content": "You are hereby summoned to attend a meeting of Ramsey Town Council to be held at 7pm on Thursday 22nd October 2026, in The Lavender Room, Ramsey Town Council, Great Whyte, Ramsey, when the following items of business will be transacted: -",
-    "summary": "You are hereby summoned to attend a meeting of Ramsey Town Council to be held at 7pm on Thursday 22nd October 2026, in The Lavender Room, Ramsey Town Council, Great Whyte, Ramsey, when the following items of business will be transacted: -...",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceHash": "3ab1358eff635430",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-03T03:08:34.545Z"
-  },
-  {
-    "id": "rtc-doc-1-2026-10-22",
-    "title": "Planning Meeting agenda 20261022: Please ensure all mobile phones are switched off or turned to silent during the meeting",
-    "meetingTitle": "Planning Meeting agenda 20261022",
-    "meetingDate": "2026-10-22",
-    "content": "Please ensure all mobile phones are switched off or turned to silent during the meeting. The meeting room will open to the public at 18.50.",
-    "summary": "Please ensure all mobile phones are switched off or turned to silent during the meeting. The meeting room will open to the public at 18.50....",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceHash": "f07b9d29ed65aaf4",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-03T03:08:34.545Z"
-  },
-  {
-    "id": "rtc-doc-2-2026-10-22",
-    "title": "Planning Meeting agenda 20261022: Lisa Renfree                                      16th October 2026",
-    "meetingTitle": "Planning Meeting agenda 20261022",
-    "meetingDate": "2026-10-22",
-    "content": "Lisa Renfree                                      16th October 2026",
-    "summary": "Lisa Renfree                                      16th October 2026...",
-    "url": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/agenda-22-october-planning-2026lr.pdf?v=1792397005",
-    "sourceHash": "cc5b020c8adbe00e",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "STANDARD",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-03T03:08:34.545Z"
-  },
-  {
-    "id": "governance-db89b98995dd",
-    "title": "Town Council Vacancies Following Resignations",
-    "meetingTitle": "Ramsey Town Council",
-    "meetingDate": "2026-10-22",
-    "content": "",
-    "summary": "Notice given of two vacancies on the Town Council due to the resignations of Councillor Ash Austin and Councillor Phil Rose. An election will be held if ten electors request one in writing to the Returning Officer within 14 statutory days; otherwise, the council will fill the vacancies by co-option.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "cc1c0785a2c34976",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-15T05:01:34.955Z"
-  },
-  {
-    "id": "governance-f509807a14d2",
-    "title": "Council Vacancies Arising from Councillor Resignations",
-    "meetingTitle": "Ramsey Town Council",
-    "meetingDate": "2026-10-22",
-    "content": "",
-    "summary": "Notice given of two vacancies on the Town Council following the resignations of Councillor Ash Austin and Councillor Phil Rose. An election will be held if requested in writing by ten electors within 14 statutory days to the Returning Officer at Huntingdonshire District Council; otherwise, the council will fill the vacancies by co-option.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "620ab1a2c147062b",
-    "expiresAt": "2026-12-21T00:00:00.000Z",
-    "relevance": "place",
-    "isSchoolSource": false,
-    "isWholeVillage": true,
-    "sourceId": "ramsey-town",
-    "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
-    "date": "2026-10-22",
-    "lastSeen": "2026-12-20T09:45:15.592Z"
+    "lastSeen": "2026-12-21T05:01:19.298Z"
   }
 ]
