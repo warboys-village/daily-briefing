@@ -17,7 +17,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -42,7 +42,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-21",
-    "lastSeen": "2026-12-21T05:01:38.855Z"
+    "lastSeen": "2026-12-21T11:13:26.762Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -357,7 +357,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "governance-4fcbafe604af",
@@ -377,7 +377,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "governance-48a4ca3bf498",
@@ -397,7 +397,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -600,24 +600,24 @@
     "lastSeen": "2026-12-02T05:02:07.383Z"
   },
   {
-    "id": "governance-2d5c819d57eb",
+    "id": "governance-e823d6df0abe",
     "title": "Ramsey Communities Neighbourhood Plan Referendum Scheduled",
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "A community referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will decide whether the plan is adopted and increase CIL receipts for the Town Council from 15% to 25%.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "c4a0388d792dc106",
+    "summary": "A public referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will determine if the plan is adopted and increase CIL developer contributions to the Town Council from 15% to 25%.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "24a986b316f32a2c",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
     "isWholeVillage": true,
-    "sourceId": "ramsey-town",
+    "sourceId": "ramsey-newsletter",
     "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
+    "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:24.017Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1279,7 +1279,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -1299,7 +1299,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -1319,7 +1319,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-08T05:01:03.735Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   },
   {
     "id": "governance-679dbe001383",
@@ -1359,6 +1359,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-21T05:01:19.298Z"
+    "lastSeen": "2026-12-21T11:13:05.686Z"
   }
 ]
