@@ -20,6 +20,26 @@
     "lastSeen": "2026-12-22T05:01:34.239Z"
   },
   {
+    "id": "governance-59c5e6e06566",
+    "title": "Proposed Double Yellow Lines Consultation at Five Locations",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-12-28",
+    "content": "",
+    "summary": "Ramsey Town Council launched a public consultation regarding proposed double yellow lines (no waiting at any time) at five locations across the town to improve emergency vehicle and bus access, clear pavements, and maintain clear carriageways.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "f71a9d4b73924a0a",
+    "expiresAt": "2027-02-26T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-12-28",
+    "lastSeen": "2026-12-22T10:48:19.133Z"
+  },
+  {
     "id": "abbey-parents-forum",
     "title": "Abbey College Parent's Forum",
     "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
@@ -42,7 +62,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-22",
-    "lastSeen": "2026-12-22T05:01:55.775Z"
+    "lastSeen": "2026-12-22T10:48:28.568Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -382,7 +402,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-22T05:01:34.239Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "governance-4fcbafe604af",
@@ -402,7 +422,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-22T05:01:34.239Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "governance-48a4ca3bf498",
@@ -422,7 +442,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-22T05:01:34.239Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -625,24 +645,24 @@
     "lastSeen": "2026-12-02T05:02:07.383Z"
   },
   {
-    "id": "governance-2d5c819d57eb",
+    "id": "governance-e823d6df0abe",
     "title": "Ramsey Communities Neighbourhood Plan Referendum Scheduled",
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "A community referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will decide whether the plan is adopted and increase CIL receipts for the Town Council from 15% to 25%.",
-    "url": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
-    "sourceHash": "c4a0388d792dc106",
+    "summary": "A community referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will determine its adoption and increase local CIL developer contributions to 25%.",
+    "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
+    "sourceHash": "2ab052ddeaf84b54",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
     "isWholeVillage": true,
-    "sourceId": "ramsey-town",
+    "sourceId": "ramsey-newsletter",
     "priority": "HIGH",
-    "sourceName": "Ramsey Town Council",
+    "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-22T05:01:34.240Z"
+    "lastSeen": "2026-12-22T10:48:26.594Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1324,7 +1344,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-22T05:01:34.240Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -1344,7 +1364,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-22T05:01:34.240Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -1364,7 +1384,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-22T05:01:34.240Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   },
   {
     "id": "governance-679dbe001383",
@@ -1404,6 +1424,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-22T05:01:34.239Z"
+    "lastSeen": "2026-12-22T10:48:19.133Z"
   }
 ]
