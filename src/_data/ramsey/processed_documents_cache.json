@@ -1,6 +1,721 @@
 {
+  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:02:02.074Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
+          "title": "The Ashbeach Primary School: October Newsletter 2026",
+          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T05:02:02.062Z",
+          "expiresAt": "2027-01-12T05:02:02.062Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://www.ashbeachprimary.co.uk/": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:02:01.203Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-story-aHR0cHM6Ly93d3",
+          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
+          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T05:02:01.189Z",
+          "expiresAt": "2027-01-12T05:02:01.189Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [
+        {
+          "id": "ashbeach-evt-2026-12-21-christmas-holiday",
+          "title": "Christmas Holiday",
+          "eventDate": "2026-12-21",
+          "dateDisplay": "21 Dec",
+          "time": "8:30am",
+          "eventTime": "21 Dec (8:30am)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Christmas Holiday at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+          "timestamp": "2026-12-21T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2027-01-04-teacher-training-day",
+          "title": "Teacher Training Day",
+          "eventDate": "2027-01-04",
+          "dateDisplay": "04 Jan",
+          "time": "8:30am",
+          "eventTime": "04 Jan (8:30am)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Teacher Training Day at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
+          "timestamp": "2027-01-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2027-01-05-start-of-spring-term",
+          "title": "Start of Spring Term",
+          "eventDate": "2027-01-05",
+          "dateDisplay": "05 Jan",
+          "time": "All Day",
+          "eventTime": "05 Jan (All Day)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Start of Spring Term at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+          "timestamp": "2027-01-05T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "home"
+    }
+  },
+  "https://juniors.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:02:00.168Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Junior School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Junior School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T05:02:00.155Z",
+          "expiresAt": "2027-01-12T05:02:00.155Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ramsey-juniors",
+          "schoolName": "Ramsey Junior School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ramsey-juniors-school",
+          "sourceName": "Ramsey Junior School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:58.606Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://infants.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:57.841Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Spinning Infant School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T05:01:57.829Z",
+          "expiresAt": "2027-01-12T05:01:57.829Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "spinning",
+          "schoolName": "Ramsey Spinning Infant School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "spinning-school",
+          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:56.629Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://www.abbey.college/parents-forum": {
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:55.754Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [
+        {
+          "id": "abbey-parents-forum",
+          "title": "Abbey College Parent's Forum",
+          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+          "meetingDate": "2026-12-22",
+          "date": "2026-12-22",
+          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
+          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+          "url": "https://www.abbey.college/parents-forum",
+          "sourceUrl": "https://www.abbey.college/parents-forum",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "parents-forum",
+      "title": "Abbey College Parent's Forum"
+    }
+  },
+  "https://www.abbey.college/term-dates": {
+    "sourceUrl": "https://www.abbey.college/term-dates",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:55.094Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [
+        {
+          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
+          "title": "INSET day (Staff only)",
+          "eventDate": "2027-01-04",
+          "dateDisplay": "Mon 4 Jan",
+          "time": "School Calendar",
+          "eventTime": "Mon 4 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-01-05-spring-term-1",
+          "title": "Spring Term 1",
+          "eventDate": "2027-01-05",
+          "dateDisplay": "Tue 5 Jan",
+          "time": "School Calendar",
+          "eventTime": "Tue 5 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-05T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
+          "title": "Half Term Monday 15th February to",
+          "eventDate": "2027-02-19",
+          "dateDisplay": "Fri 19 Feb",
+          "time": "School Calendar",
+          "eventTime": "Fri 19 Feb",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-02-19T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
+          "title": "Spring Term 2 Monday 22nd February",
+          "eventDate": "2027-03-25",
+          "dateDisplay": "Thu 25 Mar",
+          "time": "School Calendar",
+          "eventTime": "Thu 25 Mar",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-03-25T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-04-12-summer-term-1",
+          "title": "Summer Term 1",
+          "eventDate": "2027-04-12",
+          "dateDisplay": "Mon 12 Apr",
+          "time": "School Calendar",
+          "eventTime": "Mon 12 Apr",
+          "venue": "Abbey College, Ramsey",
+          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-04-12T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
+          "title": "Half Term Monday 31st May to",
+          "eventDate": "2027-06-04",
+          "dateDisplay": "Fri 4 Jun",
+          "time": "School Calendar",
+          "eventTime": "Fri 4 Jun",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-06-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "term-dates",
+      "title": "Abbey College Term Dates 2026/27"
+    }
+  },
+  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
+    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:54.094Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Students donated over 100kg of food!",
+          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
+          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
+          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Students donated over 100kg of food!"
+    }
+  },
+  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
+    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:53.282Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Abbey College Joins Meridian Trust",
+          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
+          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
+          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Abbey College Joins Meridian Trust"
+    }
+  },
+  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
+    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:51.614Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
+          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
+          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
+          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
+    }
+  },
+  "https://abbey.college/posts/g-o-l-d": {
+    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:51.311Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "G O L D",
+          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
+          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
+          "url": "https://abbey.college/posts/g-o-l-d",
+          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "G O L DClick to read more"
+    }
+  },
+  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
+    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:50.639Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Bright futures start with small sparks. ✨",
+          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
+          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
+          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "date": "2026-12-22",
+          "timestamp": "2026-12-22T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Bright futures start with small sparks. ✨Click to read more"
+    }
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:46.014Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "71",
+      "committeeName": "Strategy, Resources and Performance Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:44.827Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "4",
+      "committeeName": "Children and Young People Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:43.607Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "67",
+      "committeeName": "Environment and Green Investment Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:42.638Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "20",
+      "committeeName": "County Council"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
+    "timestamp": "2026-12-22T00:00:00.000Z",
+    "processedAt": "2026-12-22T05:01:41.493Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "62",
+      "committeeName": "Highways and Transport Committee"
+    },
+    "sourceHash": null
+  },
   "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf": {
-    "processedAt": "2026-12-21T11:13:24.004Z",
+    "processedAt": "2026-12-22T05:01:39.913Z",
     "extractedItems": {
       "url": "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf",
       "numPages": 8,
@@ -40,38 +755,38 @@
     },
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf",
     "sourceHash": null,
-    "timestamp": "2026-12-21T11:13:06.102Z",
+    "timestamp": "2026-12-22T05:01:34.730Z",
     "extractedCategories": {
       "events": [],
       "news": [
         {
           "title": "Ramsey Communities Neighbourhood Plan Passes Independent Assessment",
-          "summary": "The Ramsey Communities Neighbourhood Plan has successfully passed independent assessment and is heading toward a public referendum in December 2026.",
-          "content": "The Ramsey Communities Neighbourhood Plan, prepared following public consultation in summer 2025 and subsequent drafting by a resident steering group, has passed independent assessment. The next major step is a community vote via a referendum organized by Huntingdonshire District Council, expected in December 2026. Voters will be asked to accept or reject the plan. Adopting the plan will increase Ramsey Town Council's share of developer contributions (CIL) from 15% to 25%, directing more money straight into local community projects.",
+          "summary": "The Ramsey Communities Neighbourhood Plan has passed independent assessment and is heading toward a community referendum in December 2026.",
+          "content": "The Ramsey Communities Neighbourhood Plan, developed following public consultations starting in the summer of 2025, has successfully passed an Independent Assessment. The next major step will be a community referendum organized by Huntingdonshire District Council, expected in December 2026, where residents on the electoral register will vote on whether to accept the plan. Adoption of the plan will increase Ramsey Town Council's share of developer contributions (CIL) from 15% to 25%, providing additional funds for local infrastructure, affordable housing, and the protection of green spaces and heritage assets.",
           "date": "2026-09-01",
           "isWholeVillage": true
         },
         {
           "title": "Abbey College Students Launch Road Safety Campaign for Hollow Lane",
-          "summary": "Students at Abbey College are fundraising to help pay for speed reduction measures on Hollow Lane.",
-          "content": "Abbey College students are raising funds towards the £10,000 required to help pay for planned speed cushions and speed reduction measures on Hollow Lane. The school previously submitted a Local Highways Improvement (LHI) bid, and students are actively campaigning and seeking donations from the community.",
+          "summary": "Abbey College students are fundraising to help pay for speed reduction measures, including speed cushions, on Hollow Lane.",
+          "content": "Students at Abbey College are actively raising funds toward a £10,000 goal to help pay for speed reduction measures, such as speed cushions, on Hollow Lane. Following a student campaign and an LHI bid submitted by the school, the community is being encouraged to support the initiative.",
           "date": "2026-09-01",
           "isWholeVillage": true
         }
       ],
       "governance": [
         {
-          "title": "Ramsey Communities Neighbourhood Plan Referendum Scheduled",
-          "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
+          "title": "Upcoming Neighbourhood Plan Referendum Planned for December 2026",
+          "meetingTitle": "Huntingdonshire District Council / Ramsey Town Council",
           "meetingDate": "2026-12-01",
-          "summary": "A public referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will determine if the plan is adopted and increase CIL developer contributions to the Town Council from 15% to 25%.",
+          "summary": "A community referendum for the Ramsey Communities Neighbourhood Plan is scheduled for December 2026, which will determine its formal adoption and increase local CIL receipts to 25%.",
           "priority": "HIGH"
         },
         {
-          "title": "Town Council CIL Funding and Local Highways Initiative Updates",
+          "title": "Town Council CIL Funding Projects Update",
           "meetingTitle": "Ramsey Town Council",
           "meetingDate": "2026-09-01",
-          "summary": "Ramsey Town Council outlined current CIL-supported projects—including improvements at The Moorings, Newtown Road Play Park, public toilets, skate park benches, CCTV, and double yellow lines—while considering future projects like additional parking at Mews Close. The Council also noted a recent LHI footpath extension on Stocking Fen Road and a pending speed-reduction application for Ramsey St Mary's.",
+          "summary": "Ramsey Town Council outlined current and future projects supported by Community Infrastructure Levy (CIL) funds, including improvements at The Moorings, Newtown Road Play Park, public toilets, skate park benches, CCTV installations, and consideration of parking behind the doctor's surgery at Mews Close.",
           "priority": "STANDARD"
         }
       ],
@@ -79,21 +794,21 @@
     },
     "metadata": {
       "title": "cloud_download Download Autumn 2026 Newsletter",
-      "parsedDate": "2026-12-21T11:13:06.102Z"
+      "parsedDate": "2026-12-22T05:01:34.730Z"
     }
   },
   "https://www.ramseytowncouncil.gov.uk/town-council-newsletters": {
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceHash": null,
-    "timestamp": "2026-12-21T11:13:06.102Z",
-    "processedAt": "2026-12-21T11:13:16.885Z",
+    "timestamp": "2026-12-22T05:01:34.729Z",
+    "processedAt": "2026-12-22T05:01:37.940Z",
     "extractedCategories": {
       "events": [],
       "news": [
         {
           "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-          "summary": "Ramsey Town Council has published its Autumn 2026 residents communication newsletter featuring updates on local projects, grants, and community initiatives.",
-          "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and future council projects.",
+          "summary": "Ramsey Town Council has published its Autumn 2026 residents' communication, featuring updates on the Neighbourhood Plan, CIL-funded projects, and local improvements.",
+          "content": "Ramsey Town Council has released the Autumn 2026 edition of its seasonal newsletter. Highlights include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events, and future council projects.",
           "date": "2026-10-20",
           "isWholeVillage": true
         }
@@ -103,20 +818,20 @@
     },
     "metadata": {
       "title": "Town Council Newsletters",
-      "parsedDate": "2026-12-21T11:13:06.102Z"
+      "parsedDate": "2026-12-22T05:01:34.729Z"
     }
   },
   "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content": {
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters#content",
-    "timestamp": "2026-12-21T11:13:06.101Z",
-    "processedAt": "2026-12-21T11:13:11.115Z",
+    "timestamp": "2026-12-22T05:01:34.729Z",
+    "processedAt": "2026-12-22T05:01:36.164Z",
     "extractedCategories": {
       "events": [],
       "news": [
         {
-          "title": "Ramsey Town Council Autumn 2026 Newsletter Released",
-          "summary": "Ramsey Town Council has published its Autumn 2026 residents communication newsletter, featuring updates on local projects and community initiatives.",
-          "content": "Ramsey Town Council has released its Autumn 2026 newsletter. Highlights in this edition include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups and local initiatives, upcoming events and activities, and future council projects.",
+          "title": "Ramsey Town Council Autumn 2026 Newsletter Published",
+          "summary": "Ramsey Town Council has released its Autumn 2026 residents communication newsletter, featuring updates on the Neighbourhood Plan and local projects.",
+          "content": "Ramsey Town Council has published its Autumn 2026 newsletter. Highlights in this edition include updates on the Ramsey Communities Neighbourhood Plan, Community Infrastructure Levy (CIL) funded projects, improvements around Ramsey, community groups, local initiatives, upcoming events, and future council projects.",
           "date": "2026-10-20",
           "isWholeVillage": true
         }
@@ -126,9 +841,262 @@
     },
     "metadata": {
       "title": "Skip To Main Content",
-      "parsedDate": "2026-12-21T11:13:06.101Z"
+      "parsedDate": "2026-12-22T05:01:34.729Z"
     },
     "sourceHash": null
+  },
+  "https://www.huntspost.co.uk/news/26837681.tina-daheley-join-bbc-breakfast-naga-munchetty/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837681.tina-daheley-join-bbc-breakfast-naga-munchetty/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T20:11:29.000Z",
+    "processedAt": "2026-12-22T05:01:29.611Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "BBC Breakfast confirms Naga Munchetty's replacement after 17 years on show",
+      "contentSnippet": "Tina Daheley will join BBC Breakfast in January 2027, replacing Naga Munchetty, who is moving to BBC Radio 5 Live’s breakfast show.",
+      "pubDate": "Mon, 21 Dec 2026 20:11:29 +0000",
+      "isoDate": "2026-12-21T20:11:29.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837681.tina-daheley-join-bbc-breakfast-naga-munchetty/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:29.580Z",
+    "cleanTitle": "BBC Breakfast confirms Naga Munchetty's replacement after 17 years on show",
+    "cleanSummary": "Tina Daheley is joining BBC Breakfast after Naga Munchetty's departure from the programme. The presenter will take her place on the red sofa in January 2027, alongside Sally Nugent, Charlie Stayt and Jon Kay. Munchetty said goodbye to the programme on December 19 after 17 years, presenting her final show with Stayt. She is moving to BBC Radio 5 Live, where she will co-present its breakfast show from January. Daheley said: “I’m thrilled to be joining the Breakfast family. “Having spent much of my broadcasting career waking up the nation, I know how special that relationship with the audience is. “I’m really looking forward to joining the brilliant Breakfast show team, bringing viewers the stories that matter and being part of their mornings. “I can’t wait to get started.” She has worked for the BBC since 2007 and presents Points of View and BBC News at Six and Ten. Her previous work includes presenting Crimewatch, Panorama and women's football, as well as reporting on major live events including election nights and the coronation of King Charles III. Daheley stepped down as a newsreader on Radio 2's breakfast show in 2026 after seven years, but continued to stand in for Jeremy Vine on his lunchtime programme. Richard Frediani, editor of BBC Breakfast and BBC News at One, said: “BBC Breakfast is the UK’s most watched morning news programme, and I’m delighted that Tina will be joining the team on a regular basis. “She brings significant journalistic experience and is very popular with audiences for her authenticity and engaging presenting style.” Munchetty joined the BBC Breakfast team in 2009 as a finance reporter during the global economic crisis. Her final programme included a look back at her time on the show, including footage of her first appearance and of her presenting alongside the late Bill Turnbull. She had previously presented the Radio 5 Live mid-morning programme for five years and will take over the station's breakfast show from Rachel Burden and Rick Edwards. Speaking previously about the move, Munchetty said: “Presenting a flagship programme on 5 Live is an opportunity that was simply too good to pass up. “It will take a huge amount of work and require 100% of my focus and energy, and I'm really looking forward to throwing myself into the role.” Do you watch BBC Breakfast? Let us know in the comments."
+  },
+  "https://www.huntspost.co.uk/news/26837687.pensioners-urged-check-bank-accounts-dwp-xb-payment/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837687.pensioners-urged-check-bank-accounts-dwp-xb-payment/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T20:16:41.000Z",
+    "processedAt": "2026-12-22T05:01:29.464Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Pensioners urged to check bank accounts for 'DWP XB' payment this Christmas",
+      "contentSnippet": "Millions receiving the £10 DWP Christmas Bonus should check their bank statements for the reference 'DWP XB' as an expert warns about scams.",
+      "pubDate": "Mon, 21 Dec 2026 20:16:41 +0000",
+      "isoDate": "2026-12-21T20:16:41.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837687.pensioners-urged-check-bank-accounts-dwp-xb-payment/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:29.433Z",
+    "cleanTitle": "Pensioners urged to check bank accounts for 'DWP XB' payment this Christmas",
+    "cleanSummary": "Millions of pensioners and benefit claimants could soon spot an unexpected £10 payment in their bank accounts as the Department for Work and Pensions (DWP) issues its annual Christmas Bonus. The one-off, tax-free payment is being made to people receiving certain benefits during the qualifying period, which ran from December 7 this year. However, recipients are being urged to check their bank statements carefully, as the money may appear under the unfamiliar reference 'DWP XB'. Joe Lytwyn, personal finance expert at thimbl, said some people could overlook the payment or worry when they see the reference. He explained: \"Every year we hear from people who see an unfamiliar reference on their statement and panic that something has gone wrong. If you see 'DWP XB', that's your Christmas Bonus, nothing more.\" The £10 payment is made automatically, meaning eligible people do not need to apply or provide their bank details to receive it. To qualify, people must be present or ordinarily resident in the UK, Channel Islands, Isle of Man or Gibraltar during the qualifying week and receive at least one eligible benefit. These include: The full list of qualifying benefits is available on GOV.UK. The Christmas Bonus may appear in bank accounts under the reference 'DWP XB'. Joe said: \"The good news is that you don't need to claim the £10 Christmas Bonus; if you receive a qualifying benefit, it should automatically be paid into your account.\" Anyone who believes they qualify but has not received the payment by January 1, 2027, should contact the office responsible for paying their benefit, either the Pension Service or Jobcentre Plus. Joe warned that scammers could attempt to exploit the payment by sending fake text messages claiming people need to apply or confirm their details to receive the money. He said: \"Scammers love anything that sounds official and is time-limited. A text saying 'claim your DWP Christmas payment now' with a link is a scam because there's nothing to claim.\" Joe said: \"The DWP will never text you asking for your bank details to release a payment. If you get a message like that, don't interact with it or click anything. Forward it to 7726, the official reporting service endorsed by Ofcom, before deleting it.\" Recommended reading: The £10 payment is separate from other benefits that could provide more substantial financial help. Joe said pensioners should also check whether they qualify for Pension Credit, which can unlock additional support, including help with council tax and heating costs. He added: \"It's a good prompt to check you're claiming everything you're entitled to, especially Pension Credit. It's one of the most underclaimed benefits in the country.\""
+  },
+  "https://www.huntspost.co.uk/news/26837721.shoppers-told-parcel-goes-missing/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837721.shoppers-told-parcel-goes-missing/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T21:58:15.000Z",
+    "processedAt": "2026-12-22T05:01:29.257Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Christmas parcels going missing? Shoppers told who must give them a refund",
+      "contentSnippet": "Lost Christmas parcel? UK shoppers should contact the retailer first, as sellers are usually responsible for missing or damaged orders under the Consumer Rights Act 2015.",
+      "pubDate": "Mon, 21 Dec 2026 21:58:15 +0000",
+      "isoDate": "2026-12-21T21:58:15.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837721.shoppers-told-parcel-goes-missing/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:29.224Z",
+    "cleanTitle": "Christmas parcels going missing? Shoppers told who must give them a refund",
+    "cleanSummary": "Shoppers whose Christmas orders go missing are being advised to contact the seller first. The advice from MoneySuperMarket comes because a retailer that arranges delivery is generally responsible for resolving problems, even when a courier carries the parcel. That can mean providing a replacement or refund if an order is lost or damaged, although the seller may then seek compensation from the courier. Under the Consumer Rights Act 2015, goods generally remain at the retailer's risk until they reach the customer or someone the customer has identified to take possession of them. The House of Commons Library says shoppers who bought something online should contact the retailer if there is a delivery problem and the retailer arranged the service. Its guidance also says consumers may be able to complain to a parcel delivery company in some circumstances. Where a shopper has agreed to an order being left in a safe place, responsibility may depend on the delivery arrangements and what happened. The Commons Library says the retailer remains legally responsible for goods until they reach the buyer or are delivered to a nominated safe place. The position is different if the shopper, rather than the retailer, arranged delivery directly with a courier. In that situation, the Commons Library says the consumer would need to seek redress from the courier with which they have a contract. The sales contract should set out how and when goods will be delivered. If no timeframe has been agreed, goods must generally be delivered without undue delay and within 30 days of the contract being entered into. A customer may be able to cancel an order and receive a refund if delivery is late, although the circumstances matter. The Commons Library says shoppers may have grounds to cancel or claim damages for losses caused by a late or failed delivery, depending on the facts of the case. Its briefing points people who need further help towards Citizens Advice's consumer service, which offers a helpline and online chat. Alicia Hempsted, business insurance expert at MoneySuperMarket, said: “Christmas is the busiest time of year for many small businesses, which means more parcels going out and more that can go wrong.” She added: “If you arrange delivery for customers, putting things right is usually down to you, so one lost order could mean the cost of a replacement and additional postage.” MoneySuperMarket advises businesses to check courier compensation limits and exclusions against the value of what they send. It also recommends keeping proof of postage, tracking numbers and photographs of items before packing, which may help with a claim. Sellers who regularly send stock should check whether their business insurance includes goods in transit cover and whether its limits and exclusions cover parcels sent through third-party couriers."
+  },
+  "https://www.huntspost.co.uk/news/26836297.person-injured-car-collided-traffic-lights-a1/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26836297.person-injured-car-collided-traffic-lights-a1/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T14:26:30.000Z",
+    "processedAt": "2026-12-22T05:01:29.060Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Person seriously injured after car collides with traffic lights on A1",
+      "contentSnippet": "A driver was rushed to hospital after a car collided with a set of traffic lights on the A1 at the Black Cat roundabout.",
+      "pubDate": "Mon, 21 Dec 2026 14:26:30 +0000",
+      "isoDate": "2026-12-21T14:26:30.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26836297.person-injured-car-collided-traffic-lights-a1/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:29.022Z",
+    "cleanTitle": "Person seriously injured after car collides with traffic lights on A1",
+    "cleanSummary": "A person has been seriously injured after a car collided with a set of traffic lights on the A1. Emergency services were called to the a single-vehicle crash at around 3.45am on Sunday (December 20) at the Black Cat roundabout. A spokesperson for Bedfordshire Police said: \"A car collided with a set of traffic lights. One occupant suffered serious injuries and was taken to hospital.\" National Highways said it was aware of the early hours collision which had caused damage to road works. A spokesperson said: \"We have replaced some of the traffic management that was damaged but there is no impact on our overall works.\" The cause incident is now being investigated by the Bedfordshire, Cambridgeshire and Hertfordshire Road Policing Unit Those who witnesses the collision it or has information to contact police via www.beds.police.uk or on 101, quoting the reference 72 of 20 December. Have you got a story you want to share? Get in touch at oliver.murphy@newsquest.co.uk"
+  },
+  "https://www.huntspost.co.uk/news/26836412.cctv-shows-burglar-falling-ceiling-march-break-in/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26836412.cctv-shows-burglar-falling-ceiling-march-break-in/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T14:43:36.000Z",
+    "processedAt": "2026-12-22T05:01:28.913Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "WATCH: CCTV shows burglar falling through ceiling during break-in",
+      "contentSnippet": "Cambridgeshire burglar Robert Fitzjohn jailed for 17 months after falling through a ceiling during a break-in at a March shop and stealing cash and tobacco.",
+      "pubDate": "Mon, 21 Dec 2026 14:43:36 +0000",
+      "isoDate": "2026-12-21T14:43:36.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26836412.cctv-shows-burglar-falling-ceiling-march-break-in/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.883Z",
+    "cleanTitle": "WATCH: CCTV shows burglar falling through ceiling during break-in",
+    "cleanSummary": "A burglar who was caught on CCTV falling through a ceiling while breaking into a Cambridgeshire shop has been jailed. Robert Fitzjohn, 47, broke into New March Car Centre in Station Road at about 2.45am on October 15 by smashing a glass panel. He entered a shared ceiling space with the Premier Shop next door, before the tiles gave way and he landed on the shop floor. Fitzjohn got up and began putting cash and tobacco products into two black bags before leaving through the fire exit. Police were called, and Fitzjohn, of Smiths Chase, March, was found hiding in a bush in a nearby cemetery. When searched, officers found bags of coins, tobacco products and a large shard of glass matching damage at the first premises. More tobacco products were found scattered around the cemetery. At Cambridge Crown Court on Thursday, December 17, Fitzjohn was jailed for 17 months after admitting burglary and damaging property. DC Conor Mallen and DC Kobe Tong said: “Fitzjohn clearly had a plan in mind as he broke into the first premises to gain access to his main target. “I’m pleased he was located nearby and has now appeared in court to face justice for his actions. “Business burglaries can have a huge impact on hard working people, and we will always work with employees to do all we can to tackle offences.” For burglary crime prevention advice, visit Cambridgeshire Constabulary’s website."
+  },
+  "https://www.huntspost.co.uk/news/26836848.lower-cambourne-stalker-jailed-tormenting-ex-partner/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26836848.lower-cambourne-stalker-jailed-tormenting-ex-partner/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T15:47:12.000Z",
+    "processedAt": "2026-12-22T05:01:28.775Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "'Calculated' stalker threw himself at ex's car months after suspended sentence",
+      "contentSnippet": "A convicted stalker who continued to torment his former partner just months after being handed a suspended prison sentence has been jailed.",
+      "pubDate": "Mon, 21 Dec 2026 15:47:12 +0000",
+      "isoDate": "2026-12-21T15:47:12.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26836848.lower-cambourne-stalker-jailed-tormenting-ex-partner/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.746Z",
+    "cleanTitle": "'Calculated' stalker threw himself at ex's car months after suspended sentence",
+    "cleanSummary": "A convicted stalker who continued tormenting his ex-partner just months after being handed a suspended prison sentence and a restraining order has been jailed. Nathan Makwana, 36, of Barrow Lane, Lower Cambourne, was convicted of stalking his former partner in May this year. He was handed a suspended prison sentence after repeatedly turning up at her home, calling her from 33 different phone numbers and placing tracking devices on her car. He was also given a ten-year restraining order prohibiting him from contacting or going near the victim. However, just two months later, Makwana began targeting his former partner again. This time he attempted to gain access to several of her online accounts, including Uber, Strava and Nextdoor. He also contacted a charity the victim worked closely with and made false allegations about her. In September, Makwana booked himself onto the same gym classes as the victim on several occasions, only to cancel shortly beforehand or fail to turn up. On October, 13 Makwana attended the gym for a badminton session. CCTV footage captured him speaking to a member of staff while repeatedly looking towards an area where he could see the victim through a glass partition. Makwana later admitted to his probation officer that he had seen the victim at the gym. On October 22, the victim contacted the gym to check whether Makwana was booked onto a class she wanted to attend. After discovering he was, she decided to go to a supermarket in Eddington, Cambridge, instead However, while shopping, she spotted Makwana, who repeatedly crossed her path, seemingly making sure she had seen him. He had also parked his car close to hers. Just five days later, as the victim was driving away from the gym, Makwana threw himself at her car. When officers arrived, he claimed he had been out for a run following a badminton class and had accidentally collided with the victim's car as she left the sports centre. He was arrested at the scene. A subsequent search of his home uncovered a burner-style mobile phone and multiple magnetic tracking devices. On Thursday (December 17), at Cambridge Crown Court, Makwana was sentenced to two years and three months in prison. He had previously pleaded guilty to stalking involving serious alarm or distress and breaching a restraining order. His ten-year restraining order was also amended to prohibit him from entering Cambridge. DC Jack Sillince, who investigated, said: “Makwana was given a clear opportunity to stop his behaviour when he was handed a suspended sentence and a restraining order, but he chose to ignore both and continued targeting his former partner. “His actions were calculated, persistent and deeply distressing. \"He went to extraordinary lengths to make his presence known, even when the victim was simply trying to go about her daily life. “No one should have to live in fear of someone who refuses to leave them alone. \"Stalking is a serious offence, and we will take action against those who continue to harass and intimidate their victims.” Have you got a story you want to share? Get in touch at oliver.murphy@newsquest.co.uk"
+  },
+  "https://www.huntspost.co.uk/news/26837379.man-showed-no-mercy-ferocious-cambridge-knife-attack/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837379.man-showed-no-mercy-ferocious-cambridge-knife-attack/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T17:06:43.000Z",
+    "processedAt": "2026-12-22T05:01:28.630Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Man 'showed no mercy' in 'ferocious' knife attack and stabbed victim 20 times",
+      "contentSnippet": "John Harden, 62, jailed for four-and-a-half years after stabbing a man more than 20 times in a Cambridge knife attack; sentenced on December 15.",
+      "pubDate": "Mon, 21 Dec 2026 17:06:43 +0000",
+      "isoDate": "2026-12-21T17:06:43.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837379.man-showed-no-mercy-ferocious-cambridge-knife-attack/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.591Z",
+    "cleanTitle": "Man 'showed no mercy' in 'ferocious' knife attack and stabbed victim 20 times",
+    "cleanSummary": "A man who \"showed no mercy\" in a \"ferocious\" knife attack that saw him stab his victim 20 times has been jailed. Police were called to Ditton Fields, Cambridge, on June 27, where the victim had got into a fight with John Harden, 62, of Hamlet Road, Haverhill, Suffolk. Officers found the victim with more than 20 knife injuries, being tended to by a friend. Despite the attack, he had not suffered serious injury. Harden approached officers to be arrested, claiming the victim had threatened him and that he had taken a kitchen knife to defend himself. But footage of the attack and witness accounts were obtained, and Harden later pleaded guilty to wounding with intent. He was jailed for four-and-a-half years at Peterborough Crown Court on December 15. Detective Constable Ed McAuley, who investigated, said: \"It is remarkable and incredibly lucky that the victim didn’t suffer more serious injuries in this ferocious attack. \"Harden showed no mercy as he rained down repeated blows on the victim with a kitchen knife. \"I am glad justice has been done today, and Harden will be spending significant time behind bars.\""
+  },
+  "https://www.huntspost.co.uk/news/26837444.man-died-car-crashed-house-chatteris/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837444.man-died-car-crashed-house-chatteris/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T17:18:19.000Z",
+    "processedAt": "2026-12-22T05:01:28.475Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Man died after car crashed into house as police launch appeal",
+      "contentSnippet": "Police appeal for witnesses and dashcam footage after a 64-year-old Chatteris man died when his Vauxhall Zafira hit a house on High Street on December 19.",
+      "pubDate": "Mon, 21 Dec 2026 17:18:19 +0000",
+      "isoDate": "2026-12-21T17:18:19.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837444.man-died-car-crashed-house-chatteris/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.445Z",
+    "cleanTitle": "Man died after car crashed into house as police launch appeal",
+    "cleanSummary": "Police have launched an appeal after a man sadly died following his car crashing into a house in Cambridgeshire. The 64-year-old man, from Chatteris, died in hospital after his car left the road and hit a house in High Street, Chatteris, at about 12.50am on Saturday, December 19. He was driving a silver Vauxhall Zafira, heading north and is believed to have suffered a medical episode while driving. Emergency services attended the scene and took him to hospital, where he later died. Nobody else was injured in the crash. Police are appealing for witnesses and dashcam footage from anyone who saw the collision or the vehicle shortly beforehand. Anyone with information should contact police online, quoting incident 30 of December 19, or call 101 if they do not have internet access."
+  },
+  "https://www.huntspost.co.uk/news/26837677.uk-insurance-company-enters-administration-24-years/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837677.uk-insurance-company-enters-administration-24-years/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T20:05:34.000Z",
+    "processedAt": "2026-12-22T05:01:28.333Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "UK insurer falls into administration after 24 years leaving 4,000 homes without cover",
+      "contentSnippet": "More than 4,000 UK properties may lack valid structural insurance after BCR Latent Defects entered administration after 24 years in business.",
+      "pubDate": "Mon, 21 Dec 2026 20:05:34 +0000",
+      "isoDate": "2026-12-21T20:05:34.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837677.uk-insurance-company-enters-administration-24-years/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.303Z",
+    "cleanTitle": "UK insurer falls into administration after 24 years leaving 4,000 homes without cover",
+    "cleanSummary": "More than 4,000 properties may be without structural insurance after the company arranging the cover entered administration after 24 years in business. BCR Latent Defects Limited, formerly known as BCR Legal Group Limited, arranged latent and structural defects insurance for new-build homes and other properties. The cover is intended to protect homeowners against certain building and construction problems. However, the Financial Conduct Authority (FCA) says policies arranged by BCR between 2022 and 2024 are not in place. Although developers paid money for the cover, the insurance was not arranged. The policies named overseas insurers that had not agreed to cover the risks. Homeowners should assume they do not have valid cover and will not presently be able to claim if structural defects are found. The FCA has stopped further certificates being issued to developers. BCR Latent Defects Limited, established in 2002,  has now entered administration after 24 years in business. Licensed insolvency practitioners Andrew Hosking, Andrew Andronikou and Carl Lever, of BTG Begbies Traynor, were appointed joint administrators on December 17. The appointment came after concerns about the insurance policies and followed discussions with the Financial Services Compensation Scheme (FSCS). Mr Hosking said: “We recognise that the uncertainty surrounding these policies will be concerning for homeowners, particularly those who may be looking to sell or remortgage their properties. “Our immediate priority is to establish the position regarding the underlying insurance arrangements and explore what options may be available to provide a resolution for affected policyholders. “At this stage, we understand that approximately 4,000 properties across the UK may be affected. \"However, our investigations remain ongoing, and we are working to establish the full extent of the position. “We are engaging closely with the FCA and other relevant parties as we work through these matters. \"Whilst we cannot provide any assurances regarding the outcome at this stage, we recognise the importance of progressing matters as quickly as possible. “We will continue to keep affected policyholders informed as our investigations progress and as further information becomes available.\" The administration applies only to BCR Latent Defects Limited. Other companies in the BCR group are unaffected and continue to trade as normal. The FCA says most affected properties are residential, though some commercial units are also impacted. Construction has been completed on about two-thirds of the developments. Around 500 people with current residential mortgages will need to consider the effect on their mortgage. Latent defect insurance, also called construction warranty or structural warranty insurance, usually covers the cost of repairing serious structural problems that were not clear when building work was completed. It often lasts 10 or 12 years, and while it is not usually required by law, mortgage lenders commonly require it. The cover is different from buildings insurance, which typically covers events such as fire, flooding and storms. A developer often arranges latent defect insurance during construction, with the homeowner benefiting from the policy. The cost is usually included in the property price. If an insurance intermediary fails, @FSCS will now be able to pay 100% of eligible claims for compensation, rather than 90%. https://t.co/fgz9h2yv6h #Insurance #HelpingConsumers #FinancialRegulation — Financial Conduct Authority (@TheFCA) December 18, 2026 BTG Begbies Traynor are investigating the insurance arrangements and exploring whether premiums can be recovered and replacement cover secured, while the FCA looking to find replacement cover. The administrators are writing directly to affected policyholders with information about their position. In most cases, affected homeowners are advised to wait rather than seek replacement cover themselves, unless they are selling or remortgaging with another lender. The FSCS may be able to help eligible customers if a firm involved has failed and cannot pay money owed. The scheme says it will pay 100% of eligible claims relating to the intermediation of building guarantee insurance. Do you have an insurance policy affected by BCR Latent Defects Limited falling into administration? Let us know in the poll above or in the comments below."
+  },
+  "https://www.huntspost.co.uk/news/26837690.e-scooter-rules-explained-riders-risk-300-fine/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26837690.e-scooter-rules-explained-riders-risk-300-fine/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-21T20:17:50.000Z",
+    "processedAt": "2026-12-22T05:01:28.179Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "E-scooter rules every owner should know as riders risk £300 fine and six points",
+      "contentSnippet": "Privately owned e-scooters remain illegal on UK public roads and pavements: riders risk fines, penalty points and seizure.",
+      "pubDate": "Mon, 21 Dec 2026 20:17:50 +0000",
+      "isoDate": "2026-12-21T20:17:50.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26837690.e-scooter-rules-explained-riders-risk-300-fine/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:28.152Z",
+    "cleanTitle": "E-scooter rules every owner should know as riders risk £300 fine and six points",
+    "cleanSummary": "Riding a privately owned e-scooter in public can leave its owner facing a fine, penalty points and seizure. The restrictions apply to roads and pavements, although authorised rental scooters can be used on roads and cycle lanes in designated trial areas in England. In a parliamentary debate in 2022, MP Jessica Morden cited an estimate that 750,000 private e-scooters were in use across the UK, with most being ridden illegally. She also said the Bicycle Association had suggested that as many as 360,000 were bought in 2020 alone. Police guidance says privately owned e-scooters can be used on private land, such as a garden, with the landowner's permission. It says privately owned scooters cannot currently be insured for public use, making it illegal to ride them on roads or in public spaces such as parks, pavements and shopping centres. Police Scotland says e-scooters are not permitted on public roads, pavements or other public spaces, and can be used legally on private land with the owner's consent. Northern Ireland's Department for Infrastructure says e-scooters can currently only be used on private land and cannot normally be ridden on roads, footpaths or in public places. Police say a privately owned scooter used in public can be seized for having no insurance, and that penalties and enforcement can vary between forces. Police guidance says fixed penalties can include a £300 fine and six points for riding without insurance, or a £100 fine and three to six points for riding without the correct licence. It also lists possible penalties for pavement riding, using a handheld mobile phone and going through red lights, while drink-driving offences can lead to court-imposed fines, a driving ban or imprisonment. Police say a scooter used antisocially in public can also be seized. Government-approved rental schemes operate in designated areas in England, where trial scooters can be ridden on roads other than motorways and in cycle lanes. They must not be ridden on pavements, and the trial rules do not extend to privately owned scooters. Riders need a full or provisional UK driving licence with category Q entitlement, although some full overseas licences are accepted under government rules. Rental operators provide third-party motor insurance, and riders should check the operator's minimum age and terms before hiring. The maximum speed for a trial scooter is 15.5mph, though some areas set a lower limit, and helmets are recommended but not legally required. Only one person may ride at a time, and riders must not use a mobile phone or ride while intoxicated. The Department for Transport says the 21 live trials in England are due to end on May 31, 2028. It says the trials are gathering evidence on safety and wider impacts to inform legal changes that may be needed after the trial period. For now, the government says the rules on privately owned e-scooters have not changed. Do you own an e-scooter? Let us know in the comments."
+  },
+  "https://www.huntspost.co.uk/news/26834312.cambridgeshire-proposes-4-99-council-tax-rise-2027-28/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26834312.cambridgeshire-proposes-4-99-council-tax-rise-2027-28/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-22T04:01:00.000Z",
+    "processedAt": "2026-12-22T05:01:28.012Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Cambridgeshire proposes 4.99 per cent council tax rise to fund £1.3bn budget",
+      "contentSnippet": "Cambridgeshire County Council proposes a 4.99% council tax rise for 2027-28, with £40m for highways and £1.5m for SEND. Consultation closes January 12.",
+      "pubDate": "Tue, 22 Dec 2026 04:01:00 +0000",
+      "isoDate": "2026-12-22T04:01:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26834312.cambridgeshire-proposes-4-99-council-tax-rise-2027-28/?ref=rss": {
+    "processedAt": "2026-12-22T05:01:27.977Z",
+    "cleanTitle": "Cambridgeshire proposes 4.99 per cent council tax rise to fund £1.3bn budget",
+    "cleanSummary": "Cambridgeshire County Council is proposing a 4.99 per cent council tax rise as part of its £1.3 billion budget plans for 2027-28. The draft proposals include more spending on highways and services for children and young people with special educational needs and disabilities (SEND). A further £20 million is planned for highways in 2027-28, with another £20 million proposed for 2028-29. Deputy council leader councillor Lorna Dupre said: “Setting a balanced budget continues to be one of the biggest challenges facing local government, and Cambridgeshire is no exception. Budget - Councillor Lorna Dupre says demand for services, particularly children's and adult social care continues to grow (Image: Lorna Dupre) “Demand for services, particularly children's and adult social care, continues to grow, while the cost of delivering those services is also rising.” The draft budget also includes £1.5 million of additional investment to support improvements to SEND services. Rising demand, particularly in children’s and adults’ social care, is contributing to increased costs, the council said. Nearly two-thirds of council spending supports social care and related services, while other major areas include SEND, home-to-school transport and highways maintenance. Proposals aim to address a projected £39 million funding gap in 2027-28 through government funding, business rates growth, £16.2 million of savings, income generation and the proposed council tax rise. For a Band D household, the increase would amount to £1.71 per week. Cambridgeshire County Council is proposing a 4.99 per cent council tax rise (Image: Google Maps) Councillor Dupre said: “Despite those challenges, these draft proposals set out how we can continue investing in the things residents tell us matter most. “That includes a further £40 million investment in highways over the next two years and additional funding to support necessary improvements to SEND services for children and young people.” The council said its proposals had been shaped by its annual Quality of Life Survey and feedback from residents and stakeholders. A public consultation on the draft plans is open until January 12, 2027, and residents are being invited to share their views. Councillor Dupre said: “We've already heard from residents through our Quality of Life Survey and earlier engagement, and that feedback has helped shape these proposals. “We now want as many people as possible to take part in the consultation and tell us whether we've got the balance right before final decisions are made in February.” Service and policy committees will scrutinise the proposals in January. Feedback and committee comments will be considered by the Strategy, Resources and Performance Committee on January 28, 2027, before recommendations go to the Full Council in February. Consultation results are also due to be reported to the committee on January 28. Residents can find details and take part at https://yourvoice.cambridgeshire.gov.uk/business-planning/27-28-phase-2-engagement."
   },
   "https://www.ramseytowncouncil.gov.uk/uploads/agenda-12-november-2026-17.pdf?v=1793976557": {
     "processedAt": "2026-12-21T11:13:05.569Z",
@@ -2397,672 +3365,6 @@
       "pubDate": "Mon, 21 Dec 2026 10:30:32 +0000",
       "isoDate": "2026-12-21T10:30:32.000Z"
     }
-  },
-  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:45.419Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
-          "title": "The Ashbeach Primary School: October Newsletter 2026",
-          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T05:01:45.410Z",
-          "expiresAt": "2027-01-11T05:01:45.410Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://www.ashbeachprimary.co.uk/": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:44.510Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-story-aHR0cHM6Ly93d3",
-          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
-          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T05:01:44.500Z",
-          "expiresAt": "2027-01-11T05:01:44.500Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "home"
-    }
-  },
-  "https://juniors.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:43.402Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Junior School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Junior School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T05:01:43.393Z",
-          "expiresAt": "2027-01-11T05:01:43.393Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ramsey-juniors",
-          "schoolName": "Ramsey Junior School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ramsey-juniors-school",
-          "sourceName": "Ramsey Junior School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:42.132Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://infants.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:41.341Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Spinning Infant School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T05:01:41.332Z",
-          "expiresAt": "2027-01-11T05:01:41.332Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "spinning",
-          "schoolName": "Ramsey Spinning Infant School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "spinning-school",
-          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:39.923Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://www.abbey.college/parents-forum": {
-    "sourceUrl": "https://www.abbey.college/parents-forum",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:38.837Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [
-        {
-          "id": "abbey-parents-forum",
-          "title": "Abbey College Parent's Forum",
-          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
-          "meetingDate": "2026-12-21",
-          "date": "2026-12-21",
-          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
-          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
-          "url": "https://www.abbey.college/parents-forum",
-          "sourceUrl": "https://www.abbey.college/parents-forum",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "parents-forum",
-      "title": "Abbey College Parent's Forum"
-    }
-  },
-  "https://www.abbey.college/term-dates": {
-    "sourceUrl": "https://www.abbey.college/term-dates",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:38.212Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [
-        {
-          "id": "abbey-term-2026-12-21-christmas-holiday",
-          "title": "Christmas Holiday",
-          "eventDate": "2026-12-21",
-          "dateDisplay": "Mon 21 Dec",
-          "time": "School Calendar",
-          "eventTime": "Mon 21 Dec",
-          "venue": "Abbey College, Ramsey",
-          "content": "Christmas Holiday (Mon 21 Dec) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
-          "title": "INSET day (Staff only)",
-          "eventDate": "2027-01-04",
-          "dateDisplay": "Mon 4 Jan",
-          "time": "School Calendar",
-          "eventTime": "Mon 4 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-01-05-spring-term-1",
-          "title": "Spring Term 1",
-          "eventDate": "2027-01-05",
-          "dateDisplay": "Tue 5 Jan",
-          "time": "School Calendar",
-          "eventTime": "Tue 5 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-05T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
-          "title": "Half Term Monday 15th February to",
-          "eventDate": "2027-02-19",
-          "dateDisplay": "Fri 19 Feb",
-          "time": "School Calendar",
-          "eventTime": "Fri 19 Feb",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-02-19T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
-          "title": "Spring Term 2 Monday 22nd February",
-          "eventDate": "2027-03-25",
-          "dateDisplay": "Thu 25 Mar",
-          "time": "School Calendar",
-          "eventTime": "Thu 25 Mar",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-03-25T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-04-12-summer-term-1",
-          "title": "Summer Term 1",
-          "eventDate": "2027-04-12",
-          "dateDisplay": "Mon 12 Apr",
-          "time": "School Calendar",
-          "eventTime": "Mon 12 Apr",
-          "venue": "Abbey College, Ramsey",
-          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-04-12T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
-          "title": "Half Term Monday 31st May to",
-          "eventDate": "2027-06-04",
-          "dateDisplay": "Fri 4 Jun",
-          "time": "School Calendar",
-          "eventTime": "Fri 4 Jun",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-06-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "term-dates",
-      "title": "Abbey College Term Dates 2026/27"
-    }
-  },
-  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
-    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:37.594Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Students donated over 100kg of food!",
-          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
-          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
-          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Students donated over 100kg of food!"
-    }
-  },
-  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
-    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:37.119Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Abbey College Joins Meridian Trust",
-          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
-          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
-          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Abbey College Joins Meridian Trust"
-    }
-  },
-  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
-    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:36.495Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
-          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
-          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
-          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
-    }
-  },
-  "https://abbey.college/posts/g-o-l-d": {
-    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:35.861Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "G O L D",
-          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
-          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
-          "url": "https://abbey.college/posts/g-o-l-d",
-          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "G O L DClick to read more"
-    }
-  },
-  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
-    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-    "sourceHash": null,
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:35.197Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Bright futures start with small sparks. ✨",
-          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
-          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
-          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "date": "2026-12-21",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Bright futures start with small sparks. ✨Click to read more"
-    }
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:32.469Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "71",
-      "committeeName": "Strategy, Resources and Performance Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:31.411Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "4",
-      "committeeName": "Children and Young People Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:30.121Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "67",
-      "committeeName": "Environment and Green Investment Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:29.085Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "20",
-      "committeeName": "County Council"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
-    "timestamp": "2026-12-21T00:00:00.000Z",
-    "processedAt": "2026-12-21T05:01:27.757Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "62",
-      "committeeName": "Highways and Transport Committee"
-    },
-    "sourceHash": null
   },
   "https://www.huntspost.co.uk/news/26833160.travellers-warned-rules-flying-christmas/?ref=rss": {
     "sourceUrl": "https://www.huntspost.co.uk/news/26833160.travellers-warned-rules-flying-christmas/?ref=rss",
@@ -13873,544 +14175,5 @@
     "processedAt": "2026-12-09T17:22:28.799Z",
     "cleanTitle": "Woman died after spending four hours stuck in ambulance – then nine hours in corridor",
     "cleanSummary": "A woman died in a Cambridgeshire hospital after spending four hours stuck in an ambulance – then nine hours in a corridor – due to overcrowding. Rachel Mason died at the Royal Papworth Hospital in Cambridge in October 2022 after being transferred from Peterborough City Hospital where she had spent 13 hours waiting for treatment. She had undergone a CT scan in August 2022 which showed she had a dilated ascending aorta, but she was not given any guidance on symptoms to look out for or advice to seek urgent medical attention if she experienced chest pain. On October 16, Rachel felt dizzy and had sudden severe chest pain which caused her to collapse and briefly lose consciousness, after which she was rushed to Peterborough City Hospital. She arrived at 10.22pm – but due to overcrowding she was held in the ambulance until 2.34am when she was taken to an assessment bay and then a corridor. Rachel was not examined by a doctor until 11am on October 17. She told doctors about the CT scan but didn’t know the results and doctors were unable to access the report as it had been carried out in another hospital in Leicester. This meant they thought she might be having a heart attack or experiencing COPD and further tests were needed to rule these out. At 7.55pm Rachel underwent a CT pulmonary angiogram which showed she had an aortic dissection – a life-threatening medical emergency. She was then urgently transferred to Royal Papworth Hospital for surgery, leaving Peterborough in an ambulance on blue lights at 9.52pm. After the anaesthetist inserted a laryngoscope to intubate Rachel, she suffered a sharp spike in blood pressure, followed by a crash, and doctors suspected her aorta had ruptured. The inquest, which concluded in July, found Rachel had earlier been given medication to prevent blood clots forming while doctors were trying to diagnose her which caused problems with the surgery. The surgical team was unable to save her, and Rachel died of multiple-organ failure at 11.45am on October 18. Caroline Jones, area coroner for Cambridgeshire and Peterborough, expressed concern with the lack of a single database for patient records, accessible by all parts of the NHS. She sent a prevention of future deaths report to Rachel’s family, the North West Anglia NHS Foundation Trust and Royal Papworth Hospitals NHS Foundation Trust. Ms Jones said the fact Rachel’s scans couldn’t be accessed in a different hospital meant “a life-threatening condition remained undiagnosed for over 20 hours” and “inappropriate treatment for a different suspected condition was given which ultimately compromised the later surgery”. She added that experts had agreed that if Rachel had been transferred immediately for surgery it “would likely have been successful and prevented her death”. She said the lack of a single database could lead to more deaths in the future where conditions are undiagnosed or misdiagnosed and the opportunity for lifesaving treatment could be missed."
-  },
-  "https://www.huntspost.co.uk/news/26802588.project-improve-bus-stops-across-cambridgeshire-delayed/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26802588.project-improve-bus-stops-across-cambridgeshire-delayed/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-09T12:05:26.000Z",
-    "processedAt": "2026-12-09T17:22:28.692Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Project to improve bus stops across Cambridgeshire delayed",
-      "contentSnippet": "A scheme to improve bus stops in Cambridgeshire with real-time information about incoming buses has been delayed due to confusion over who owns them.",
-      "pubDate": "Wed, 09 Dec 2026 12:05:26 +0000",
-      "isoDate": "2026-12-09T12:05:26.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26802588.project-improve-bus-stops-across-cambridgeshire-delayed/?ref=rss": {
-    "processedAt": "2026-12-09T17:22:28.658Z",
-    "cleanTitle": "Project to improve bus stops across Cambridgeshire delayed",
-    "cleanSummary": "A scheme to improve bus stops with real-time information about incoming buses has been delayed due to confusion over who owns them. The project was expected to be completed by March 2027, but a report to the Cambridgeshire and Peterborough Combined Authority said it had “encountered delays”. It said the most notable of these was “the time taken to establish the owners of all the bus stops on the list” and a new plan was drawn up with a new finish date of March 2028. Officers said they expect to complete works by December 2027 but have set the March date to allow for more contingency. They said they knew they would have to delay the project by May, but had waited to submit the change request until they knew for certain the new completion date. The project’s business case was approved in January and it aims to improve the passenger experience, accessibility and provide real-time information at bus stops. The report said this will be a cost-effective way to increase bus use and will help drive up passenger numbers ahead of bus franchising. The decision to delay the work was approved by the CPCA’s chief executive on November 26 and a total of £1m in funds are available for it. The report added: “Although this is a delay to the end point of the project, the work will be sequenced over months, and not all improvements are being delayed.”"
-  },
-  "https://www.huntspost.co.uk/news/26789617.cambridgeshire-boys-pony-mcflurry-wins-agria-award/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26789617.cambridgeshire-boys-pony-mcflurry-wins-agria-award/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-09T12:26:00.000Z",
-    "processedAt": "2026-12-09T17:22:28.553Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Pony who brings normality to his young Cambridgeshire rider’s life wins award",
-      "contentSnippet": "An 11-year-old boy living with inoperable bone cancer has celebrated a heartwarming victory after the pony who helps him overcome his disabilities won a prestigious national award.",
-      "pubDate": "Wed, 09 Dec 2026 12:26:00 +0000",
-      "isoDate": "2026-12-09T12:26:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26789617.cambridgeshire-boys-pony-mcflurry-wins-agria-award/?ref=rss": {
-    "processedAt": "2026-12-09T17:22:28.524Z",
-    "cleanTitle": "Pony who brings normality to his young Cambridgeshire rider’s life wins award",
-    "cleanSummary": "An 11-year-old boy living with inoperable bone cancer has celebrated a heartwarming victory after the pony who helps him overcome his disabilities won a prestigious national award. Dylan Ward, who lives in St Neots and is an aspiring Paralympic dressage rider, was thrilled when his beloved pony McFlurry was named Agria Horse of a Lifetime at the annual Horse & Hound Awards. For Dylan, who relies on crutches and a wheelchair, McFlurry gives him freedom, confidence and a sense of normality despite his daily challenges. His mother, Jessica, said: \"McFlurry becomes his legs, making him feel unstoppable.\" Dylan Ward, 11, and his mum Jessica receive McFlurry's award from Vicki Wentworth of Agria. (Image: Future/Richard Butcher) Dylan was diagnosed with inoperable bone cancer in 2022, when he was seven. After two years of intensive chemotherapy, proton beam therapy and radiotherapy, Dylan completed treatment in April 2024. However, he has been left with a deformed pelvis and no use of his left leg. Despite his disabilities, Dylan has continued pursuing his passion for horse riding. Jessica said doctors initially feared riding was too risky but now recognise how important it is for Dylan to continue doing what he loves. Dylan first rode McFlurry, a New Forest pony, three years ago at a friend’s yard. When the pony was put up for sale, Jessica believed buying him would be impossible because of the cost. However, supporters raised enough money through a GoFundMe campaign to buy McFlurry in just two weeks. Since then, the pair have enjoyed numerous dressage successes, often competing against riders without disabilities. Jessica said: \"You can't tell there's anything wrong with Dylan when he's on McFlurry. There are no roadblocks. \"They just have an affinity, and I've never seen anyone ride McFlurry as Dylan rides him.\" Riding has also built Dylan’s physical strength, especially in his core. A year ago, McFlurry developed colic and needed surgery. During his recovery, the pony had to be walked four times a day for three months. Determined to help his best friend, Dylan walked McFlurry himself while using crutches. Thankfully, the pony made an excellent recovery. Jessica and Dylan were delighted when McFlurry won Agria Horse of a Lifetime. Vicki Wentworth, chief executive of Agria UK, said: \"It was really moving to present Dylan and Jessica with McFlurry's award, especially given how much treatment they have each had to undergo. \"What McFlurry brings to Dylan's life is priceless and we hope they enjoy many more years of fun together.\" Before McFlurry's latest honour, Dylan the pair won the grade six canter freestyle national championship."
-  },
-  "https://www.huntspost.co.uk/news/26801782.24-hours-police-custody-fraudster-appeared-first-dates/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26801782.24-hours-police-custody-fraudster-appeared-first-dates/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-09T13:00:00.000Z",
-    "processedAt": "2026-12-09T17:22:28.413Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "24 Hours in Police Custody: 'Layers of deceit' in Cambridgeshire fraud case",
-      "contentSnippet": "Channel 4's 24 Hours in Police Custody explores wanted Cambridgeshire fraudster Bradley Gilbert who appeared on First Dates and was convicted of four fraud offences.",
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
-      "isoDate": "2026-12-09T13:00:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26801782.24-hours-police-custody-fraudster-appeared-first-dates/?ref=rss": {
-    "processedAt": "2026-12-09T17:22:28.385Z",
-    "cleanTitle": "24 Hours in Police Custody: 'Layers of deceit' in Cambridgeshire fraud case",
-    "cleanSummary": "The latest episode of Channel 4's 24 Hours in Police Custody has revealed the \"layers of deceit\" unearthed by a Cambridgeshire fraud investigation. The programme, which aired on Channel 4 on December 8, follows the Cambridgeshire Police probe into Bradley Gilbert, apparently a wealthy social media personality. The story begins when the force see Bradley's name cropping up time and time again as the potential landlord for properties of interest. His Instagram account, using the surname Inglese, portrays him as a high-class businessman driving flashy cars and going out for expensive meals - a \"James Bond wannabe\" is how one police officer disparagingly describes him. For Cambridgeshire Constabulary, alarm bells are already ringing and they launch Operation Sterling to investigate if Bradley has any links to criminality. But on New Year's Eve, the force's \"most wanted fraudster\" becomes a victim of crime himself when men break into his property in Ely and threaten his lodger. Footage of the robbery shows the thugs calling Bradley a \"fraudster\" and claiming he \"sells drugs\" and \"robs people for fun\". When police track Bradley down to London, pull him over and search his Maserati, they don't find any drugs, but learn more about his alleged business: International Property Bureau. Officers also delve into his digital footprint and discover he previously appeared on an episode of Channel 4's First Dates. DCI Christian O'Brien, Senior Investigating Officer, says a motivating factor in the investigation was seeing him pull up to his date in an Aston Martin which he allegedly obtained fraudulently by \"taking money from an 87-year-old man with Alzheimer's\". DCI Chris O'Brien in the episode (Image: Channel 4) The subsequent investigation unearths multiple previous criminal convictions, including 16 fraud offences, and more aliases, including an AirBNB superhost named \"Lukas\" who claims to be a Metropolitan Police officer. Officers also discover complaints to police of people claiming to have been threatened by Bradley, falsified tax returns and a letter of high net worth, as well as no record of him paying tax in recent years. Bradley is arrested on suspicion of five counts of fraud by false representation at a home address in Wembley, London. He was accused of falsifying documents to make it look like he could afford to buy expensive cars. The previously suave and overly-confident businessman is described as looking like \"a rabbit in headlights\". As his time in custody goes on, Bradley answers \"no comment\" at every opportunity and even covers himself with a blanket during an interview. One police officer said: \"I've never had a straightforward fraud. \"They're always weird.\" Another added: \"The layers of deceit within this investigation were something I had never come across.\" Bradley Gilbert was found guilty of four counts of fraud by false representation on March 19 and released awaiting sentencing. Bradley was convicted of fraud (Image: Cambridgeshire Police) But the episode's ending takes a shocking turn when it is revealed Bradley claimed to be in hospital in Scotland, too ill to attend his sentencing on May 12. Investigating officers describe this as \"a bit of a coincidence\" and, after contacting the hospital, can find no record of him being there. Soon after, a Tesla registered to Bradley Gilbert was seen entering the Channel Tunnel. He remains a fugitive and is currently wanted by Cambridgeshire Constabulary. Anyone with information about his whereabouts is asked to contact police on 101 or online. The full episode titled \"The Fraudster\" is available to watch on catch-up on Channel 4."
-  },
-  "https://www.huntspost.co.uk/news/26803040.royal-mail-warn-six-christmas-gifts-not-covered-damaged/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26803040.royal-mail-warn-six-christmas-gifts-not-covered-damaged/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-09T13:21:59.000Z",
-    "processedAt": "2026-12-09T17:22:28.276Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Royal Mail warns these six common Christmas gifts won't be covered if damaged",
-      "contentSnippet": "Find out when Royal Mail may cover damaged gifts, how to make a claim and what to do if Christmas post arrives damaged.",
-      "pubDate": "Wed, 09 Dec 2026 13:21:59 +0000",
-      "isoDate": "2026-12-09T13:21:59.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26803040.royal-mail-warn-six-christmas-gifts-not-covered-damaged/?ref=rss": {
-    "processedAt": "2026-12-09T17:22:28.252Z",
-    "cleanTitle": "Royal Mail warns these six common Christmas gifts won't be covered if damaged",
-    "cleanSummary": "Banknotes and vouchers sent as Christmas gifts may not qualify for compensation if they are damaged. Royal Mail lists banknotes, cheques, coins, tickets, vouchers and high-value items among the categories excluded from damage claims unless they were sent using Special Delivery Guaranteed. For valuables sent within the UK, the company recommends using that service, but a claim is still subject to its terms and conditions. Its retail compensation policy excludes items that have not been suitably secured or packaged to prevent damage during normal transit. How to claim for damaged post The sender will usually make a claim because they are more likely to have the evidence needed, although Royal Mail says a recipient can claim in some circumstances. Only one claim can be paid for an item, and the company normally processes the sender's claim if both parties apply. Anyone who receives a damaged item bought from a retailer should contact the seller first, according to Royal Mail. Customers should keep the item, its contents and all the original packaging, which may be needed to assess a claim. Royal Mail may also ask for proof of posting, evidence of the item's value and photographs of the damage. Deadlines vary by service: claims for damage to First and Second Class items and Special Delivery Guaranteed products must be submitted within 80 calendar days of posting, while the limit for Royal Mail Tracked products is 37 calendar days. Royal Mail says claims should be made as soon as possible after delivery. Why might post arrive damaged? Envelopes can be torn by sorting machines, while poor-quality packaging or packaging of the wrong size can also cause damage, the company says. If staff spot a damaged item, Royal Mail says they will put it in a Royal Mail bag to try to prevent further damage. Adverse weather can also damage mail, and anyone whose post frequently arrives damaged by rain is advised to contact the company. If a letter appears to have been opened, Royal Mail says machine damage may be the cause, but recipients should check whether anything is missing. It asks customers to report suspected tampering and keep the envelope, which may be needed during an investigation. Royal Mail's advice also says coins should not be sent in envelopes because sorting machines might damage them."
-  },
-  "https://www.huntspost.co.uk/news/26803596.teens-guilty-murdering-baye-bireme-fall-peterborough/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26803596.teens-guilty-murdering-baye-bireme-fall-peterborough/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-09T14:58:45.000Z",
-    "processedAt": "2026-12-09T17:22:28.127Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Teenagers guilty of murder after boy, 16, stabbed to death near shopping centre",
-      "contentSnippet": "Two teenagers convicted of murdering 16-year-old Baye Bireme Fall, stabbed near Peterborough’s Ortongate shopping centre on April 12, 2026.",
-      "pubDate": "Wed, 09 Dec 2026 14:58:45 +0000",
-      "isoDate": "2026-12-09T14:58:45.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26803596.teens-guilty-murdering-baye-bireme-fall-peterborough/?ref=rss": {
-    "processedAt": "2026-12-09T17:22:28.096Z",
-    "cleanTitle": "Teenagers guilty of murder after boy, 16, stabbed to death near shopping centre",
-    "cleanSummary": "Two teenagers have been found guilty of murdering a 16-year-old boy who was stabbed to death near a shopping centre in Peterborough. Emidas Krutkevicius, 18, and a 16-year-old boy who cannot be named for legal reasons, have been convicted of the joint enterprise murder of Baye Bireme Fall following a trial at Peterborough Crown Court. Baye, known to his friends as BB, was stabbed near the Ortongate centre on Sunday, April 12, 2026. (Image: Cambridgeshire Police) The court heard that Baye had gone to the shopping centre to meet Krutkevicius in an attempt to resolve a disagreement between mutual friends. Krutkevicius, of Garton End Road, Dogsthorpe, brought the 16-year-old with him, and all three were carrying knives. However, there was no evidence that Baye had unsheathed or used his weapon. The group met inside the shopping centre shortly after 6.30pm and exchanged words described by witnesses as \"hostile.\" They then moved outside, where further interactions led to Baye chasing the defendants near St Johns Church School in Riseholme. The court was told that the pair could have continued running but instead chose to stop and wait for Baye to catch up. Baye did not draw the samurai sword that was sheathed in his waistband. He was stabbed in the back, suffering a wound that pierced vital organs including his heart and collapsed shortly afterwards due to blood loss. The murder weapon (Image: Cambridgeshire Police) A woman, who had witnessed the moments leading up to the stabbing, stopped to help Baye and called 999. Paramedics provided emergency treatment before taking him to hospital, where he was pronounced dead at 9.27pm. Krutkevicius and the 16-year-old fled the scene and were captured on CCTV in Riseholme at 6.51pm, smiling and shaking hands. They then ran to a nearby house and attempted to conceal their involvement and the clothing they had been wearing. Both were arrested by police shortly after 8pm. Emidas Krutkevicius (Image: Cambridgeshire Police) Detective Chief Inspector Richard Stott, from the major crime unit, said: \"This is a tragic case in which a boy just starting out in life was murdered because of an argument. \"He met up with the defendants to try to resolve the issue and, as far as we know, never removed his own weapon from its holder. \"What followed was clearly pre-planned and a joint enterprise. \"We recovered the weapon that we believe inflicted the fatal stab wound, but both attackers were armed with knives and acted jointly throughout and were equally responsible for Baye’s death. \"Today’s convictions will not bring Baye back or end the nightmare his family have endured since his death, but I hope they bring them reassurance that justice has been done, and act as a deterrent to other young people who might think violence and knives are a suitable way to resolve disputes.\" Sentencing will take place at a later date."
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYNT0IKJ4800": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYNT0IKJ4800",
-    "sourceHash": null,
-    "timestamp": "2026-11-23T00:00:00.000Z",
-    "processedAt": "2026-12-09T05:01:44.173Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Land West Of Wychwood Church End Hilton",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Conditions",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": "20/00164/OUT",
-      "consulted_date": "2026-12-17",
-      "decided_date": null,
-      "description": "Discharge of condition 19 (ecology) of 20/00164/OUT",
-      "last_changed": "2026-12-08T08:01:17.676754",
-      "last_different": "2026-12-07T19:27:57.791276",
-      "last_scraped": "2026-12-07T19:27:57.791276",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/80300/COND/",
-      "location": {
-        "coordinates": [
-          -0.111877,
-          52.275971
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.111877,
-      "location_y": 52.275971,
-      "name": "Huntingdonshire/26/80300/COND",
-      "other_fields": {
-        "applicant_address": "1310 The Crescent Birmingham Business Park Birmingham B37 7YB",
-        "applicant_name": "See source",
-        "application_type": "Condition Discharge",
-        "case_officer": "See source",
-        "comment_date": "2026-12-17",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TOYNT0IKJ4800",
-        "consultation_end_date": "2026-12-17",
-        "consultation_start_date": "2026-11-26",
-        "date_received": "2026-11-23",
-        "date_validated": "2026-11-23",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F80300%2FCOND",
-        "easting": 528917,
-        "lat": 52.275970573154375,
-        "lng": -0.11187682555511592,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TOYNT0IKJ4800",
-        "n_documents": 6,
-        "n_statutory_days": 56,
-        "northing": 265881,
-        "parish": "Hilton",
-        "planning_portal_id": "PP-15391109",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-18",
-        "ward_name": "Fenstanton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-23",
-      "uid": "26/80300/COND",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TOYNT0IKJ4800"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP0FPLIKJ5300": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP0FPLIKJ5300",
-    "sourceHash": null,
-    "timestamp": "2026-11-24T00:00:00.000Z",
-    "processedAt": "2026-12-09T05:01:44.105Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "29 St Peters Road Huntingdon PE29 7AA",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Heritage",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": "2026-12-18",
-      "decided_date": null,
-      "description": "Alterations and/or repairs to external brickwork, door openings and roof, including renewal of rainwater goods and insertion of mechanical extracts.",
-      "last_changed": "2026-12-08T08:01:17.704253",
-      "last_different": "2026-12-07T19:27:57.791852",
-      "last_scraped": "2026-12-07T19:27:57.791852",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02193/LBC/",
-      "location": {
-        "coordinates": [
-          -0.187754,
-          52.339047
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.187754,
-      "location_y": 52.339047,
-      "name": "Huntingdonshire/26/02193/LBC",
-      "other_fields": {
-        "agent_address": "Chapel House 5 The Stiles Godmanchester Huntingdon PE29 2JF",
-        "agent_company": "Campbell McCrae Ltd",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Listed Building Consent",
-        "case_officer": "See source",
-        "comment_date": "2026-12-18",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP0FPLIKJ5300",
-        "consultation_end_date": "2026-12-18",
-        "consultation_start_date": "2026-11-27",
-        "date_received": "2026-11-24",
-        "date_validated": "2026-11-24",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02193%2FLBC",
-        "easting": 523565,
-        "lat": 52.3390470758463,
-        "lng": -0.18775388849939706,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP0FPLIKJ5300",
-        "n_documents": 10,
-        "n_statutory_days": 56,
-        "neighbour_consultation_end_date": "2026-12-18",
-        "neighbour_consultation_start_date": "2026-11-27",
-        "northing": 272764,
-        "parish": "Huntingdon",
-        "planning_portal_id": "PP-15393778",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-19",
-        "ward_name": "Huntingdon North"
-      },
-      "postcode": "PE29 7AA",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-24",
-      "uid": "26/02193/LBC",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TP0FPLIKJ5300"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUKIKJ6600&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUKIKJ6600&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-25T00:00:00.000Z",
-    "processedAt": "2026-12-09T05:01:44.004Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "82 Avenue Road St Neots PE19 1LH",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T1 Lawson cypress( Chamaecyparis lawsoniana) reduce height by 1.5 metres.",
-      "last_changed": "2026-12-07T08:04:24.95471",
-      "last_different": "2026-12-05T23:38:41.527833",
-      "last_scraped": "2026-12-05T23:38:41.527833",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02207/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.259017,
-          52.229553
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.259017,
-      "location_y": 52.229553,
-      "name": "Huntingdonshire/26/02207/TRCA",
-      "other_fields": {
-        "agent_address": "21 High Stret Little Paxton St Neots Pe19 6ha",
-        "agent_company": "thompson tree care",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP2FUKIKJ6600",
-        "date_received": "2026-11-25",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02207%2FTRCA",
-        "easting": 519003,
-        "lat": 52.229552754365635,
-        "lng": -0.2590170329620552,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP2FUKIKJ6600",
-        "n_documents": 1,
-        "n_statutory_days": 42,
-        "northing": 260467,
-        "parish": "St Neots",
-        "planning_portal_id": "PP-15392041",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "St Neots Priory Park And Little Paxton"
-      },
-      "postcode": "PE19 1LH",
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-25",
-      "uid": "26/02207/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUKIKJ6600&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP43XTIK0PX00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP43XTIK0PX00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-25T00:00:00.000Z",
-    "processedAt": "2026-12-09T05:01:43.948Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Building 405 RAF Molesworth High Street Molesworth",
-      "altid": null,
-      "app_size": "Medium",
-      "app_state": "Undecided",
-      "app_type": "Outline",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "EIA Screening Request",
-      "last_changed": "2026-12-07T08:04:24.946551",
-      "last_different": "2026-12-05T23:38:41.527647",
-      "last_scraped": "2026-12-05T23:38:41.527647",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/70020/SCRE/",
-      "location": {
-        "coordinates": [
-          -0.413983,
-          52.385835
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.413983,
-      "location_y": 52.385835,
-      "name": "Huntingdonshire/26/70020/SCRE",
-      "other_fields": {
-        "applicant_address": "3 South Brook Street Aire Park Leeds LS10 1FR United Kingdom",
-        "applicant_name": "See source",
-        "application_type": "Screening",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP43XTIK0PX00",
-        "date_received": "2026-11-25",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F70020%2FSCRE",
-        "easting": 508039,
-        "lat": 52.385835080134285,
-        "lng": -0.4139834691356511,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP43XTIK0PX00",
-        "n_statutory_days": 21,
-        "northing": 277606,
-        "parish": "Brington And Molesworth",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2026-12-16",
-        "ward_name": "Kimbolton"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-25",
-      "uid": "26/70020/SCRE",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP43XTIK0PX00&activeTab=summary"
-    }
-  },
-  "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP221LIKJ5U00&activeTab=summary": {
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP221LIKJ5U00&activeTab=summary",
-    "sourceHash": null,
-    "timestamp": "2026-11-25T00:00:00.000Z",
-    "processedAt": "2026-12-09T05:01:43.893Z",
-    "extractedCategories": {
-      "planning": []
-    },
-    "metadata": {
-      "address": "Riverside Park Riverside Road Huntingdon",
-      "altid": null,
-      "app_size": "Small",
-      "app_state": "Undecided",
-      "app_type": "Trees",
-      "area_id": 64,
-      "area_name": "Huntingdonshire",
-      "associated_id": null,
-      "consulted_date": null,
-      "decided_date": null,
-      "description": "T045 (Unidentified) and T046 (Common Lime) - are located around the site entrance gate. These trees will be pruned back to provide a clearance width of 3m for vehicular access. Trees T028 - T044 (Various Species) - are located along the proposed construction access route. These trees will be pruned to allow a 5m height clearance for vehicles. This clearance will help to create a buffer zone between the construction access track and the neighbouring football pitches. Trees T002 and T003 (White Poplar) - Will also be pruned to allow a 5m height clearance for construction plant.",
-      "last_changed": "2026-12-07T08:04:24.95844",
-      "last_different": "2026-12-05T23:38:41.527931",
-      "last_scraped": "2026-12-05T23:38:41.527931",
-      "link": "https://www.planit.org.uk/planapplic/Huntingdonshire/26/02199/TRCA/",
-      "location": {
-        "coordinates": [
-          -0.172734,
-          52.331281
-        ],
-        "type": "Point"
-      },
-      "location_x": -0.172734,
-      "location_y": 52.331281,
-      "name": "Huntingdonshire/26/02199/TRCA",
-      "other_fields": {
-        "agent_address": "Thorpe Wood House Thorpe Wood Peterborough Cambridgeshire PE3 6WT GB",
-        "agent_company": "Anglian Water Services Ltd",
-        "agent_name": "See source",
-        "applicant_name": "See source",
-        "application_type": "Works to Tree in Con Area",
-        "case_officer": "See source",
-        "comment_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=makeComment&keyVal=TP221LIKJ5U00",
-        "date_received": "2026-11-25",
-        "date_validated": "2026-11-25",
-        "docs_url": "https://docs.huntingdonshire.gov.uk/PublicAccess_Live/SearchResult/RunThirdPartySearch?FileSystemId=PS&FOLDER1_REF=26%2F02199%2FTRCA",
-        "easting": 524610,
-        "lat": 52.33128098276085,
-        "lng": -0.1727343631093435,
-        "map_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=map&keyVal=TP221LIKJ5U00",
-        "n_documents": 4,
-        "n_statutory_days": 42,
-        "northing": 271926,
-        "parish": "Huntingdon",
-        "planning_portal_id": "PP-15393783",
-        "source_url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced",
-        "status": "In progress",
-        "target_decision_date": "2027-01-06",
-        "ward_name": "Huntingdon East"
-      },
-      "postcode": null,
-      "reference": null,
-      "scraper_name": "Huntingdonshire",
-      "start_date": "2026-11-25",
-      "uid": "26/02199/TRCA",
-      "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP221LIKJ5U00&activeTab=summary"
-    }
-  },
-  "https://www.huntspost.co.uk/news/26800445.hmrc-income-tax-change-calls-18-000-tax-free-allowance/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26800445.hmrc-income-tax-change-calls-18-000-tax-free-allowance/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-08T17:11:19.000Z",
-    "processedAt": "2026-12-09T05:01:42.037Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "HMRC urged to raise personal allowance by £5,430 in major tax change",
-      "contentSnippet": "More than 7,300 people have backed a petition for HMRC to raise the income tax-free Personal Allowance from £12,570 to £18,000.",
-      "pubDate": "Tue, 08 Dec 2026 17:11:19 +0000",
-      "isoDate": "2026-12-08T17:11:19.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26800445.hmrc-income-tax-change-calls-18-000-tax-free-allowance/?ref=rss": {
-    "processedAt": "2026-12-09T05:01:42.003Z",
-    "cleanTitle": "HMRC urged to raise personal allowance by £5,430 in major tax change",
-    "cleanSummary": "A fresh petition calling for a major change to income tax has attracted more than 7,300 signatures, with campaigner Mike Haynes demanding the Government raise the tax-free Personal Allowance from £12,570 to £18,000. The petition, titled Raise income tax threshold to £18,000, calls on ministers to increase the amount people can earn before paying income tax, arguing that millions of workers are being dragged into paying more tax as wages rise. Mr Haynes, from Axminster in Devon, says the current £12,570 threshold should be increased to give working families and pensioners more money in their pockets. The Personal Allowance has been frozen at £12,570 since 2021 and is currently due to remain at that level until 2031 – meaning the freeze will have lasted a decade. As wages increase, more people can find themselves paying income tax or moving into higher tax bands, even when their pay rises are simply keeping pace with inflation. Mr Haynes said: \"Keeping the threshold frozen at £12,570 until 2031 acts like a stealth pay cut on ordinary working people. \"Raising it to £18,000 would give millions of households immediate breathing room.\" You can read and sign Mike Haynes's petition, Raise income tax threshold to £18,000, on the UK Parliament website. He has previously launched a similar campaign, which attracted more than 86,000 signatures. Recommended reading: His latest petition has now passed 7,300 signatures and remains open for people to sign until April 6. The campaign comes as households continue to face pressure from the cost of living, with the tax-free allowance remaining unchanged despite increases in the cost of everyday essentials. If the Government agreed to the proposed change, people would be able to earn an additional £5,430 before paying income tax."
-  },
-  "https://www.huntspost.co.uk/news/26800452.alton-towers-santa-sleepover-review-ideal-family-christmas-break/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26800452.alton-towers-santa-sleepover-review-ideal-family-christmas-break/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-08T17:12:16.000Z",
-    "processedAt": "2026-12-09T05:01:41.892Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "I found a festive family getaway that felt like 5 Christmas treats rolled into one",
-      "contentSnippet": "There’s something particularly magical about staying in a hotel in the run-up to Christmas – or perhaps I’ve just watched Home Alone 2 too many times.",
-      "pubDate": "Tue, 08 Dec 2026 17:12:16 +0000",
-      "isoDate": "2026-12-08T17:12:16.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26800452.alton-towers-santa-sleepover-review-ideal-family-christmas-break/?ref=rss": {
-    "processedAt": "2026-12-09T05:01:41.858Z",
-    "cleanTitle": "I found a festive family getaway that felt like 5 Christmas treats rolled into one",
-    "cleanSummary": "There’s something particularly magical about staying in a hotel in the run-up to Christmas – or perhaps I’ve just watched Home Alone 2 too many times. But if you’re looking for an excuse to dig out the Christmas jumpers and enjoy more than an hour or two of festive fun, I think I’ve found the perfect family treat. We headed to Alton Towers for its Santa Sleepover experience and, from meeting Father Christmas to floating around a lazy river listening to Slade, it certainly ticked a lot of festive fun-filled boxes. With only CBeebies Land and Mutiny Bay open during our visit, the park was a much more manageable size for little legs. And my six and three-year-old boys had plenty of time to enjoy the rides without feeling like we were rushing from one attraction to the next. The park looked beautiful, filled with Christmas trees and twinkling lights, while a programme of brilliant festive shows kept us entertained throughout the day, culminating in a light show. With festive day tickets priced from £16, it also offers good value for families looking for a full day of Christmas entertainment. And with the park open at weekends in December and the days between Christmas and New Year, it feels like an ideal time to visit Alton Towers if you only want to access the rides for smaller children. After a busy day exploring the park, it was lovely to head back to the hotel for a buffet carvery with turkey, gammon and all the trimmings, as well as an impressive selection of puddings. It was the little touches that made it feel particularly special, from the Christmas crackers on the tables to the outline of Bluey dusted in icing sugar beside the desserts. Fun details could be fun all around the hotel including the shape of Bluey next to the desserts (Image: Newsquest) I lost count of the number of times I thought to myself: ‘I wish there were places like this when I was little.’ Even a trip in the lift was an adventure with lights and music playing between floors. While interactive features and buttons inviting children to press them meant there always seemed to be another surprise around the corner. We stayed in a Hey Duggee-themed room which was packed with playful details. Among my favourites were the different lines from the show that played when we opened the door and a brilliant radio that had my little boy dancing when he really should have been getting ready for bed. The Hey Duggee room at the Cbeebies Land Hotel (Image: Newsquest) The entertainment didn't stop when the theme park closed either with a brilliantly performed Dick Whittington pantomime in the hotel that evening which had both of my boys in fits of laughter. It was yet another Christmas activity we might ordinarily have booked separately making the break feel like even better value. Having visited my fair share of grottos over the years, I can safely say this was one of the best. Father Christmas both looked and sounded the part, the elves had the boys laughing and even the choice of gift felt well thought out. Both boys received an Alton Towers Christmas teddy, which they happily snuggled up with in bed that evening. It was a lovely keepsake from their festive adventure. The 2026 Alton Towers Christmas teddy which was un-bear-lievably cuddly (Image: Newsquest) One of the biggest selling points of the break for me was the sheer variety of things to do. We even managed to squeeze in a round of Extraordinary Golf, a fun 18-hole course largely themed around some of Alton Towers’ most famous rides. And there’s something wonderfully surreal about floating around a lazy river listening to Slade’s Merry Xmas Everybody. Despite it being December, the water at the Waterpark attached to the Splash Landings Hotel was warm enough for us to venture outside and enjoy the outdoor slides, which proved to be a firm favourite with both of my boys. Something that stood out throughout our stay was how genuinely friendly the staff were. Whether we were in the theme park, hotel or waterpark, nothing ever seemed too much trouble. The elves at the Mistletoe Lane grotto (Image: Alton Towers) With the focus on CBeebies Land rather than the park’s famous rollercoasters, this is a particularly brilliant experience for toddlers and primary school-aged children. The addition of the Bluey ride this year to CBeebies Land may also help keep slightly older thrill-seekers entertained, while the waterpark and mini golf offer something for the whole family. And, whatever your age, I think there’s something rather magical about waking up in a hotel filled with Christmas decorations. What I loved most about the Santa Sleepover was that it felt like several Christmas treats rolled into one. A trip to see Father Christmas, a festive family meal, a pantomime, a theme park visit, a hotel stay and a waterpark adventure. Rather than the excitement being over in an hour, we got to enjoy an entire festive getaway – and made some lovely Christmas memories along the way. Entry to the Alton Towers theme park between now and January 2 starts at £16 per person. The Santa Sleepover is from £96 per person."
-  },
-  "https://www.huntspost.co.uk/news/26800580.warning-brits-travelling-egypt-e-coli-death/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26800580.warning-brits-travelling-egypt-e-coli-death/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-08T17:41:03.000Z",
-    "processedAt": "2026-12-09T05:01:41.682Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Health warning to Brits travelling to Egypt after E. coli death",
-      "contentSnippet": "Health officials are investigating E. coli cases following travel to Egypt, including six serious complications and one death.",
-      "pubDate": "Tue, 08 Dec 2026 17:41:03 +0000",
-      "isoDate": "2026-12-08T17:41:03.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26800580.warning-brits-travelling-egypt-e-coli-death/?ref=rss": {
-    "processedAt": "2026-12-09T05:01:41.641Z",
-    "cleanTitle": "Health warning to Brits travelling to Egypt after E. coli death",
-    "cleanSummary": "A traveller has died after developing a serious complication linked to E. coli following a trip to Egypt. The UK Health Security Agency (UKHSA) is investigating an increase in cases of Shiga toxin-producing E. coli (STEC) and haemolytic uraemic syndrome (HUS) among people living in England who had travelled to the country. The Foreign, Commonwealth and Development Office (FCDO) has also warned of reports of an increase in both conditions among travellers returning from Egypt. As of October 9, there had been 71 confirmed or probable STEC cases reported in England residents following travel to Egypt during 2026, according to UKHSA. Six of those people developed HUS, a rare condition that can cause kidney failure, and one died. Five of the six people with STEC-associated HUS had reported travelling to Hurghada, while one had travelled to Sharm el Sheikh. Two further cases of HUS were reported after travel to Egypt during 2026 in which no causative organism was detected. UKHSA said the rise in cases appeared broadly consistent with the year-on-year increase in travel to Egypt since 2021. STEC is a type of E. coli that can cause gastrointestinal illness, with symptoms including severe stomach cramps, watery or bloody diarrhoea, vomiting and a low-grade fever. HUS typically begins five to seven days after the gastrointestinal illness and can cause reduced urination, weakness, fatigue, bruising, swelling or decreased alertness. UKHSA advises travellers with sudden gastrointestinal symptoms to seek urgent medical help, and says urgent attention is also needed if symptoms of HUS develop. STEC can spread through contact with infected people or animals, contaminated food or water, or by swallowing contaminated water while swimming. TravelHealthPro says there is no vaccine or medicine to prevent STEC infection, but travellers can reduce their risk by following good personal, food and water hygiene. Its advice includes avoiding swallowing water in swimming pools and natural water sources, and following UKHSA guidance on avoiding contact with animals at farms, petting zoos and campsites abroad. Anyone who becomes unwell after travelling abroad should seek urgent medical advice and tell their healthcare professional which countries they visited, TravelHealthPro says."
-  },
-  "https://www.huntspost.co.uk/news/26800443.cctv-appeal-man-died-lala-jewellers-robbery/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26800443.cctv-appeal-man-died-lala-jewellers-robbery/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-08T17:36:00.000Z",
-    "processedAt": "2026-12-09T05:01:41.375Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "CCTV appeal after man died following robbery at jewellers",
-      "contentSnippet": "Cambridgeshire Police release CCTV images of three men after Peterborough jeweller Ansar Mahmood died following a robbery at Lala Jewellers on November 14.",
-      "pubDate": "Tue, 08 Dec 2026 17:36:00 +0000",
-      "isoDate": "2026-12-08T17:36:00.000Z"
-    }
   }
 }
