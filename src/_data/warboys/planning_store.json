@@ -16,7 +16,7 @@
     "expiresAt": "2027-01-01T00:00:00.000Z",
     "registeredDate": "2026-12-02T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:10.156Z",
-    "lastSeen": "2026-12-24T10:55:49.095Z",
+    "lastSeen": "2026-12-25T05:00:47.242Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -36,27 +36,7 @@
     "expiresAt": "2027-01-02T00:00:00.000Z",
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-07T14:13:39.725Z",
-    "lastSeen": "2026-12-24T10:55:49.095Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02208-HHFUL",
-    "reference": "26/02208/HHFUL",
-    "title": "46 Ramsey Road Warboys Huntingdon PE28 2RW – Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
-    "address": "46 Ramsey Road Warboys Huntingdon PE28 2RW",
-    "proposal": "Proposed two storey rear extension, new windows and proposed dropped kerb to create driveway",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TP2FUQIKJ6800&activeTab=summary",
-    "sourceHash": "1699e0276fc91ffd",
-    "expiresAt": "2026-12-25T00:00:00.000Z",
-    "registeredDate": "2026-11-25T00:00:00.000Z",
-    "lastUpdated": "2026-12-06T05:00:21.594Z",
-    "lastSeen": "2026-12-19T09:39:02.906Z",
+    "lastSeen": "2026-12-25T05:00:47.242Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
