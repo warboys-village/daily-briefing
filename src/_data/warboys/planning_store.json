@@ -10,13 +10,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPFHFMIKJC000&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPFHFMIKJC000&activeTab=summary",
-    "sourceHash": "3975cdb2d448ac2a",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPFHFMIKJC000",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPFHFMIKJC000",
+    "sourceHash": "1890dac89a3b691a",
     "expiresAt": "2027-01-01T00:00:00.000Z",
     "registeredDate": "2026-12-02T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:10.156Z",
-    "lastSeen": "2026-12-25T05:00:47.242Z",
+    "lastSeen": "2026-12-25T11:05:54.378Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -30,13 +30,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
-    "sourceHash": "33068ece68a80524",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPGY93IKJCK00",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPGY93IKJCK00",
+    "sourceHash": "f789f7ab1bc03894",
     "expiresAt": "2027-01-02T00:00:00.000Z",
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-07T14:13:39.725Z",
-    "lastSeen": "2026-12-25T05:00:47.242Z",
+    "lastSeen": "2026-12-25T11:05:54.378Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
