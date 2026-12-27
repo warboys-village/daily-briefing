@@ -37,7 +37,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -62,7 +62,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-27",
-    "lastSeen": "2026-12-27T05:02:12.957Z"
+    "lastSeen": "2026-12-27T10:44:19.544Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -357,7 +357,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-16",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -547,7 +547,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "governance-4fcbafe604af",
@@ -567,7 +567,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "governance-48a4ca3bf498",
@@ -587,7 +587,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -807,7 +807,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.959Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -900,10 +900,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is organizing a referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
+    "summary": "Huntingdonshire District Council is planning to organise a community referendum in December 2026 for residents to vote on the adoption of the Ramsey Communities Neighbourhood Plan.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "9e7810ef0802c59c",
+    "sourceHash": "efbf9bfe6e74f7c6",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -912,7 +912,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-17T05:01:17.406Z"
+    "lastSeen": "2026-12-27T10:44:17.395Z"
   },
   {
     "id": "governance-30ac51754cf9",
@@ -1509,7 +1509,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "rtc-doc-1-2026-11-12",
@@ -1529,7 +1529,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "rtc-doc-2-2026-11-12",
@@ -1549,7 +1549,7 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   },
   {
     "id": "governance-679dbe001383",
@@ -1589,6 +1589,6 @@
     "priority": "STANDARD",
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
-    "lastSeen": "2026-12-26T10:37:33.805Z"
+    "lastSeen": "2026-12-27T10:44:05.958Z"
   }
 ]
