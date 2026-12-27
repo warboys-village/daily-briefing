@@ -1,5 +1,25 @@
 [
   {
+    "id": "hdc-planning-26-80328-COND",
+    "reference": "26/80328/COND",
+    "title": "Bodsey House Bodsey Toll Road Ramsey Huntingdon PE26 2XH – Discharge of conditions 4 (re-rendering) and 5 (brick sample) of 25/01916/LBC (Li",
+    "address": "Bodsey House Bodsey Toll Road Ramsey Huntingdon PE26 2XH",
+    "proposal": "Discharge of conditions 4 (re-rendering) and 5 (brick sample) of 25/01916/LBC (Listed Building Consent for repair works to front and rear elevations)",
+    "status": "Permitted / Approved",
+    "statusLabel": "Permitted / Approved",
+    "statusCategory": "DECIDED",
+    "badgeClass": "badge-approved",
+    "decisionOutcome": null,
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TQ6VE3IKJLQ00&activeTab=summary",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TQ6VE3IKJLQ00&activeTab=summary",
+    "sourceHash": "53ec4491685b6936",
+    "expiresAt": "2027-01-16T00:00:00.000Z",
+    "registeredDate": "2026-12-17T00:00:00.000Z",
+    "lastUpdated": "2026-12-27T05:01:38.596Z",
+    "lastSeen": "2026-12-27T05:01:38.596Z",
+    "sourceName": "Huntingdonshire District Council Planning"
+  },
+  {
     "id": "hdc-planning-26-02264-HHFUL",
     "reference": "26/02264/HHFUL",
     "title": "17 Lawrence Road Ramsey Huntingdon PE26 1UY – Erection of single storey rear extension to form kitchen/family room and utility room.",
@@ -16,7 +36,7 @@
     "expiresAt": "2027-01-02T00:00:00.000Z",
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-26T10:37:29.851Z",
+    "lastSeen": "2026-12-27T05:01:38.596Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -30,13 +50,13 @@
     "statusCategory": "DECIDED",
     "badgeClass": "badge-approved",
     "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPF8YSIKJBJ00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPF8YSIKJBJ00&activeTab=summary",
-    "sourceHash": "1c93c4b10fa34884",
+    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF8YSIKJBJ00",
+    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF8YSIKJBJ00",
+    "sourceHash": "ce20fff28a692251",
     "expiresAt": "2027-01-01T00:00:00.000Z",
     "registeredDate": "2026-12-02T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-26T10:37:29.851Z",
+    "lastSeen": "2026-12-27T05:01:38.596Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
