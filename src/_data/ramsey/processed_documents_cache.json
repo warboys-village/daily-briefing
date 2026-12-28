@@ -1,4 +1,857 @@
 {
+  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:13.242Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
+          "title": "The Ashbeach Primary School: October Newsletter 2026",
+          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
+          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T05:02:13.233Z",
+          "expiresAt": "2027-01-18T05:02:13.233Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://www.ashbeachprimary.co.uk/": {
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:12.280Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ashbeach-story-aHR0cHM6Ly93d3",
+          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
+          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
+          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T05:02:12.271Z",
+          "expiresAt": "2027-01-18T05:02:12.271Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "events": [
+        {
+          "id": "ashbeach-evt-2026-12-21-christmas-holiday",
+          "title": "Christmas Holiday",
+          "eventDate": "2026-12-21",
+          "dateDisplay": "21 Dec",
+          "time": "8:30am",
+          "eventTime": "21 Dec (8:30am)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Christmas Holiday at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+          "timestamp": "2026-12-21T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2027-01-04-teacher-training-day",
+          "title": "Teacher Training Day",
+          "eventDate": "2027-01-04",
+          "dateDisplay": "04 Jan",
+          "time": "8:30am",
+          "eventTime": "04 Jan (8:30am)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Teacher Training Day at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
+          "timestamp": "2027-01-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        },
+        {
+          "id": "ashbeach-evt-2027-01-05-start-of-spring-term",
+          "title": "Start of Spring Term",
+          "eventDate": "2027-01-05",
+          "dateDisplay": "05 Jan",
+          "time": "All Day",
+          "eventTime": "05 Jan (All Day)",
+          "venue": "The Ashbeach Primary School",
+          "content": "Start of Spring Term at The Ashbeach Primary School.",
+          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
+          "timestamp": "2027-01-05T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ashbeach",
+          "schoolName": "The Ashbeach Primary School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School Diary",
+          "sourceId": "ashbeach-school",
+          "sourceName": "The Ashbeach Primary School"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "home"
+    }
+  },
+  "https://juniors.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:11.200Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Junior School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Junior School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T05:02:11.190Z",
+          "expiresAt": "2027-01-18T05:02:11.190Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "ramsey-juniors",
+          "schoolName": "Ramsey Junior School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "ramsey-juniors-school",
+          "sourceName": "Ramsey Junior School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:09.917Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://infants.ramspin.org/community/newsletters": {
+    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:09.105Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
+          "title": "Ramsey Spinning Infant School: Privacy Policy",
+          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
+          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
+          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T05:02:09.094Z",
+          "expiresAt": "2027-01-18T05:02:09.094Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "spinning",
+          "schoolName": "Ramsey Spinning Infant School",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "School News",
+          "sourceId": "spinning-school",
+          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "newsletters"
+    }
+  },
+  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
+    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:07.821Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "ics"
+    }
+  },
+  "https://www.abbey.college/parents-forum": {
+    "sourceUrl": "https://www.abbey.college/parents-forum",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:06.934Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [
+        {
+          "id": "abbey-parents-forum",
+          "title": "Abbey College Parent's Forum",
+          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
+          "meetingDate": "2026-12-28",
+          "date": "2026-12-28",
+          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
+          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
+          "url": "https://www.abbey.college/parents-forum",
+          "sourceUrl": "https://www.abbey.college/parents-forum",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "parents-forum",
+      "title": "Abbey College Parent's Forum"
+    }
+  },
+  "https://www.abbey.college/term-dates": {
+    "sourceUrl": "https://www.abbey.college/term-dates",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:06.243Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [
+        {
+          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
+          "title": "INSET day (Staff only)",
+          "eventDate": "2027-01-04",
+          "dateDisplay": "Mon 4 Jan",
+          "time": "School Calendar",
+          "eventTime": "Mon 4 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-01-05-spring-term-1",
+          "title": "Spring Term 1",
+          "eventDate": "2027-01-05",
+          "dateDisplay": "Tue 5 Jan",
+          "time": "School Calendar",
+          "eventTime": "Tue 5 Jan",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-01-05T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
+          "title": "Half Term Monday 15th February to",
+          "eventDate": "2027-02-19",
+          "dateDisplay": "Fri 19 Feb",
+          "time": "School Calendar",
+          "eventTime": "Fri 19 Feb",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-02-19T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
+          "title": "Spring Term 2 Monday 22nd February",
+          "eventDate": "2027-03-25",
+          "dateDisplay": "Thu 25 Mar",
+          "time": "School Calendar",
+          "eventTime": "Thu 25 Mar",
+          "venue": "Abbey College, Ramsey",
+          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-03-25T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-04-12-summer-term-1",
+          "title": "Summer Term 1",
+          "eventDate": "2027-04-12",
+          "dateDisplay": "Mon 12 Apr",
+          "time": "School Calendar",
+          "eventTime": "Mon 12 Apr",
+          "venue": "Abbey College, Ramsey",
+          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-04-12T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        },
+        {
+          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
+          "title": "Half Term Monday 31st May to",
+          "eventDate": "2027-06-04",
+          "dateDisplay": "Fri 4 Jun",
+          "time": "School Calendar",
+          "eventTime": "Fri 4 Jun",
+          "venue": "Abbey College, Ramsey",
+          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
+          "url": "https://www.abbey.college/term-dates",
+          "sourceUrl": "https://www.abbey.college/term-dates",
+          "timestamp": "2027-06-04T00:00:00.000Z",
+          "isRegular": false,
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Term Dates",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "term-dates",
+      "title": "Abbey College Term Dates 2026/27"
+    }
+  },
+  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
+    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:05.532Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Students donated over 100kg of food!",
+          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
+          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
+          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Students donated over 100kg of food!"
+    }
+  },
+  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
+    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:04.820Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Abbey College Joins Meridian Trust",
+          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
+          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
+          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Abbey College Joins Meridian Trust"
+    }
+  },
+  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
+    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:04.146Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
+          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
+          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
+          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
+    }
+  },
+  "https://abbey.college/posts/g-o-l-d": {
+    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:03.427Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "G O L D",
+          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
+          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
+          "url": "https://abbey.college/posts/g-o-l-d",
+          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "G O L DClick to read more"
+    }
+  },
+  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
+    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:02:02.702Z",
+    "extractedCategories": {
+      "news": [
+        {
+          "id": "abbey-post-aHR0cHM6Ly9hYm",
+          "title": "Bright futures start with small sparks. ✨",
+          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
+          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
+          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
+          "date": "2026-12-28",
+          "timestamp": "2026-12-28T00:00:00.000Z",
+          "relevance": "school",
+          "isWholeVillage": false,
+          "school": "abbey",
+          "schoolName": "Abbey College, Ramsey",
+          "yearGroups": [
+            "All Years"
+          ],
+          "category": "Good News",
+          "sourceId": "abbey-college",
+          "sourceName": "Abbey College Weekly Updates"
+        }
+      ],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "kind": "post",
+      "title": "Bright futures start with small sparks. ✨Click to read more"
+    }
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:59.741Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "71",
+      "committeeName": "Strategy, Resources and Performance Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:58.653Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "4",
+      "committeeName": "Children and Young People Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:57.438Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "67",
+      "committeeName": "Environment and Green Investment Committee"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:56.402Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "20",
+      "committeeName": "County Council"
+    },
+    "sourceHash": null
+  },
+  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
+    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
+    "timestamp": "2026-12-28T00:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:55.089Z",
+    "extractedCategories": {
+      "governance": [],
+      "events": [],
+      "news": [],
+      "planning": []
+    },
+    "metadata": {
+      "committeeId": "62",
+      "committeeName": "Highways and Transport Committee"
+    },
+    "sourceHash": null
+  },
+  "https://www.huntspost.co.uk/news/26820468.charity-cookbook-preserves-family-recipes-huntingdonshire/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26820468.charity-cookbook-preserves-family-recipes-huntingdonshire/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-27T12:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:35.389Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Huntingdonshire care homes launch cookbook with Tony Christie foreword",
+      "contentSnippet": "A new charity cookbook is helping to preserve treasured family recipes, and it’s getting the star treatment in Huntingdonshire.",
+      "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "isoDate": "2026-12-27T12:00:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26820468.charity-cookbook-preserves-family-recipes-huntingdonshire/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:35.365Z",
+    "cleanTitle": "Huntingdonshire care homes launch cookbook with Tony Christie foreword",
+    "cleanSummary": "A new charity cookbook is helping to preserve treasured family recipes, and it’s getting the star treatment in Huntingdonshire. Recipes We Were Raised On features dishes shared by residents of Connaught Care Collection homes, including The Chase in Huntingdon and Henbrook House in St Neots, and is supported by legendary singer Tony Christie, who contributed a heartfelt foreword reflecting on his own dementia diagnosis and the importance of sensory memories. Copies of the £20 cookbook can be ordered directly through either The Chase or Henbrook House, with all profits going to Music for Dementia, a national campaign aiming to make music a core part of dementia care. Connaught Care - Recreating Old Classics (Image: Connaught Care) Lauren Mair, general manager at The Chase, said: \"One of the loveliest things about this project has been hearing the stories behind our residents' recipes. \"Some are dishes they've been making for most of their lives, while others remind them of meals they enjoyed growing up.\" The care homes collected and compiled 68 recipes over the past year, working closely with residents and families to capture the stories behind each dish. Contributor Anne Groome (Image: Connaught Care) Andrew Winstanley, chief executive of Connaught Care Collection, said: \"Christmas is a time when families come together over favourite foods and old traditions, so it feels particularly fitting to launch this book now. \"When we first came up with the idea, we wanted to do more than simply collect recipes. \"We’d seen how a familiar dish could bring back wonderful memories, and wanted to make sure those stories weren’t lost.\" New Connections (Image: Connaught Care) Anne Groome, a resident at The Chase, contributed a chocolate spice cake recipe, while Henbrook House resident Doreen Bullen shared her Victoria sandwich recipe, a childhood favourite she learnt from her mother 80 years ago. Residents worked alongside care home chefs to recreate recipes and share the memories behind them. Copies of the cookbook are available to order by emailing lauren.mair@thechasecarehome.co.uk or CRM@henbrookhouse.co.uk."
+  },
+  "https://www.huntspost.co.uk/news/26836059.three-bedroom-huntingdon-home-sale-335-000/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26836059.three-bedroom-huntingdon-home-sale-335-000/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-27T13:47:00.000Z",
+    "processedAt": "2026-12-28T05:01:35.276Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Huntingdon home for sale at £335,000 has garden cabin",
+      "contentSnippet": "Refurbished three-bedroom house for sale on Hartford Road, Huntingdon, for £335,000, with a garden cabin and off-road parking.",
+      "pubDate": "Sun, 27 Dec 2026 13:47:00 +0000",
+      "isoDate": "2026-12-27T13:47:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26836059.three-bedroom-huntingdon-home-sale-335-000/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:35.253Z",
+    "cleanTitle": "Huntingdon home for sale at £335,000 has garden cabin",
+    "cleanSummary": "A refurbished three-bedroom house in Huntingdon is up for sale at £335,000. The semi-detached property, on Hartford Road, has been modernised over the last year and includes a new kitchen, utility room and bathroom. Selling agent Harvey Robinson said the “superb family home” combines “character, modern styling and excellent outdoor space”. On the ground floor, the hall leads to the sitting room and kitchen. The spacious sitting room includes a fireplace and French doors which open to the rear garden. In the kitchen, there are fitted cabinets, an integrated oven and hob, and a breakfast bar. There's space for appliances in the utility room (Image: Harvey Robinson) A wide opening leads to the lobby and utility room, which has a cupboard, sink and space for an American-style fridge freezer, washing machine and tumble dryer. The lobby leads to the four-piece family bathroom with a freestanding roll-top bath and a walk-in shower. The new four-piece bathroom (Image: Harvey Robinson) One of the bedrooms (Image: Harvey Robinson) Upstairs, the landing leads to three bedrooms and a separate WC. Outside the front of the property, there’s a driveway with off-road parking. The property has off-road parking to the front (Image: Harvey Robinson) To the rear, the garden is mainly laid to lawn and includes an insulated timber cabin with its own cloakroom. Harvey Robinson said the space could be used as a home office, garden bar, hobby room, guest accommodation or occasional bedroom. The property is situated close to the town centre and riverside walks by the River Great Ouse. It is within walking distance of the train station, which has regular train services to London King’s Cross, and the bus station, with guided buses to Cambridge. For more information, contact Harvey Robinson. Hartford Road, Huntingdon\n  Price: £335,000\n  Harvey Robinson, 01480 454040\n  harveyrobinson.co.uk"
+  },
+  "https://www.huntspost.co.uk/news/26847025.6-parenting-hacks-christmas-new-year-gap/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26847025.6-parenting-hacks-christmas-new-year-gap/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T03:59:00.000Z",
+    "processedAt": "2026-12-28T05:01:35.155Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "6 parenting hacks for the Twixmas downtime - how to keep kids entertained",
+      "contentSnippet": "The period between Christmas and the New Year (or ‘Twixmas’, as it’s become known) is often a bit of a limbo phase when nothing really seems to be going on",
+      "pubDate": "Mon, 28 Dec 2026 03:59:00 +0000",
+      "isoDate": "2026-12-28T03:59:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26847025.6-parenting-hacks-christmas-new-year-gap/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:35.131Z",
+    "cleanTitle": "6 parenting hacks for the Twixmas downtime - how to keep kids entertained",
+    "cleanSummary": "The period between Christmas and the New Year (or ‘Twixmas’, as it’s become known) is often a bit of a limbo phase when nothing really seems to be going on – which can be boring and frustrating for kids. With the excitement of Christmas over, new toys already losing some of their initial appeal, and no school or nursery to keep little ones occupied, Twixmas can be the most challenging time of the festive holidays for parents. But Matt Buttery, CEO of the Triple P UK and Ireland parenting programme, says: “Once the presents have been opened and the turkey served, parents can take a deep breath as the Twixmas lull kicks in. But there’s no reason why Twixmas should be a dull time for kids. “There are steps parents can take to ensure their children don’t slip into boredom, or the risk of too much screen time. With a little imagination, Twixmas can be just as fun as the big day itself.” Rhiannon Mountain, head of outdoor learning at nursery group Kids Planet, adds “There are some easy ways families can enjoy time with their young ones over Twixmas, while engaging in educational activities too. Try something as simple as collecting sticks for craft projects, naming and tracking animals, or counting different coloured plants.” Here are six expert hacks to help families have a terrific Twixmas… Be super-organised by making a specific activity list ahead of time, and if you’re worried about cost, aim to include things you can do together for free. Matt suggests looking online for free craft projects that use leftover wrapping paper, for example. “Including your child in planning what you’re going to do together is a good way of ensuring they’re engaged, and can be an activity of its own,” he says. “You could do a few of these every day – and remember, routine and structure can help to avoid hearing the dreaded ‘I’m bored!’ from your child.” Buy some cheap toys, or even use sweet treats, and hide them around the house, leaving clues for the kids to find the ‘treasure’. Rhiannon says: “Activities such as indoor treasure hunts are great for engaging children’s imaginations, and they hold a child’s interest for a long time.” Getting kids off screens is easier said than done, but if you get them involved in something else outside, for example, you might have more chance. “Time in nature during daylight hours not only develops a healthy immune system and increases concentration, it’s also a great way to keep children busy, tire them out, and make the most of their time outside school or nursery,” says Rhiannon. “It’s a natural source of mood-boosters too, creating a more meaningful playtime in contrast to technology use.” Take young children on a nature walk in your local park or around your neighbourhood. “Let your child pick their favourite leaves along the way,” suggests Rhiannon. “And as you walk, chat about the different shapes, colours and textures of the leaves – this is a fun way to introduce them to nature vocabulary. \"Once home, you can put the collected leaves to creative use by making leaf art – simply arrange them on paper to form patterns, or do leaf rubbings with crayons.” Wildlife counting is an engaging outdoor activity that educates young children on their surroundings and what’s hiding under rocks and bushes that they don’t usually notice. “Try leaving some bird feed out to encourage more wildlife when it’s cold, and read up on what you saw when you get home,” suggests Rhiannon. Make sure little ones are wearing weather-suitable clothes. “No matter the weather, the right clothing will ensure children can benefit from the positive effects of outdoor play all year round,” stresses Rhiannon. “Layers are key, as you can always take them off and adjust.” If parents change their mindset about Twixmas, and view it as a positive rather than a headache, it can help make the kids more positive too. “The Christmas break is a great opportunity to spend quality time with your child,” stresses Buttery. “This is a rare moment in the calendar to focus on connecting while the family has a break from work and school. “Whether it’s revisiting and enjoying the gifts you’ve shared with each other, or spending time outside by going for walks, playing a game, or even baking festive treats, there are lots of ways you can enjoy spending time together at Twixmas.”"
+  },
+  "https://www.huntspost.co.uk/news/26839999.hemingford-grey-photographer-wins-two-motoring-photo-awards/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26839999.hemingford-grey-photographer-wins-two-motoring-photo-awards/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T04:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:35.041Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Hemingford Grey photographer wins two awards for motorsport image",
+      "contentSnippet": "Hemingford Grey photographer Les Gawin wins two AUTO PHOTO Awards 2026 for his motorsport image Gone Fishing, chosen by Nicolas Hamilton and the Duke of Richmond.",
+      "pubDate": "Mon, 28 Dec 2026 04:00:00 +0000",
+      "isoDate": "2026-12-28T04:00:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26839999.hemingford-grey-photographer-wins-two-motoring-photo-awards/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:34.948Z",
+    "cleanTitle": "Hemingford Grey photographer wins two awards for motorsport image",
+    "cleanSummary": "A Hemingford Grey photographer has won two awards in an international automotive photography competition. Les Gawin received the Duke of Richmond Award and the Nicolas Hamilton Award at the AUTO PHOTO Awards 2026. His monochrome photograph, Gone Fishing, was selected from entries submitted from 30 countries. The image was chosen independently by racing driver Nicolas Hamilton and Charles Gordon-Lennox, the Duke of Richmond. Gordon-Lennox founded the Goodwood Festival of Speed and Goodwood Revival. Mr Gawin said: “I love photographing motorsport and the people around it, especially the quiet, unglamorous moments between the racing. \"I entered this shot simply because I enjoyed it, never expecting it to go this far. Having it chosen by both Nicolas Hamilton and the Duke of Richmond genuinely means a great deal to me.” Gawin has also received recognition in several photography competitions. He won in the Auto Portrait category at the 2025 AUTO PHOTO Awards and in the Portraits category at the 2025 Amateur Motorsport Photography Awards. In 2024, he was named Amateur Motorsport Photographer of the Year and received recognition in the Abbey Road Music Photography Awards. His 2026 winning image appears in the annual AUTO PHOTO 05 book, published by Shutter Hub Editions. Editions of the series are held in collections including Cambridge University, the British Library and Motorsport UK headquarters. Gawin’s two awards were decided by two members of the competition’s expert judging panel. Entries came from 30 countries, and Gawin’s photograph was selected independently by Hamilton and Gordon-Lennox. The results were announced on December 21, 2026. The 2026 winners’ gallery is available at autophotoawards.com/2026-winners/."
+  },
+  "https://www.huntspost.co.uk/news/26808176.cancer-trial-jab-shrinks-st-ives-mans-tumour-60/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26808176.cancer-trial-jab-shrinks-st-ives-mans-tumour-60/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T04:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:34.787Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Former police officer ‘wouldn’t still be here’ without groundbreaking cancer jab",
+      "contentSnippet": "A former Cambridgeshire police officer from St Ives says he \"wouldn't still be here\" without a ground-breaking cancer treatment.",
+      "pubDate": "Mon, 28 Dec 2026 04:00:00 +0000",
+      "isoDate": "2026-12-28T04:00:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26808176.cancer-trial-jab-shrinks-st-ives-mans-tumour-60/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:34.761Z",
+    "cleanTitle": "Former police officer ‘wouldn’t still be here’ without groundbreaking cancer jab",
+    "cleanSummary": "A former Cambridgeshire police officer says he \"wouldn't still be here\" without a ground-breaking cancer treatment. Gary Blane, 55, from St Ives, was diagnosed with stage 4 mouth cancer in late 2024 after experiencing bleeding gums and a rapidly growing swelling on his face. By the time of his diagnosis, Gary had lost more than 10 per cent of his body weight. Scans showed several tumours, the largest almost 9cm across. Gary and his wife Michelle. (Image: Cambridge University Hospitals) Doctors told him he would need several teeth removed, followed by lengthy chemotherapy and radiotherapy. Gary was referred to Addenbrooke’s Hospital for treatment, where he met Dr Will Ince, a specialist consultant in head and neck cancers. Dr Ince offered Gary a place on an early-stage clinical trial for a new cancer jab. Injected into the abdomen, the jab is designed to slow cancer growth, prevent treatment resistance and activate the immune system. Dr Will Ince. (Image: Cambridge University Hospitals) Gary began treatment in March 2025, receiving the jab every three weeks alongside immunotherapy. The trial was run at the National Institute for Health and Care Research (NIHR) Clinical Research Facility in Cambridge. His response to the treatment was described as \"miraculous,\" with his largest tumour shrinking by more than 60 per cent within two months and becoming undetectable after nine months. Scans of Gary before and ~9 months after starting treatment with the cancer jab. Several tumours are visible in the top left of the before scan (outlined in red), which are undetectable in the after scan. The images show a view through Gary's jaw and (Image: Cambridge University Hospitals) Gary stopped immunotherapy in October 2025 but has continued receiving the jab every three weeks. He is still recovering and looking to the future. Addenbrooke’s Hospital is one of 200 hospitals worldwide—and the only one in the East of England—taking part in a late-stage trial of the jab. The trial involves more than 500 patients and will test the jab in people with less advanced head and neck cancers, including recurrent or spreading squamous cell carcinomas. The tumours in Gary's jaw caused him pain and made it difficult to speak and eat. (Image: Cambridge University Hospitals) Results from Gary's trial were presented at the American Society of Clinical Oncology (ASCO) annual meeting in 2026 and described as \"unprecedented.\" Expanding access to cutting-edge treatments and clinical trials is a key aim of the planned Cambridge Cancer Research Hospital (CCRH) on the Cambridge Biomedical Campus. The hospital will unite clinical expertise from Addenbrooke’s, research from the Cancer Research UK Cambridge Centre and academic expertise from the University of Cambridge. Gary still comes to CUH every three weeks for the jab. (Image: Cambridge University Hospitals) Cambridge Cancer Research Hospital. (Image: Cambridge University Hospitals) The development of treatments that can be delivered as jabs also raises the possibility of faster, more convenient care that could eventually be provided closer to patients’ homes."
+  },
+  "https://www.huntspost.co.uk/news/26824429.ely-mp-charlotte-cane-visits-cottenham-village-college/?ref=rss": {
+    "sourceUrl": "https://www.huntspost.co.uk/news/26824429.ely-mp-charlotte-cane-visits-cottenham-village-college/?ref=rss",
+    "sourceHash": null,
+    "timestamp": "2026-12-28T04:00:00.000Z",
+    "processedAt": "2026-12-28T05:01:34.650Z",
+    "extractedCategories": {
+      "news": [],
+      "events": [],
+      "governance": [],
+      "planning": []
+    },
+    "metadata": {
+      "title": "Cottenham student leader welcomes MP who hosted her in Westminster",
+      "contentSnippet": "A student leader who spent a week in Westminster has welcomed her MP to her school.",
+      "pubDate": "Mon, 28 Dec 2026 04:00:00 +0000",
+      "isoDate": "2026-12-28T04:00:00.000Z"
+    }
+  },
+  "summary:https://www.huntspost.co.uk/news/26824429.ely-mp-charlotte-cane-visits-cottenham-village-college/?ref=rss": {
+    "processedAt": "2026-12-28T05:01:34.621Z",
+    "cleanTitle": "Cottenham student leader welcomes MP who hosted her in Westminster",
+    "cleanSummary": "A student leader who spent a week in Westminster has welcomed her MP to her school. Charlotte Cane, MP for Ely and East Cambridgeshire, visited Cottenham Village College last week to meet head students Isla and Thomas, and deputy head student Jazzy, who together lead the student leadership team. Ms Cane had previously met Isla during her work experience in the MP’s Westminster office earlier this year. CVC students with Charlotte Cane MP (Image: Cottenham Village College) Charlotte Cane MP said: \"It’s been a great morning here at Cottenham Village College, hearing from staff and students about the exciting new changes to student life at the school. \"I also had the opportunity to meet their new student leadership team where I caught up with Isla, who has taken on a leading role in the school council since joining my office for work experience earlier this year. \"During her work experience, Isla was able to see how politics works both in Westminster and in my constituency office, so I’m really pleased to see her apply this experience to her new role in student leadership. Charlotte Cane with student council and principal CVC (Image: Cottenham Village College) \"I wish Isla and the whole student leadership team the very best of luck in this new chapter for Cottenham Village College.\" Ms Cane was given a tour of the college by principal Hanan McKeand before meeting the student leaders. Hanan McKeand, principal of Cottenham Village College, said: \"We really enjoyed showing Charlotte Cane MP around CVC and for her to take such an interest in our student council. \"The students have an important role here at CVC and support various school initiatives like fundraising for charity, student wellbeing and student voice. \"I would like to thank Charlotte very much for taking the time to come and meet us and we look forward to welcoming her back in the future.\""
+  },
   "https://www.ramseytowncouncil.gov.uk/uploads/v2-final-ramsey-town-council-newsletter-autumn-2026-v2.pdf": {
     "processedAt": "2026-12-27T10:44:17.373Z",
     "extractedItems": {
@@ -701,721 +1554,6 @@
     "processedAt": "2026-12-27T10:43:49.808Z",
     "cleanTitle": "Look back at some of Huntingdonshire's biggest stories in April, May and June",
     "cleanSummary": "As we near the end of 2026, The Hunts Post is looking back on some of the biggest stories from the second quarter of the year. We've celebrated the community, spoken up for locals and broken stories that have gone onto to dominate national headlines. The arrival of April was tinged with tragedy after the death of a woman who was discovered at Hinchingbrooke Country Park. Her death was initially being treated by police as unexplained until a post mortem examination revealed she had suffered a cardiac arrest. Police were called to concerns for a person at Hinchingbrooke Park (Image: John Morris) A campaign was launched to ensure a young woman murdered in 1970 and buried in a cemetery in St Ives is not forgotten. Ian Payne, of Walsall, is behind the initiative to remember 18-year-old Jacqueline Ansell-Lamb who was killed as she hitchhiked along the M1 in 1970. In brighter news, Specsavers in Huntingdon marked a major milestone by celebrating 25 years of serving customers in the town. The anniversary was marked with a fun-filled day at the store, which was decorated with balloons and included cake and goodie bags for customers. The anniversary was marked with a fun-filled day at the store (Image: Specsavers) After years of setbacks, residents finally received an opening date for the heavily anticipated St Neots Splash Park. Based at the former St Neots Lido, which shut in 2003 after operating for 42 years, the venue announced it would open for a soft launch at the beginning of May. We heard incredible tales of bravery and determination at this year's London Marathon, including from an intensive care nurse from St Neots. The new splash park is based at the former St Neots Lido (Image: St Neots Aquatic and Leisure CIO) Kelsey Rosen, who works at Royal Papworth Hospital, took part in the global event after suffering from years of depression. The month of May brought with it an eclectic mix of stories, ranging from awards for ghost hunters to surprise visits from Hollywood actors. Gary Sinise, best known for playing Lietenant Dan in the iconic 1994 film Forrest Gump, visited Kimbolton School. Gary Sinise met with Stuart Ainsworth from Royal British Legion to discuss WW2 memorabilia (Image: Kimbolton School) He was tracing the story of his uncle who was stationed at RAF Kimbolton as part of a documentary project. Paranormal investigator Emily Waterson, from Ramsey, was nominated for an award for her ghost-hunting work. She was shortlisted as a finalist in the 2026 Ghost Planet Network Awards in the top investigator category. Emily Waterson was nominated as top female investigator (Image: Emily Waterson) Of course, May was dominated by politics, with the local elections brining dramatic change to the composition of Huntingdonshire District Council. The Liberal Democrats won the most seats in this year's local elections (Image: Newsquest) The Liberal Democrats overtook the Conservatives to become the largest party on the district council. Another coalition was formed after the lection comprising the Liberal Democrats, Greens and independent councillors. Johnsons of Old Hurst welcomed the arrival of stunning pair of tigers - a brother and sister due named Raja and Madras. Huntingdonshire also welcomed the arrival of an exciting outdoor attraction - and just in time for the summer holidays. The inflatable aquapark at Hinchingbrooke Country Park officially opened on July 18 equipped with slides, climbing walls and balance beams. The water-based attraction opened just in time for the summer holidays (Image: HDC) And exclusive figures obtained by this newspaper revealed the scale of fly-tipping across Huntingdonshire. More than 12,600 individual fly-tips have been cleared by the local authority since 2021, yet just 46 fines have been issued. We began June with a huge story on a former logistics manager accused of defrauding Hotel Chocolat out of more than £400,000. The offence allegedly occurred while Daniel Duckworth worked at the company's Factory Outlet on Alpha Drive, in St Neots. Lisa Waine, a 43-year-old woman, was charged with committing fraud by false representation and is due to stand trial in September next year. The toddler was rescued from the crocodile pit by staff members, including owners Andy and Tracey Johnson (Image: Joe Giddens/PA) Johnsons of Old Hurst made global headlines after a three-year-old boy was thrown into its crocodile enclosure. A 30-year-old man from Norfolk was arrested on suspicion of attempted murder after the toddler suffered serious injuries. The incident has since prompted investigations into the care given to the man, who is believed to be disabled. Cambridgeshire Police declared a critical incident (Image: SWNS) Addenbrooke's Hospital also launched an investigation after the medical details of the child were accessed by up to 40 members of staff. Protestors returned to MBR Acres to celebrate the 50th anniversary of the Animal Liberation Front. Five people were arrested and three injured after hundreds descended on the puppy breeding facility in Wyton, near Huntingdon. Between 250-300 protestors descended on the puppy breeding facility (Image: Supplied) Have you got a story you want to share? Get in touch at oliver.murphy@newsquest.co.uk"
-  },
-  "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/page/?title=Newsletters&pid=14",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:19.848Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-nl-aHR0cHM6Ly9zd2",
-          "title": "The Ashbeach Primary School: October Newsletter 2026",
-          "content": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "summary": "October Newsletter 2026 published by The Ashbeach Primary School.",
-          "url": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "sourceUrl": "https://sway.cloud.microsoft/DLyUqfUnYOXB7p7O?ref=email ",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T05:02:19.838Z",
-          "expiresAt": "2027-01-17T05:02:19.838Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://www.ashbeachprimary.co.uk/": {
-    "sourceUrl": "https://www.ashbeachprimary.co.uk/",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:18.952Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ashbeach-story-aHR0cHM6Ly93d3",
-          "title": "The Ashbeach Primary School: 27 Aug Welcome to our New Website! Please explore and get in touch if you have any further",
-          "content": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "summary": "27 Aug Welcome to our New Website! Please explore and get in touch if you have any further questions!",
-          "url": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/news/?pid=7&nid=1&storyid=1",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T05:02:18.931Z",
-          "expiresAt": "2027-01-17T05:02:18.931Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "events": [
-        {
-          "id": "ashbeach-evt-2026-12-21-christmas-holiday",
-          "title": "Christmas Holiday",
-          "eventDate": "2026-12-21",
-          "dateDisplay": "21 Dec",
-          "time": "8:30am",
-          "eventTime": "21 Dec (8:30am)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Christmas Holiday at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
-          "timestamp": "2026-12-21T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        },
-        {
-          "id": "ashbeach-evt-2027-01-04-teacher-training-day",
-          "title": "Teacher Training Day",
-          "eventDate": "2027-01-04",
-          "dateDisplay": "04 Jan",
-          "time": "8:30am",
-          "eventTime": "04 Jan (8:30am)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Teacher Training Day at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=196",
-          "timestamp": "2027-01-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        },
-        {
-          "id": "ashbeach-evt-2027-01-05-start-of-spring-term",
-          "title": "Start of Spring Term",
-          "eventDate": "2027-01-05",
-          "dateDisplay": "05 Jan",
-          "time": "All Day",
-          "eventTime": "05 Jan (All Day)",
-          "venue": "The Ashbeach Primary School",
-          "content": "Start of Spring Term at The Ashbeach Primary School.",
-          "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
-          "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=223",
-          "timestamp": "2027-01-05T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ashbeach",
-          "schoolName": "The Ashbeach Primary School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School Diary",
-          "sourceId": "ashbeach-school",
-          "sourceName": "The Ashbeach Primary School"
-        }
-      ],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "home"
-    }
-  },
-  "https://juniors.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://juniors.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:17.999Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "ramsey-juniors-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Junior School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Junior School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Junior School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T05:02:17.990Z",
-          "expiresAt": "2027-01-17T05:02:17.990Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "ramsey-juniors",
-          "schoolName": "Ramsey Junior School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "ramsey-juniors-school",
-          "sourceName": "Ramsey Junior School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_9dbb5827ff71f7131e07c3b6e78efbc765e337f97b4f58edf52f15b79ef4ac89%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:16.384Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://infants.ramspin.org/community/newsletters": {
-    "sourceUrl": "https://infants.ramspin.org/community/newsletters",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:15.555Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "spinning-nl-aHR0cHM6Ly9kMTgw",
-          "title": "Ramsey Spinning Infant School: Privacy Policy",
-          "content": "Privacy Policy published on Ramsey Spinning Infant School newsletters page.",
-          "summary": "Privacy Policy published by Ramsey Spinning Infant School.",
-          "url": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "sourceUrl": "https://d180ur4pf89izg.cloudfront.net/uploads/asset/attachment/5764/Privacy_and_Cookie_Policy_2022.pdf",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T05:02:15.546Z",
-          "expiresAt": "2027-01-17T05:02:15.546Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "spinning",
-          "schoolName": "Ramsey Spinning Infant School",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "School News",
-          "sourceId": "spinning-school",
-          "sourceName": "Ramsey Spinning Infant School Calendar & Newsletters"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "newsletters"
-    }
-  },
-  "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics": {
-    "sourceUrl": "https://calendar.google.com/calendar/ical/c_ec35b3b17b5c07a34ba07eaa6acd60e873a4b5247765be7a8a4fe539a60295b9%40group.calendar.google.com/public/basic.ics",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:13.851Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "ics"
-    }
-  },
-  "https://www.abbey.college/parents-forum": {
-    "sourceUrl": "https://www.abbey.college/parents-forum",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:12.938Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [
-        {
-          "id": "abbey-parents-forum",
-          "title": "Abbey College Parent's Forum",
-          "meetingTitle": "Abbey College Parent's Forum (Half-Termly Meeting)",
-          "meetingDate": "2026-12-27",
-          "date": "2026-12-27",
-          "summary": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son ",
-          "content": "Parent's ForumThe Parent's Forum was set up in December 2020 to provide an additional space for parents and carers to have the opportunity to feedback on school provision, offer a parent/carer perspective on current policy and share ideas about future projects.A message from our Chair:\"Hello. I’m Genevieve Wardle, new Parent Governor and Chair of the Parent’s Forum with my son currently in Year 9.The Parent’s Forum meets virtually once every half term on Teams and is an opportunity for parents and carers to engage with school staff in a relaxed and informal setting. We discuss different topics",
-          "url": "https://www.abbey.college/parents-forum",
-          "sourceUrl": "https://www.abbey.college/parents-forum",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "parents-forum",
-      "title": "Abbey College Parent's Forum"
-    }
-  },
-  "https://www.abbey.college/term-dates": {
-    "sourceUrl": "https://www.abbey.college/term-dates",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:12.526Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [
-        {
-          "id": "abbey-term-2027-01-04-inset-day-staff-only-",
-          "title": "INSET day (Staff only)",
-          "eventDate": "2027-01-04",
-          "dateDisplay": "Mon 4 Jan",
-          "time": "School Calendar",
-          "eventTime": "Mon 4 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "INSET day (Staff only) (Mon 4 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-01-05-spring-term-1",
-          "title": "Spring Term 1",
-          "eventDate": "2027-01-05",
-          "dateDisplay": "Tue 5 Jan",
-          "time": "School Calendar",
-          "eventTime": "Tue 5 Jan",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 1 (Tue 5 Jan) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-01-05T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-02-19-half-term-monday-15th-fe",
-          "title": "Half Term Monday 15th February to",
-          "eventDate": "2027-02-19",
-          "dateDisplay": "Fri 19 Feb",
-          "time": "School Calendar",
-          "eventTime": "Fri 19 Feb",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 15th February to (Fri 19 Feb) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-02-19T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-03-25-spring-term-2-monday-22n",
-          "title": "Spring Term 2 Monday 22nd February",
-          "eventDate": "2027-03-25",
-          "dateDisplay": "Thu 25 Mar",
-          "time": "School Calendar",
-          "eventTime": "Thu 25 Mar",
-          "venue": "Abbey College, Ramsey",
-          "content": "Spring Term 2 Monday 22nd February (Thu 25 Mar) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-03-25T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-04-12-summer-term-1",
-          "title": "Summer Term 1",
-          "eventDate": "2027-04-12",
-          "dateDisplay": "Mon 12 Apr",
-          "time": "School Calendar",
-          "eventTime": "Mon 12 Apr",
-          "venue": "Abbey College, Ramsey",
-          "content": "Summer Term 1 (Mon 12 Apr) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-04-12T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        },
-        {
-          "id": "abbey-term-2027-06-04-half-term-monday-31st-ma",
-          "title": "Half Term Monday 31st May to",
-          "eventDate": "2027-06-04",
-          "dateDisplay": "Fri 4 Jun",
-          "time": "School Calendar",
-          "eventTime": "Fri 4 Jun",
-          "venue": "Abbey College, Ramsey",
-          "content": "Half Term Monday 31st May to (Fri 4 Jun) — Abbey College 2026/27 Term Dates.",
-          "url": "https://www.abbey.college/term-dates",
-          "sourceUrl": "https://www.abbey.college/term-dates",
-          "timestamp": "2027-06-04T00:00:00.000Z",
-          "isRegular": false,
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Term Dates",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "term-dates",
-      "title": "Abbey College Term Dates 2026/27"
-    }
-  },
-  "https://abbey.college/posts/students-donated-over-100kg-of-food": {
-    "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:11.849Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Students donated over 100kg of food!",
-          "content": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout the month, they showed creativity and commitment by designing promotional materials, preparing collection boxes and organising donations. At the end of term, Year 12 representatives accompanied Head of Sixth Form, Samantha Moore to personally deliver the donations to Ramsey FoodBank. The students were warmly welcomed by Lisa Williamson, who is also Chair of Governors at Abbey College.News article here: https://www.peterboroughtoday.co.uk/education/ramsey-students-donate-over-100kg-of-food-in-successful-christmas-food-bank-drive-545182",
-          "summary": "newsDate Published03/19/2026Before Chirstmas, Year 12 students launched their first social action project, running a Christmas Food Bank Drive in support of Ramsey FoodBank.Students promoted the appeal across year groups and encouraged involvement. Throughout ",
-          "url": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "sourceUrl": "https://abbey.college/posts/students-donated-over-100kg-of-food",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Students donated over 100kg of food!"
-    }
-  },
-  "https://abbey.college/posts/abbey-college-joins-meridian-trust": {
-    "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:11.247Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Abbey College Joins Meridian Trust",
-          "content": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership in which Abbey College has already benefitted from the Trust’s expertise and support across key areas. We’re proud to now be part of a family of 36 primary, secondary and special schools, here’s to the future — together!Further news articles:https://www.peterboroughtoday.co.uk/education/abbey-college-officially-joins-meridian-trust-5617496https://www.huntspost.co.uk/news/25906538.ramseys-abbey-college-joins-meridian-multi-academy-trust/",
-          "summary": "newsDate Published03/19/2026Abbey College has begun an exciting new chapter - On 1 March 2026, we officially joined Meridian Trust, building on a decade of shared values, collaboration and ambition for our young people.This step formalises a strong partnership",
-          "url": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "sourceUrl": "https://abbey.college/posts/abbey-college-joins-meridian-trust",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Abbey College Joins Meridian Trust"
-    }
-  },
-  "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme": {
-    "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:10.631Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme",
-          "content": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved and help make a lasting difference to the lives of young people.The programme is designed to inspire, support and empower young men through positive mentoring and real-life role models. Based around the values of Growth, Ownership, Attitude and Tenacity (GOAT), it helps students build confidence, resilience and essential life skills, while encouraging them to make positive choices both in school and beyond.The success of the programme has been driven by growing national concern about the challenges facing boys and young men. Reports suc",
-          "summary": "newsDate Published07/17/2026Abbey College is searching for volunteer male mentors as we proudly become one of only a small number of schools in the UK to launch the GOAT Boys Mentoring Programme. We're inviting members of the local community to get involved an",
-          "url": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "sourceUrl": "https://abbey.college/posts/svolunteer-male-mentors-for-groundbreaking-goat-boys-programme",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Seeking Male Mentors for Groundbreaking GOAT Boys Programme"
-    }
-  },
-  "https://abbey.college/posts/g-o-l-d": {
-    "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:09.967Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "G O L D",
-          "content": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students with high-quality educational experiences beyond the classroom.This achievement recognises the wide range of opportunities we offer to enrich learning through real-world experiences, helping students develop confidence, independence, resilience and valuable life skills alongside their academic studies.The Gold LOtC Mark is a testament to the dedication of our staff, students and wider community in ensuring that learning extends beyond the school gates and prepares young people for future success. We are incredibly proud of this recogniti",
-          "summary": "newsDate Published10/14/2026We are delighted to announce that Abbey College, Ramsey has been awarded the prestigious Gold Learning Outside the Classroom (LOtC) Mark, a nationally recognised accreditation that celebrates our commitment to providing students wit",
-          "url": "https://abbey.college/posts/g-o-l-d",
-          "sourceUrl": "https://abbey.college/posts/g-o-l-d",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "G O L DClick to read more"
-    }
-  },
-  "https://abbey.college/posts/bright-futures-start-with-small-sparks-": {
-    "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-    "sourceHash": null,
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:09.650Z",
-    "extractedCategories": {
-      "news": [
-        {
-          "id": "abbey-post-aHR0cHM6Ly9hYm",
-          "title": "Bright futures start with small sparks. ✨",
-          "content": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering different careers to finding inspiration and starting conversations at home, the website has everything you need to get inspired, spark conversations and support your child with planning their future career.We’d encourage all parents and carers to explore the new website and discover the ways you can help your child take those first steps towards a bright future.Explore Meridian Career Pathways below 👇https://pathways.meridiantrust.co.uk/",
-          "summary": "notificationDate Published10/15/2026We’re excited to launch the new and refreshed Meridian Career Pathways website, created to help families explore the world of work and support their children as they start thinking about their future.From discovering differe",
-          "url": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "sourceUrl": "https://abbey.college/posts/bright-futures-start-with-small-sparks-",
-          "date": "2026-12-27",
-          "timestamp": "2026-12-27T00:00:00.000Z",
-          "relevance": "school",
-          "isWholeVillage": false,
-          "school": "abbey",
-          "schoolName": "Abbey College, Ramsey",
-          "yearGroups": [
-            "All Years"
-          ],
-          "category": "Good News",
-          "sourceId": "abbey-college",
-          "sourceName": "Abbey College Weekly Updates"
-        }
-      ],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "kind": "post",
-      "title": "Bright futures start with small sparks. ✨Click to read more"
-    }
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/71/Default.aspx",
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:06.361Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "71",
-      "committeeName": "Strategy, Resources and Performance Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/4/Default.aspx",
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:05.400Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "4",
-      "committeeName": "Children and Young People Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/67/Default.aspx",
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:04.162Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "67",
-      "committeeName": "Environment and Green Investment Committee"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/20/Default.aspx",
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:03.049Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "20",
-      "committeeName": "County Council"
-    },
-    "sourceHash": null
-  },
-  "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx": {
-    "sourceUrl": "https://cambridgeshire.cmis.uk.com/ccc_live/Committees/CouncilCommittees/tabid/140/ctl/ViewCMIS_CommitteeDetails/mid/529/id/62/Default.aspx",
-    "timestamp": "2026-12-27T00:00:00.000Z",
-    "processedAt": "2026-12-27T05:02:01.735Z",
-    "extractedCategories": {
-      "governance": [],
-      "events": [],
-      "news": [],
-      "planning": []
-    },
-    "metadata": {
-      "committeeId": "62",
-      "committeeName": "Highways and Transport Committee"
-    },
-    "sourceHash": null
   },
   "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF0QIIKJB300": {
     "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF0QIIKJB300",
@@ -17653,212 +17791,5 @@
       "pubDate": "Sat, 19 Dec 2026 04:00:00 +0000",
       "isoDate": "2026-12-19T04:00:00.000Z"
     }
-  },
-  "summary:https://www.huntspost.co.uk/news/26802847.east-anglian-air-ambulance-secures-base-near-fulbourn/?ref=rss": {
-    "processedAt": "2026-12-19T05:01:45.972Z",
-    "cleanTitle": "Cambridgeshire air ambulance buys land for new £8.2m base",
-    "cleanSummary": "A new air ambulance base is a step closer to reality after the purchase of land in Cambridgeshire. East Anglian Air Ambulance (EAAA) has secured 10.35 acres just outside the village of Fulbourn, marking a major milestone in its plans to create a purpose-built air base. Matthew Jones, chief executive of EAAA, said: \"This is a significant milestone in our progress towards a new air base, and we are incredibly grateful to everyone who has helped us reach this point. \"Nearly 3.5 million people live across the four counties we serve, and any one of them could need us on the worst day of their life. \"Without a Cambridge base at the heart of the region, nearly 1,000 lives each year could be at risk.\" The land was purchased on December 1, 2026, at a cost of £3.2 million. Launched in April, the appeal has already raised £5.4 million towards its £8.2 million target. The new base is needed ahead of the planned closure of Cambridge Airport in 2029. East Anglian Air Ambulance secures land for new air base (Image: Philip Mynott photographer) Building is expected to begin in summer 2027 and will take around one year to complete. The facility will house the Anglia Two (Cambridge) helicopter, critical care cars, specialist medical crew and operational support teams, along with a helipad, hangar, crew facilities, and training rooms. There will also be a community hub and a space dedicated to EAAA’s after care service, which supports former patients and their families. Jane Harness, a former patient from Norfolk, said: \"I’m one of the lucky ones. \"It’s made me realise that life can change in a matter of seconds, but East Anglian Air Ambulance can make a difference in minutes by providing hospital level care at the scene.\" More information and details on how to donate can be found at eaaa.org.uk/base."
-  },
-  "https://www.huntspost.co.uk/news/26828530.walks-north-huntingdon-close-water-works/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26828530.walks-north-huntingdon-close-water-works/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-19T04:00:00.000Z",
-    "processedAt": "2026-12-19T05:01:45.875Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Pedestrian route in Huntingdon set to close for water meter works",
-      "contentSnippet": "A pedestrian route in Huntingdon is set to be temporarily closed for three days in January to allow water meter works to take place",
-      "pubDate": "Sat, 19 Dec 2026 04:00:00 +0000",
-      "isoDate": "2026-12-19T04:00:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26828530.walks-north-huntingdon-close-water-works/?ref=rss": {
-    "processedAt": "2026-12-19T05:01:45.852Z",
-    "cleanTitle": "Pedestrian route in Huntingdon set to close for water meter works",
-    "cleanSummary": "Find, save and share Public Notices that affect you in the  area. The Public Notice Portal carries statutory public notices published in local newspapers and is the fastest and most effective way of finding out what is happening in YOUR neighbourhood. A pedestrian route in Huntingdon is set to be temporarily closed for three days in January to allow water meter works to take place. The proposed restriction will affect The Walks North between No.18 and Brampton Road, preventing pedestrians from using this section of the route. The closure is expected to be in place from January 18 to 20, 2027, while water meter exchange and associated works are carried out on or near the highway. To view the full public notice, go to https://publicnoticeportal.uk/notice/traffic-and-roads/6b1ad7ac419cc856325ecdeb. The restriction is outlined in the proposed The Walks North, Huntingdon Temporary Prohibition of Use Order 2027-22512. Pedestrians will be directed along an alternative route, which will be indicated by signs during the works. The Public Notice Portal is the simplest way to find out about new notices in your neighbourhood, created by some of the country's biggest and most trusted local newspapers, in conjunction with Google."
-  },
-  "https://www.ramseytowncouncil.gov.uk/uploads/minutes-23rd-april-2026-17.pdf?v=1797520806": {
-    "processedAt": "2026-12-18T05:01:06.475Z",
-    "extractedItems": {
-      "url": "https://www.ramseytowncouncil.gov.uk/uploads/minutes-23rd-april-2026-17.pdf?v=1797520806",
-      "numPages": 2,
-      "text": "\n\n1 \n \nMINUTES OF RAMSEY TOWN COUNCIL MEETING \nheld at 7pm on Thursday 23 April 2026 at  \nRamsey Town Council Great Whyte, Ramsey \n \n \nPresent:  Councillors: A Austin, J Bufton, M Clarke, J Clarke, S Corney (Dep Mayor), A \nCostello, S Fice, V Fendley (Mayor), L Knight, C Maskell, J Palmer, P Rose, R Terrill and    \nE Welsh. \nIn attendance: Mrs Lisa Renfree, Town Clerk  \n \n210. Apologies for Absence: Cllrs J Aubin, R Cope, and P Taylor,  \n \n211.To  Receive  Declarations  of  Interest: Cllrs S  Corney and  J  Clarke declared a  non-\npecuniary  interest  in  Minute No.214, Planning  Applications,  as members of  the  District \nCouncil’s Development Management Panel and reserved the right to change their views when \npresented with applications at the panel. Cllrs A Austin, A Costello, S Corney, P Rose declared \na non-pecuniary interest in item no. 214 1.5 as they are known to the applicant. \n \n212. Public Participation: There were no members of the public present. \n \n213.  Minutes  of  the  Last  Meeting  to  be  Approved: Proposed  by Cllr S  Corney and \nSeconded by Cllr C Maskell, Council voted 11 FOR and 3 ABSTENSIONS to APPROVE the \nMinutes of the meeting of 9th April 2026 as a correct record. \n \n214. Planning Applications for Consideration \n1.1 26/00625/S73 Variation of condition 2 (dev in accordance with plans) of 23/01831/HHFUL \n(Erection of single storey extension and conversion of garage to office/play-room space) – 15 \nOliver Close, Ramsey. Proposed by Cllr A Austin and seconded by Cllr S Fice Ramsey Town \nCouncil voted UNANIMOUSLY for the District Council to APPROVE the application. There \nwere no neighbouring objections. \n \n1.2 26/00654/S73 – Removal of condition 2 (temporary permission), 3 (flood evacuation plan) \nand 4 (scheme of foul and surface water) of 22/01787/S73 – Two Acre Stables, Middle \nDrove, Ramsey Heights. Proposed by Cllr A Costello and seconded by Cllr M Clarke Ramsey \nTown Council voted UNANIMOUSLY for the District Council to REFUSE the application. \nMembers asked for the following comments to be taken into account; LP 27 does not apply to \nthis application as this application does not enhance agriculture it stops agricultural work from \nhappening. Members believe that the flood risk does still need to be taken into consideration \nand they feel very strongly that all conditions should be adhered to from the original \napplication.  \n \n1.3 26/00509/HHFUL 26/00675/LBC – Retrospective application for removal of damaged \nbrickwork, removal of plastic roof membrane and replacement with breathable membrane, \nremoval of existing plastic slates and replacement with slate tile and the removal of cement \nrender detail and replacement with a lead gully – 58 Great Whyte, Ramsey. Proposed by Cllr \nP Rose and seconded by Cllr E Welsh Ramsey Town Council voted UNANIMOUSLY for the \nDistrict Council to REFUSE the application. Felt that the Planning Department and \nConservation should have been consulted as soon as the problems arose not retrospectively. \n \n1.4 25/01382/OUT – Outline application with all matters reserved save for access, for \nerection of up to 199 dwellings including open space, play space, car parking, drainage, \nutilities connections and the construction of a new access off Stoneman Way and Biggin Lane \n– Land South of the Malting, Ramsey. Proposed by Cllr A Austin and seconded by Cllr P \nRose Ramsey Town Council voted UNANIMOUSLY for the District Council to REFUSE the \noutline plan. Members commented that all their previous comments must be taken into \n\n2 \n \nconsideration, listen to the extra residents’ comments and note that this space is in Ramsey \nCommunities Neighbourhoods Plan which specifies no further coalesce with Bury. \n \n1.5 26/00324/HHFUL- Proposed retrospective change of use of hobby room over \ngarage/store to annexe.  Additional flat roof extension to rear of utility room and additional \nroof lanterns – Groundsman’s Shed, Rear of 87A High Street, Ramsey. Proposed by Cllr J \nClarke and seconded by Cllr S Fice, Ramsey Town Council voted 9 FOR and 5 \nABSTENTIONS for the District Council to APPROVE the application. \nPlanning Other Business: \nCllr L Knight proposed that the Town Council seek advice from a consultant who has \nexpertise on Gypsy and Travellers sites so we can give a more professional comment to the \nDistrict Council’s Local Plan. Cllr S Corney suggested an amendment, Cllr L Knight withdrew \nher proposal and the following proposal from Cllr S Corney stood. ‘Subject to the RFO and \napproval from the Finance Working Party Ramsey Town Council will seek advice from a \nconsultant who has expertise on Gypsy and Travellers sites so Council could give a more \nprofessional comment to the District Council’s Local Plan. Proposed by Cllr S Corney and \nseconded by Cllr S Fice, Ramsey Town Council voted UNANIMOUSLY to ACCEPT the \nproposal. \n \n215. Meeting Dates \nThe next meeting of Ramsey Town Council (AGM) will take place on 14\nth\n May 2026 at 7pm.  \n \n \n \nTown Mayor_______________________________________Date___________________ \n ",
-      "paragraphs": [
-        "1",
-        "MINUTES OF RAMSEY TOWN COUNCIL MEETING held at 7pm on Thursday 23 April 2026 at Ramsey Town Council Great Whyte, Ramsey",
-        "Present:  Councillors: A Austin, J Bufton, M Clarke, J Clarke, S Corney (Dep Mayor), A Costello, S Fice, V Fendley (Mayor), L Knight, C Maskell, J Palmer, P Rose, R Terrill and E Welsh. In attendance: Mrs Lisa Renfree, Town Clerk",
-        "210. Apologies for Absence: Cllrs J Aubin, R Cope, and P Taylor,",
-        "211.To  Receive  Declarations  of  Interest: Cllrs S  Corney and  J  Clarke declared a  non- pecuniary  interest  in  Minute No.214, Planning  Applications,  as members of  the  District Council’s Development Management Panel and reserved the right to change their views when presented with applications at the panel. Cllrs A Austin, A Costello, S Corney, P Rose declared a non-pecuniary interest in item no. 214 1.5 as they are known to the applicant.",
-        "212. Public Participation: There were no members of the public present.",
-        "213.  Minutes  of  the  Last  Meeting  to  be  Approved: Proposed  by Cllr S  Corney and Seconded by Cllr C Maskell, Council voted 11 FOR and 3 ABSTENSIONS to APPROVE the Minutes of the meeting of 9th April 2026 as a correct record.",
-        "214. Planning Applications for Consideration 1.1 26/00625/S73 Variation of condition 2 (dev in accordance with plans) of 23/01831/HHFUL (Erection of single storey extension and conversion of garage to office/play-room space) – 15 Oliver Close, Ramsey. Proposed by Cllr A Austin and seconded by Cllr S Fice Ramsey Town Council voted UNANIMOUSLY for the District Council to APPROVE the application. There were no neighbouring objections.",
-        "1.2 26/00654/S73 – Removal of condition 2 (temporary permission), 3 (flood evacuation plan) and 4 (scheme of foul and surface water) of 22/01787/S73 – Two Acre Stables, Middle Drove, Ramsey Heights. Proposed by Cllr A Costello and seconded by Cllr M Clarke Ramsey Town Council voted UNANIMOUSLY for the District Council to REFUSE the application. Members asked for the following comments to be taken into account; LP 27 does not apply to this application as this application does not enhance agriculture it stops agricultural work from happening. Members believe that the flood risk does still need to be taken into consideration and they feel very strongly that all conditions should be adhered to from the original application.",
-        "1.3 26/00509/HHFUL 26/00675/LBC – Retrospective application for removal of damaged brickwork, removal of plastic roof membrane and replacement with breathable membrane, removal of existing plastic slates and replacement with slate tile and the removal of cement render detail and replacement with a lead gully – 58 Great Whyte, Ramsey. Proposed by Cllr P Rose and seconded by Cllr E Welsh Ramsey Town Council voted UNANIMOUSLY for the District Council to REFUSE the application. Felt that the Planning Department and Conservation should have been consulted as soon as the problems arose not retrospectively.",
-        "1.4 25/01382/OUT – Outline application with all matters reserved save for access, for erection of up to 199 dwellings including open space, play space, car parking, drainage, utilities connections and the construction of a new access off Stoneman Way and Biggin Lane – Land South of the Malting, Ramsey. Proposed by Cllr A Austin and seconded by Cllr P Rose Ramsey Town Council voted UNANIMOUSLY for the District Council to REFUSE the outline plan. Members commented that all their previous comments must be taken into",
-        "2",
-        "consideration, listen to the extra residents’ comments and note that this space is in Ramsey Communities Neighbourhoods Plan which specifies no further coalesce with Bury.",
-        "1.5 26/00324/HHFUL- Proposed retrospective change of use of hobby room over garage/store to annexe.  Additional flat roof extension to rear of utility room and additional roof lanterns – Groundsman’s Shed, Rear of 87A High Street, Ramsey. Proposed by Cllr J Clarke and seconded by Cllr S Fice, Ramsey Town Council voted 9 FOR and 5 ABSTENTIONS for the District Council to APPROVE the application. Planning Other Business: Cllr L Knight proposed that the Town Council seek advice from a consultant who has expertise on Gypsy and Travellers sites so we can give a more professional comment to the District Council’s Local Plan. Cllr S Corney suggested an amendment, Cllr L Knight withdrew her proposal and the following proposal from Cllr S Corney stood. ‘Subject to the RFO and approval from the Finance Working Party Ramsey Town Council will seek advice from a consultant who has expertise on Gypsy and Travellers sites so Council could give a more professional comment to the District Council’s Local Plan. Proposed by Cllr S Corney and seconded by Cllr S Fice, Ramsey Town Council voted UNANIMOUSLY to ACCEPT the proposal.",
-        "215. Meeting Dates The next meeting of Ramsey Town Council (AGM) will take place on 14 th May 2026 at 7pm.",
-        "Town Mayor_______________________________________Date___________________"
-      ],
-      "info": {
-        "PDFFormatVersion": "1.7",
-        "IsAcroFormPresent": false,
-        "IsXFAPresent": false,
-        "Author": "Lisa Renfree",
-        "Creator": "Microsoft® Word for Microsoft 365",
-        "Producer": "Microsoft® Word for Microsoft 365",
-        "CreationDate": "D:20260709151634+01'00'",
-        "ModDate": "D:20260709151634+01'00'"
-      },
-      "metadata": {
-        "_metadata": {
-          "pdf:producer": "Microsoft® Word for Microsoft 365",
-          "dc:creator": "Lisa Renfree",
-          "xmp:creatortool": "Microsoft® Word for Microsoft 365",
-          "xmp:createdate": "2026-07-09T15:16:34+01:00",
-          "xmp:modifydate": "2026-07-09T15:16:34+01:00",
-          "xmpmm:documentid": "uuid:26096AAD-150E-4FAA-B638-7BC9D7B49714",
-          "xmpmm:instanceid": "uuid:26096AAD-150E-4FAA-B638-7BC9D7B49714"
-        }
-      }
-    },
-    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/uploads/minutes-23rd-april-2026-17.pdf?v=1797520806",
-    "sourceHash": null,
-    "timestamp": "2026-12-17T12:00:00.000Z",
-    "extractedCategories": {
-      "events": [
-        {
-          "title": "Ramsey Town Council Annual General Meeting (AGM)",
-          "eventDate": "2026-05-14",
-          "eventTime": "Thursday 14 May 2026 • 7:00 PM",
-          "venue": "Ramsey Town Council, Great Whyte, Ramsey",
-          "content": "The next meeting of Ramsey Town Council, serving as the Annual General Meeting, will take place at 7pm.",
-          "isRegular": false,
-          "isWholeVillage": true
-        }
-      ],
-      "news": [],
-      "governance": [
-        {
-          "title": "Planning Application Recommendations (April 2026)",
-          "meetingTitle": "Ramsey Town Council Meeting",
-          "meetingDate": "2026-04-23",
-          "summary": "Ramsey Town Council considered several planning applications, voting to approve a garage conversion at 15 Oliver Close and a retrospective annexe change of use at 87A High Street. The council voted to refuse applications concerning Two Acre Stables in Ramsey Heights, retrospective work at 58 Great Whyte, and an outline application for up to 199 dwellings south of the Malting due to concerns over coalescence with Bury.",
-          "priority": "STANDARD"
-        },
-        {
-          "title": "Consultant Advice on Gypsy and Travellers Sites for Local Plan",
-          "meetingTitle": "Ramsey Town Council Meeting",
-          "meetingDate": "2026-04-23",
-          "summary": "Council unanimously resolved that, subject to the RFO and approval from the Finance Working Party, Ramsey Town Council will seek advice from a consultant with expertise on Gypsy and Travellers sites to provide professional comments on the District Council's Local Plan.",
-          "priority": "HIGH"
-        }
-      ],
-      "planning": []
-    },
-    "metadata": {
-      "rawTitle": "Minutes 23 April 2026",
-      "desc": "Minutes 23 April 2026",
-      "parsedDate": "2026-12-17T12:00:00.000Z",
-      "textCombined": "minutes 23 april 2026 minutes 23 april 2026 https://www.ramseytowncouncil.gov.uk/uploads/minutes-23rd-april-2026-17.pdf?v=1797520806"
-    }
-  },
-  "https://www.huntspost.co.uk/news/26824995.rspca-block-fen-rescue-dog-lulu-still-waiting-home/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26824995.rspca-block-fen-rescue-dog-lulu-still-waiting-home/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-17T05:00:00.000Z",
-    "processedAt": "2026-12-17T10:34:09.321Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "RSPCA dog Lulu still waiting for forever home after 400 days in care",
-      "contentSnippet": "A long-term resident at RSPCA Block Fen Animal Centre in Wimblington is still waiting to find her forever home.",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 +0000",
-      "isoDate": "2026-12-17T05:00:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26824995.rspca-block-fen-rescue-dog-lulu-still-waiting-home/?ref=rss": {
-    "processedAt": "2026-12-17T10:34:09.303Z",
-    "cleanTitle": "RSPCA dog Lulu still waiting for forever home after 400 days in care",
-    "cleanSummary": "A long-term resident at RSPCA Block Fen Animal Centre in Wimblington is still waiting to find her forever home. Lulu, a seven-year-old Shar Pei cross, has spent more than 400 days in RSPCA care. She arrived at the centre last October after being rescued in a severely underweight condition. Tiffany Saunders, kennel supervisor, said: \"As our longest stay dog, it’s heartbreaking that Lulu is still waiting for the perfect people to call her own. \"With her second Christmas in kennels fast approaching, we would love nothing more than to see her spending it in a home of her own—surrounded by her new family.\" Lulu was taken in alongside her mother, who has since been rehomed. Staff describe her as affectionate and full of personality, with a strong bond to those she trusts. Tiffany said: \"This fun, active girl has a personality as unique as her looks. LuLu has been waiting 400 days (Image: RSPCA Block Fen Animal Centre) \"She is a wonderfully sweet girl who is friendly with people and loves nothing more than spending time with those she knows and trusts.\" Lulu recently spent time with a foster carer and, although she struggled to settle during the day while her carer was at work, she quickly relaxed in the evenings. She enjoyed walks, cuddles on the sofa, and exploring a paddock. The experience reassured staff that Lulu will adapt well to a permanent home with time and patience. The RSPCA is seeking a pet-free home for Lulu with adopters who understand her anxieties around other dogs and can offer calm, positive support. Applicants with children aged 16 or older will be considered, as Lulu needs her own space and time to build confidence. Anyone interested in rehoming Lulu is encouraged to complete the RSPCA’s online application form."
-  },
-  "https://www.huntspost.co.uk/news/26825756.anglian-water-hosepipe-ban-cambridgeshire-remain/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26825756.anglian-water-hosepipe-ban-cambridgeshire-remain/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-17T09:50:00.000Z",
-    "processedAt": "2026-12-17T10:34:09.203Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Water company reveals why Cambridgeshire's hosepipe ban remains in force",
-      "contentSnippet": "Anglian Water has said there are \"no immediate plans\" to lift a hosepipe ban introduced in Cambridgeshire more than five months ago.",
-      "pubDate": "Thu, 17 Dec 2026 09:50:00 +0000",
-      "isoDate": "2026-12-17T09:50:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26825756.anglian-water-hosepipe-ban-cambridgeshire-remain/?ref=rss": {
-    "processedAt": "2026-12-17T10:34:09.185Z",
-    "cleanTitle": "Water company reveals why Cambridgeshire's hosepipe ban remains in force",
-    "cleanSummary": "A water company has said a hosepipe ban introduced in Cambridgeshire more than five months ago will remain in place for \"as long as its needed\". Anglian Water announced the temporary use ban on July 10 amid a summer of increased demand and falling ground water levels. Back in September, the Environment Agency announced that East Anglia would likely remain in a drought until spring 2027. The period between March to September was the driest since records began with the region seeing just over half of its long-term average rainfall. Anglian Water warned the county needs to see around 120 per cent more than the long-term average rainfall, every single month until spring next year. This is to ensure rivers, reservoirs and groundwater sources return to their normal levels, the company said. Grafham Water, as well as nearby Rutland Water in Rutland, have both experienced their lowest levels since 1997. Grafham Water is around 30 to 35 per cent lower than what would normally be expected at this time of year. A spokesperson for Anglian Water said: \"We’re continuing to closely monitor water resources across the region as we recover from drought. \"While recent rainfall is welcome, rivers, reservoirs and groundwater take time to recover following prolonged dry conditions. \"Temporary hosepipe restrictions will remain in place for as long as they’re needed to help protect water supplies and the environment, and we’d like to thank our customers – who are already some of the UK’s most water efficient – for their continued support.\" Have you got a story you want to share? Get in touch at oliver.murphy@newsquest.co.uk"
-  },
-  "https://www.huntspost.co.uk/news/26825785.young-hunts-motorcycle-racer-wins-british-flat-track-title/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26825785.young-hunts-motorcycle-racer-wins-british-flat-track-title/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-17T09:52:00.000Z",
-    "processedAt": "2026-12-17T10:34:09.088Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Hunts motorcycle racer crowned British champion after unbeaten debut season",
-      "contentSnippet": "Warboys motorcycle racer Peter Dear wins 2026 ACU British Flat Track Championship after taking all four rounds in his debut season.",
-      "pubDate": "Thu, 17 Dec 2026 09:52:00 +0000",
-      "isoDate": "2026-12-17T09:52:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26825785.young-hunts-motorcycle-racer-wins-british-flat-track-title/?ref=rss": {
-    "processedAt": "2026-12-17T10:34:09.066Z",
-    "cleanTitle": "Hunts motorcycle racer crowned British champion after unbeaten debut season",
-    "cleanSummary": "A young motorcycle racer from Warboys has been crowned British Flat Track Champion after winning all four rounds of the 2026 championship. Peter Dear dominated the ACU British Flat Track Championship in his first competitive season, winning every round. The championship opened with back-to-back rounds at King’s Lynn Speedway Stadium on June 20 and 21, where Peter claimed two wins and an early lead. Proud - Peter Dear receiving his certificate after a perfect season (Image: Gemma Dear) Dear won round three at Leicester Speedway Stadium in August. After topping qualifying and securing his preferred grid position, he controlled the final to claim his third win. Achievement - Peter Dear (middle) with his fellow racing competitors (Image: Gemma Dear) By the final round in Buxton, Derbyshire, in September, Dear held a commanding lead. He needed only a top-three finish to secure the title but went for another win. Speed - Peter Dear (front) during one of his leading races (Image: Gemma Dear) He topped qualifying, led from the start and crossed the line for his fourth win and an unbeaten campaign. Peter and his parents will attend the annual motorcycle show in Birmingham in November, where he will receive the championship trophy. His achievement is also expected to feature in a future edition of Motorcycle News."
-  },
-  "https://www.huntspost.co.uk/news/26810888.places-people-tenants-petition-housing-failures/?ref=rss": {
-    "sourceUrl": "https://www.huntspost.co.uk/news/26810888.places-people-tenants-petition-housing-failures/?ref=rss",
-    "sourceHash": null,
-    "timestamp": "2026-12-17T10:24:00.000Z",
-    "processedAt": "2026-12-17T10:34:08.967Z",
-    "extractedCategories": {
-      "news": [],
-      "events": [],
-      "governance": [],
-      "planning": []
-    },
-    "metadata": {
-      "title": "Cambridgeshire tenant calls for government inquiry into housing associations",
-      "contentSnippet": "A Places for People tenant from Cambridgeshire has launched a petition calling for a government inquiry into housing associations.",
-      "pubDate": "Thu, 17 Dec 2026 10:24:00 +0000",
-      "isoDate": "2026-12-17T10:24:00.000Z"
-    }
-  },
-  "summary:https://www.huntspost.co.uk/news/26810888.places-people-tenants-petition-housing-failures/?ref=rss": {
-    "processedAt": "2026-12-17T10:34:08.944Z",
-    "cleanTitle": "Cambridgeshire tenant calls for government inquiry into housing associations",
-    "cleanSummary": "A Cambridgeshire man has launched a petition calling for a government inquiry into housing associations. Fred Wood, who claims he was left without heating and hot water for 30 days while battling two serious illnesses, has raised concerns about housing standards and tenant rights. He says his experience exposes wider failings for tenants across the country. Mr Wood, a tenant of housing association Places for People, said: \"Imagine going thirty days without heating and hot water, while battling two serious illnesses.\" He has reported ongoing difficulties with the association over the past two and a half years. He argues that housing associations are not meeting their responsibilities to provide safe and suitable accommodation. Mr Wood says current rules do not protect tenants or resolve complaints quickly enough. His petition demands a full government inquiry into housing associations. He wants it to examine housing associations’ charitable status, repairs and customer service. He is also calling for local authorities to be given more power to intervene in tenancy disputes, including the ability to withhold rent payments until essential repairs are completed. Mr Wood said: \"By reforming this system, we can protect the welfare of all tenants, ensuring that everyone has access to safe, habitable, and dignified living conditions.\" He hopes it will lead to tougher action against housing associations. The campaign also demands greater transparency and better service for tenants. Mr Wood said: \"This petition represents a call to action for policymakers, regulators, and the public to stand together and ensure that housing associations are held accountable for their responsibilities.\" He is urging the public to back the petition."
   }
 }
