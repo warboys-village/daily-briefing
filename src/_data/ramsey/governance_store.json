@@ -22,7 +22,7 @@
     "priority": "STANDARD",
     "sourceName": "Abbey College Weekly Updates",
     "date": "2026-12-31",
-    "lastSeen": "2026-12-31T05:02:10.482Z"
+    "lastSeen": "2026-12-31T11:36:02.173Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -112,7 +112,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-28",
-    "lastSeen": "2026-12-31T05:01:49.373Z"
+    "lastSeen": "2026-12-31T11:35:54.429Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -457,7 +457,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-16",
-    "lastSeen": "2026-12-31T05:01:49.373Z"
+    "lastSeen": "2026-12-31T11:35:54.429Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -707,7 +707,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-10",
-    "lastSeen": "2026-12-31T05:01:49.373Z"
+    "lastSeen": "2026-12-31T11:35:54.429Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1000,10 +1000,10 @@
     "meetingTitle": "Ramsey Town Council / Huntingdonshire District Council",
     "meetingDate": "2026-12-01",
     "content": "",
-    "summary": "Huntingdonshire District Council is planning to organise a community referendum in December 2026 asking residents whether they accept the Ramsey Communities Neighbourhood Plan.",
+    "summary": "A community referendum for the Ramsey Communities Neighbourhood Plan is planned for December 2026, which will determine whether the plan is formally adopted.",
     "url": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
     "sourceUrl": "https://www.ramseytowncouncil.gov.uk/town-council-newsletters",
-    "sourceHash": "9f6eb64ae6f557a1",
+    "sourceHash": "550fdbb1ec635341",
     "expiresAt": "2027-01-30T00:00:00.000Z",
     "relevance": "place",
     "isSchoolSource": false,
@@ -1012,7 +1012,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Council Newsletter",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-25T05:01:33.694Z"
+    "lastSeen": "2026-12-31T11:35:58.961Z"
   },
   {
     "id": "governance-fc8d709cf03d",
@@ -1112,7 +1112,7 @@
     "priority": "HIGH",
     "sourceName": "Ramsey Town Council",
     "date": "2026-12-01",
-    "lastSeen": "2026-12-31T05:01:49.373Z"
+    "lastSeen": "2026-12-31T11:35:54.429Z"
   },
   {
     "id": "abbey-parents-forum",
@@ -1750,5 +1750,25 @@
     "sourceName": "Ramsey Town Council",
     "date": "2026-11-12",
     "lastSeen": "2026-12-30T05:01:53.527Z"
+  },
+  {
+    "id": "governance-d868d2a655e3",
+    "title": "Ramsey Town Council Meeting Agenda & Decisions",
+    "meetingTitle": "Ramsey Town Council",
+    "meetingDate": "2026-11-12",
+    "content": "",
+    "summary": "Town Council meeting covering co-option of new councillors, cricket club CIL presentation, planning applications, grant awards recommendations, release of CIL funds for Ramsey Football Club, and proposals for CCTV and Newtown Road Playpark spend.",
+    "url": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceUrl": "https://www.ramseytowncouncil.gov.uk/documents",
+    "sourceHash": "9f612fcab11baa7a",
+    "expiresAt": "2027-01-11T00:00:00.000Z",
+    "relevance": "place",
+    "isSchoolSource": false,
+    "isWholeVillage": true,
+    "sourceId": "ramsey-town",
+    "priority": "HIGH",
+    "sourceName": "Ramsey Town Council",
+    "date": "2026-11-12",
+    "lastSeen": "2026-12-31T11:35:54.429Z"
   }
 ]
