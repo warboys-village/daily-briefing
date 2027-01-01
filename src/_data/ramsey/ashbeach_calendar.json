@@ -576,6 +576,38 @@
     "notes": ""
   },
   {
+    "id": "ashbeach-evt-2027-01-01-christmas-holiday",
+    "title": "Christmas Holiday",
+    "eventDate": "2027-01-01",
+    "dateDisplay": "01 Jan",
+    "time": "8:30am",
+    "eventTime": "01 Jan (8:30am)",
+    "venue": "The Ashbeach Primary School",
+    "content": "Christmas Holiday at The Ashbeach Primary School.",
+    "url": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+    "sourceUrl": "https://www.ashbeachprimary.co.uk/calendar/?calid=1,2,3,4,5,6,7,8&pid=7&viewid=1&event=195",
+    "timestamp": "2027-01-01T00:00:00.000Z",
+    "isRegular": false,
+    "relevance": "school",
+    "isWholeVillage": false,
+    "school": "ashbeach",
+    "schoolName": "The Ashbeach Primary School",
+    "yearGroups": [
+      "All Years"
+    ],
+    "category": "School Diary",
+    "sourceId": "ashbeach-school",
+    "sourceName": "The Ashbeach Primary School",
+    "sourceHash": "5852e463d471498c",
+    "expiresAt": "2027-01-01T23:59:59.999Z",
+    "isSchoolSource": true,
+    "targetYears": [
+      "All Years"
+    ],
+    "cancelled": false,
+    "notes": ""
+  },
+  {
     "id": "ashbeach-evt-2027-01-04-teacher-training-day",
     "title": "Teacher Training Day",
     "eventDate": "2027-01-04",

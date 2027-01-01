@@ -16,27 +16,7 @@
     "expiresAt": "2027-01-08T00:00:00.000Z",
     "registeredDate": "2026-12-09T00:00:00.000Z",
     "lastUpdated": "2026-12-28T12:28:11.944Z",
-    "lastSeen": "2026-12-31T11:35:25.101Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02257-HHFUL",
-    "reference": "26/02257/HHFUL",
-    "title": "7 Station Road Warboys Huntingdon PE28 2TD – Erection of an outbuilding for use as a home office/games room.",
-    "address": "7 Station Road Warboys Huntingdon PE28 2TD",
-    "proposal": "Erection of an outbuilding for use as a home office/games room.",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPFHFMIKJC000",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPFHFMIKJC000",
-    "sourceHash": "1890dac89a3b691a",
-    "expiresAt": "2027-01-01T00:00:00.000Z",
-    "registeredDate": "2026-12-02T00:00:00.000Z",
-    "lastUpdated": "2026-12-10T18:56:10.156Z",
-    "lastSeen": "2026-12-28T05:01:10.756Z",
+    "lastSeen": "2027-01-01T05:00:25.290Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {

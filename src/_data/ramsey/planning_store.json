@@ -16,7 +16,7 @@
     "expiresAt": "2027-01-16T00:00:00.000Z",
     "registeredDate": "2026-12-17T00:00:00.000Z",
     "lastUpdated": "2026-12-27T05:01:38.596Z",
-    "lastSeen": "2026-12-31T11:35:44.673Z",
+    "lastSeen": "2027-01-01T05:00:56.386Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -37,26 +37,6 @@
     "registeredDate": "2026-12-03T00:00:00.000Z",
     "lastUpdated": "2026-12-10T18:56:36.645Z",
     "lastSeen": "2026-12-30T05:01:48.036Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-80310-COND",
-    "reference": "26/80310/COND",
-    "title": "Land North West Of Tesco St Marys Road Ramsey – Partial discharge of condition 10 (Construction Environmental Management Plan) of 19/00364/O",
-    "address": "Land North West Of Tesco St Marys Road Ramsey",
-    "proposal": "Partial discharge of condition 10 (Construction Environmental Management Plan) of 19/00364/OUT",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF8YSIKJBJ00",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=TPF8YSIKJBJ00",
-    "sourceHash": "ce20fff28a692251",
-    "expiresAt": "2027-01-01T00:00:00.000Z",
-    "registeredDate": "2026-12-02T00:00:00.000Z",
-    "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-28T05:01:33.974Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
