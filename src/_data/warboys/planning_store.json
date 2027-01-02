@@ -16,7 +16,7 @@
     "expiresAt": "2027-01-14T00:00:00.000Z",
     "registeredDate": "2026-12-15T00:00:00.000Z",
     "lastUpdated": "2027-01-01T11:51:11.345Z",
-    "lastSeen": "2027-01-01T11:51:11.345Z",
+    "lastSeen": "2027-01-02T05:00:25.775Z",
     "sourceName": "Huntingdonshire District Council Planning"
   },
   {
@@ -37,26 +37,6 @@
     "registeredDate": "2026-12-09T00:00:00.000Z",
     "lastUpdated": "2026-12-28T12:28:11.944Z",
     "lastSeen": "2027-01-01T05:00:25.290Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02260-TRCA",
-    "reference": "26/02260/TRCA",
-    "title": "45 High Street Warboys Huntingdon PE28 2TA – T1 Mimosa - Reduce branches by 2-3m to reshape crown T2 Amelanchier - Reduce crown by 0.5m G1 2",
-    "address": "45 High Street Warboys Huntingdon PE28 2TA",
-    "proposal": "T1 Mimosa - Reduce branches by 2-3m to reshape crown T2 Amelanchier - Reduce crown by 0.5m G1 2 x Silver Birch - Reduce heigh by 3m",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPGY93IKJCK00&activeTab=summary",
-    "sourceHash": "33068ece68a80524",
-    "expiresAt": "2027-01-02T00:00:00.000Z",
-    "registeredDate": "2026-12-03T00:00:00.000Z",
-    "lastUpdated": "2026-12-07T14:13:39.725Z",
-    "lastSeen": "2026-12-30T05:01:18.600Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]

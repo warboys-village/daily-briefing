@@ -16,27 +16,7 @@
     "expiresAt": "2027-01-16T00:00:00.000Z",
     "registeredDate": "2026-12-17T00:00:00.000Z",
     "lastUpdated": "2026-12-27T05:01:38.596Z",
-    "lastSeen": "2027-01-01T11:51:20.986Z",
-    "sourceName": "Huntingdonshire District Council Planning"
-  },
-  {
-    "id": "hdc-planning-26-02264-HHFUL",
-    "reference": "26/02264/HHFUL",
-    "title": "17 Lawrence Road Ramsey Huntingdon PE26 1UY – Erection of single storey rear extension to form kitchen/family room and utility room.",
-    "address": "17 Lawrence Road Ramsey Huntingdon PE26 1UY",
-    "proposal": "Erection of single storey rear extension to form kitchen/family room and utility room.",
-    "status": "Permitted / Approved",
-    "statusLabel": "Permitted / Approved",
-    "statusCategory": "DECIDED",
-    "badgeClass": "badge-approved",
-    "decisionOutcome": null,
-    "url": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPH4MFIK0PS00&activeTab=summary",
-    "sourceUrl": "https://publicaccess.huntingdonshire.gov.uk/online-applications/applicationDetails.do?keyVal=TPH4MFIK0PS00&activeTab=summary",
-    "sourceHash": "4f5caf272cee117b",
-    "expiresAt": "2027-01-02T00:00:00.000Z",
-    "registeredDate": "2026-12-03T00:00:00.000Z",
-    "lastUpdated": "2026-12-10T18:56:36.645Z",
-    "lastSeen": "2026-12-30T05:01:48.036Z",
+    "lastSeen": "2027-01-02T05:00:50.730Z",
     "sourceName": "Huntingdonshire District Council Planning"
   }
 ]
